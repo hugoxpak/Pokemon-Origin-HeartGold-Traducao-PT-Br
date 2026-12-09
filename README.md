@@ -55,7 +55,5 @@ Tradução completa para **Português Brasileiro (PT-BR)** da ROM hack **Pokémo
 
 | Pasta / Arquivo | Descrição |
 | :--- | :--- |
-| `textos_ptbr/` | Arquivos de texto principais extraídos de `a/0/2/7` (`0000.txt` a `0816.txt`). |
-| `textos_batalha_ptbr/` | Textos do sistema de batalha extraídos de `battle/string/battle_string.narc` (`0000.txt` a `0003.txt`). |
 | `tools/` | Scripts PowerShell utilizados para extração, validação de *round-trip*/tags e empacotamento. |
 | `INDICE_TEXTOS.md` | Índice de referência mapeando os 817 arquivos de texto do jogo. |
