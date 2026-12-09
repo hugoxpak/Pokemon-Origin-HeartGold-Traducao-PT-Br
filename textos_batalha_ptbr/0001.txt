@@ -1,0 +1,2207 @@
+[0000] {VAR:0102,0000,0000} desmaiou!
+[0001] {VAR:0102,0000,0000} selvagem desmaiou!
+[0002] {VAR:0102,0000,0000} inimigo desmaiou!
+[0003] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} desmaiou!
+[0004] {VAR:0102,0000,0000} foi revivido!
+[0005] {VAR:0102,0000,0000} selvagem foi revivido!
+[0006] {VAR:0102,0000,0000} inimigo foi revivido!
+[0007] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi revivido!
+[0008] É super eficaz em {VAR:0102,0000,0000}!
+[0009] É super eficaz em {VAR:0102,0000,0000} selvagem!
+[0010] É super eficaz em {VAR:0102,0000,0000} inimigo!
+[0011] É super eficaz em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0012] É super eficaz em {VAR:0102,0000,0000} e {VAR:0102,0001,0000}!
+[0013] É super eficaz em {VAR:0102,0000,0000} selvagem e {VAR:0102,0001,0000}!
+[0014] É super eficaz em {VAR:0102,0000,0000} inimigo e {VAR:0102,0001,0000}!
+[0015] É super eficaz em {VAR:0102,0000,0000} de {VAR:0100,000A,0000} e {VAR:0102,0001,0000}!
+[0016] É super eficaz em {VAR:0102,0000,0000}, {VAR:0102,0001,0000} e {VAR:0102,0002,0000}!
+[0017] É super eficaz em {VAR:0102,0000,0000} selvagem, {VAR:0102,0001,0000} e {VAR:0102,0002,0000}!
+[0018] É super eficaz em {VAR:0102,0000,0000} inimigo, {VAR:0102,0001,0000} e {VAR:0102,0002,0000}!
+[0019] É super eficaz em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}, {VAR:0102,0001,0000} e {VAR:0102,0002,0000}!
+[0020] É super eficaz em {VAR:0102,0000,0000}, {VAR:0102,0001,0000}, {VAR:0102,0002,0000} e {VAR:0102,0003,0000}!
+[0021] É super eficaz em {VAR:0102,0000,0000} selvagem, {VAR:0102,0001,0000}, {VAR:0102,0002,0000} e {VAR:0102,0003,0000}!
+[0022] É super eficaz em {VAR:0102,0000,0000} inimigo, {VAR:0102,0001,0000}, {VAR:0102,0002,0000} e {VAR:0102,0003,0000}!
+[0023] É super eficaz em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}, {VAR:0102,0001,0000}, {VAR:0102,0002,0000} e {VAR:0102,0003,0000}!
+[0024] Não é muito eficaz em {VAR:0102,0000,0000}...
+[0025] Não é muito eficaz em {VAR:0102,0000,0000} selvagem...
+[0026] Não é muito eficaz em {VAR:0102,0000,0000} inimigo...
+[0027] Não é muito eficaz em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}...
+[0028] Não é muito eficaz em {VAR:0102,0000,0000} e {VAR:0102,0001,0000}...
+[0029] Não é muito eficaz em {VAR:0102,0000,0000} selvagem e {VAR:0102,0001,0000}...
+[0030] Não é muito eficaz em {VAR:0102,0000,0000} inimigo e {VAR:0102,0001,0000}...
+[0031] Não é muito eficaz em {VAR:0102,0000,0000} de {VAR:0100,000A,0000} e {VAR:0102,0001,0000}...
+[0032] Não é muito eficaz em {VAR:0102,0000,0000}, {VAR:0102,0001,0000} e {VAR:0102,0002,0000}...
+[0033] Não é muito eficaz em {VAR:0102,0000,0000} selvagem, {VAR:0102,0001,0000} e\n{VAR:0102,0002,0000}...
+[0034] Não é muito eficaz em {VAR:0102,0000,0000} inimigo, {VAR:0102,0001,0000} e {VAR:0102,0002,0000}...
+[0035] Não é muito eficaz em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}, {VAR:0102,0001,0000} e {VAR:0102,0002,0000}...
+[0036] Não é muito eficaz em {VAR:0102,0000,0000}, {VAR:0102,0001,0000}, {VAR:0102,0002,0000} e {VAR:0102,0003,0000}...
+[0037] Não é muito eficaz em {VAR:0102,0000,0000} selvagem, {VAR:0102,0001,0000}, {VAR:0102,0002,0000} e\n{VAR:0102,0003,0000}...
+[0038] Não é muito eficaz em {VAR:0102,0000,0000} inimigo, {VAR:0102,0001,0000}, {VAR:0102,0002,0000} e\n{VAR:0102,0003,0000}...
+[0039] Não é muito eficaz em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}, {VAR:0102,0001,0000}, {VAR:0102,0002,0000} e {VAR:0102,0003,0000}...
+[0040] Mas não teve efeito em {VAR:0102,0000,0000}!
+[0041] Mas não teve efeito em {VAR:0102,0000,0000} selvagem!
+[0042] Mas não teve efeito em {VAR:0102,0000,0000} inimigo!
+[0043] Mas não teve efeito em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0044] O Ataque de {VAR:0102,0000,0000} subiu!
+[0045] O Ataque de {VAR:0102,0000,0000} selvagem subiu!
+[0046] O Ataque de {VAR:0102,0000,0000} inimigo subiu!
+[0047] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu!
+[0048] A Defesa de {VAR:0102,0000,0000} subiu!
+[0049] A Defesa de {VAR:0102,0000,0000} selvagem subiu!
+[0050] A Defesa de {VAR:0102,0000,0000} inimigo subiu!
+[0051] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu!
+[0052] O Atq. Esp. de {VAR:0102,0000,0000} subiu!
+[0053] O Atq. Esp. de {VAR:0102,0000,0000} selvagem subiu!
+[0054] O Atq. Esp. de {VAR:0102,0000,0000} inimigo subiu!
+[0055] O Atq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu!
+[0056] A Def. Esp. de {VAR:0102,0000,0000} subiu!
+[0057] A Def. Esp. de {VAR:0102,0000,0000} selvagem subiu!
+[0058] A Def. Esp. de {VAR:0102,0000,0000} inimigo subiu!
+[0059] A Def. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu!
+[0060] A Velocidade de {VAR:0102,0000,0000} subiu!
+[0061] A Velocidade de {VAR:0102,0000,0000} selvagem subiu!
+[0062] A Velocidade de {VAR:0102,0000,0000} inimigo subiu!
+[0063] A Velocidade de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu!
+[0064] A precisão de {VAR:0102,0000,0000} subiu!
+[0065] A precisão de {VAR:0102,0000,0000} selvagem subiu!
+[0066] A precisão de {VAR:0102,0000,0000} inimigo subiu!
+[0067] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu!
+[0068] A evasão de {VAR:0102,0000,0000} subiu!
+[0069] A evasão de {VAR:0102,0000,0000} selvagem subiu!
+[0070] A evasão de {VAR:0102,0000,0000} inimigo subiu!
+[0071] A evasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu!
+[0072] O Ataque de {VAR:0102,0000,0000} subiu muito!
+[0073] O Ataque de {VAR:0102,0000,0000} selvagem subiu muito!
+[0074] O Ataque de {VAR:0102,0000,0000} inimigo subiu muito!
+[0075] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu muito!
+[0076] A Defesa de {VAR:0102,0000,0000} subiu muito!
+[0077] A Defesa de {VAR:0102,0000,0000} selvagem subiu muito!
+[0078] A Defesa de {VAR:0102,0000,0000} inimigo subiu muito!
+[0079] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu muito!
+[0080] O Atq. Esp. de {VAR:0102,0000,0000} subiu muito!
+[0081] O Atq. Esp. de {VAR:0102,0000,0000} selvagem subiu muito!
+[0082] O Atq. Esp. de {VAR:0102,0000,0000} inimigo subiu muito!
+[0083] O Atq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu muito!
+[0084] A Def. Esp. de {VAR:0102,0000,0000} subiu muito!
+[0085] A Def. Esp. de {VAR:0102,0000,0000} selvagem subiu muito!
+[0086] A Def. Esp. de {VAR:0102,0000,0000} inimigo subiu muito!
+[0087] A Def. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu muito!
+[0088] A Velocidade de {VAR:0102,0000,0000} subiu muito!
+[0089] A Velocidade de {VAR:0102,0000,0000} selvagem subiu muito!
+[0090] A Velocidade de {VAR:0102,0000,0000} inimigo subiu muito!
+[0091] A Velocidade de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu muito!
+[0092] A precisão de {VAR:0102,0000,0000} subiu muito!
+[0093] A precisão de {VAR:0102,0000,0000} selvagem subiu muito!
+[0094] A precisão de {VAR:0102,0000,0000} inimigo subiu muito!
+[0095] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu muito!
+[0096] A evasão de {VAR:0102,0000,0000} subiu muito!
+[0097] A evasão de {VAR:0102,0000,0000} selvagem subiu muito!
+[0098] A evasão de {VAR:0102,0000,0000} inimigo subiu muito!
+[0099] A evasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu muito!
+[0100] O Ataque de {VAR:0102,0000,0000} disparou!
+[0101] O Ataque de {VAR:0102,0000,0000} selvagem subiu\ndrasticamente!
+[0102] O Ataque de {VAR:0102,0000,0000} inimigo subiu\ndrasticamente!
+[0103] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} disparou!
+[0104] A Defesa de {VAR:0102,0000,0000} disparou!
+[0105] A Defesa de {VAR:0102,0000,0000} selvagem subiu\ndrasticamente!
+[0106] A Defesa de {VAR:0102,0000,0000} inimigo subiu\ndrasticamente!
+[0107] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} disparou!
+[0108] O Atq. Esp. de {VAR:0102,0000,0000} disparou!
+[0109] O Atq. Esp. de {VAR:0102,0000,0000} selvagem subiu\ndrasticamente!
+[0110] O Atq. Esp. de {VAR:0102,0000,0000} inimigo subiu\ndrasticamente!
+[0111] O Atq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente!
+[0112] A Def. Esp. de {VAR:0102,0000,0000} disparou!
+[0113] A Def. Esp. de {VAR:0102,0000,0000} selvagem subiu\ndrasticamente!
+[0114] A Def. Esp. de {VAR:0102,0000,0000} inimigo subiu\ndrasticamente!
+[0115] A Def. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente!
+[0116] A Velocidade de {VAR:0102,0000,0000} disparou!
+[0117] A Velocidade de {VAR:0102,0000,0000} selvagem subiu\ndrasticamente!
+[0118] A Velocidade de {VAR:0102,0000,0000} inimigo subiu\ndrasticamente!
+[0119] A Velocidade de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente!
+[0120] A precisão de {VAR:0102,0000,0000} disparou!
+[0121] A precisão de {VAR:0102,0000,0000} selvagem subiu\ndrasticamente!
+[0122] A precisão de {VAR:0102,0000,0000} inimigo subiu\ndrasticamente!
+[0123] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente!
+[0124] A evasão de {VAR:0102,0000,0000} disparou!
+[0125] A evasão de {VAR:0102,0000,0000} selvagem subiu\ndrasticamente!
+[0126] A evasão de {VAR:0102,0000,0000} inimigo subiu\ndrasticamente!
+[0127] A evasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} disparou!
+[0128] O Ataque de {VAR:0102,0000,0000} caiu!
+[0129] O Ataque de {VAR:0102,0000,0000} selvagem caiu!
+[0130] O Ataque de {VAR:0102,0000,0000} inimigo caiu!
+[0131] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu!
+[0132] A Defesa de {VAR:0102,0000,0000} caiu!
+[0133] A Defesa de {VAR:0102,0000,0000} selvagem caiu!
+[0134] A Defesa de {VAR:0102,0000,0000} inimigo caiu!
+[0135] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu!
+[0136] O Atq. Esp. de {VAR:0102,0000,0000} caiu!
+[0137] O Atq. Esp. de {VAR:0102,0000,0000} selvagem caiu!
+[0138] O Atq. Esp. de {VAR:0102,0000,0000} inimigo caiu!
+[0139] O Atq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu!
+[0140] A Def. Esp. de {VAR:0102,0000,0000} caiu!
+[0141] A Def. Esp. de {VAR:0102,0000,0000} selvagem caiu!
+[0142] A Def. Esp. de {VAR:0102,0000,0000} inimigo caiu!
+[0143] A Def. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu!
+[0144] A Velocidade de {VAR:0102,0000,0000} caiu!
+[0145] A Velocidade de {VAR:0102,0000,0000} selvagem caiu!
+[0146] A Velocidade de {VAR:0102,0000,0000} inimigo caiu!
+[0147] A Velocidade de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu!
+[0148] A precisão de {VAR:0102,0000,0000} caiu!
+[0149] A precisão de {VAR:0102,0000,0000} selvagem caiu!
+[0150] A precisão de {VAR:0102,0000,0000} inimigo caiu!
+[0151] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu!
+[0152] A evasão de {VAR:0102,0000,0000} caiu!
+[0153] A evasão de {VAR:0102,0000,0000} selvagem caiu!
+[0154] A evasão de {VAR:0102,0000,0000} inimigo caiu!
+[0155] A evasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu!
+[0156] O Ataque de {VAR:0102,0000,0000} caiu muito!
+[0157] O Ataque de {VAR:0102,0000,0000} selvagem caiu muito!
+[0158] O Ataque de {VAR:0102,0000,0000} inimigo caiu muito!
+[0159] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu muito!
+[0160] A Defesa de {VAR:0102,0000,0000} caiu muito!
+[0161] A Defesa de {VAR:0102,0000,0000} selvagem caiu muito!
+[0162] A Defesa de {VAR:0102,0000,0000} inimigo caiu muito!
+[0163] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu muito!
+[0164] O Atq. Esp. de {VAR:0102,0000,0000} caiu muito!
+[0165] O Atq. Esp. de {VAR:0102,0000,0000} selvagem caiu muito!
+[0166] O Atq. Esp. de {VAR:0102,0000,0000} inimigo caiu muito!
+[0167] O Atq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu muito!
+[0168] A Def. Esp. de {VAR:0102,0000,0000} caiu muito!
+[0169] A Def. Esp. de {VAR:0102,0000,0000} selvagem caiu muito!
+[0170] A Def. Esp. de {VAR:0102,0000,0000} inimigo caiu muito!
+[0171] A Def. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu muito!
+[0172] A Velocidade de {VAR:0102,0000,0000} caiu muito!
+[0173] A Velocidade de {VAR:0102,0000,0000} selvagem caiu muito!
+[0174] A Velocidade de {VAR:0102,0000,0000} inimigo caiu muito!
+[0175] A Velocidade de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu muito!
+[0176] A precisão de {VAR:0102,0000,0000} caiu muito!
+[0177] A precisão de {VAR:0102,0000,0000} selvagem caiu muito!
+[0178] A precisão de {VAR:0102,0000,0000} inimigo caiu muito!
+[0179] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu muito!
+[0180] A evasão de {VAR:0102,0000,0000} caiu muito!
+[0181] A evasão de {VAR:0102,0000,0000} selvagem caiu muito!
+[0182] A evasão de {VAR:0102,0000,0000} inimigo caiu muito!
+[0183] A evasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu muito!
+[0184] O Ataque de {VAR:0102,0000,0000} despencou!
+[0185] O Ataque de {VAR:0102,0000,0000} selvagem caiu\ndrasticamente!
+[0186] O Ataque de {VAR:0102,0000,0000} inimigo caiu\ndrasticamente!
+[0187] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} despencou!
+[0188] A Defesa de {VAR:0102,0000,0000} despencou!
+[0189] A Defesa de {VAR:0102,0000,0000} selvagem caiu\ndrasticamente!
+[0190] A Defesa de {VAR:0102,0000,0000} inimigo caiu\ndrasticamente!
+[0191] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} despencou!
+[0192] O Atq. Esp. de {VAR:0102,0000,0000} despencou!
+[0193] O Atq. Esp. de {VAR:0102,0000,0000} selvagem caiu\ndrasticamente!
+[0194] O Atq. Esp. de {VAR:0102,0000,0000} inimigo caiu\ndrasticamente!
+[0195] O Atq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu\ndrasticamente!
+[0196] A Def. Esp. de {VAR:0102,0000,0000} despencou!
+[0197] A Def. Esp. de {VAR:0102,0000,0000} selvagem caiu\ndrasticamente!
+[0198] A Def. Esp. de {VAR:0102,0000,0000} inimigo caiu\ndrasticamente!
+[0199] A Def. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu\ndrasticamente!
+[0200] A Velocidade de {VAR:0102,0000,0000} despencou!
+[0201] A Velocidade de {VAR:0102,0000,0000} selvagem caiu\ndrasticamente!
+[0202] A Velocidade de {VAR:0102,0000,0000} inimigo caiu\ndrasticamente!
+[0203] A Velocidade de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu\ndrasticamente!
+[0204] A precisão de {VAR:0102,0000,0000} despencou!
+[0205] A precisão de {VAR:0102,0000,0000} selvagem caiu\ndrasticamente!
+[0206] A precisão de {VAR:0102,0000,0000} inimigo caiu\ndrasticamente!
+[0207] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} despencou!
+[0208] A evasão de {VAR:0102,0000,0000} despencou!
+[0209] A evasão de {VAR:0102,0000,0000} selvagem caiu\ndrasticamente!
+[0210] A evasão de {VAR:0102,0000,0000} inimigo caiu\ndrasticamente!
+[0211] A evasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} despencou!
+[0212] O Ataque de {VAR:0102,0000,0000} não pode subir mais!
+[0213] O Ataque de {VAR:0102,0000,0000} selvagem não pode subir\nmais!
+[0214] O Ataque de {VAR:0102,0000,0000} inimigo não pode subir\nmais!
+[0215] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode subir mais!
+[0216] A Defesa de {VAR:0102,0000,0000} não pode subir mais!
+[0217] A Defesa de {VAR:0102,0000,0000} selvagem não pode subir\nmais!
+[0218] A Defesa de {VAR:0102,0000,0000} inimigo não pode subir\nmais!
+[0219] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode subir mais!
+[0220] O Atq. Esp. de {VAR:0102,0000,0000} não pode subir mais!
+[0221] O Atq. Esp. de {VAR:0102,0000,0000} selvagem não pode\nsubir mais!
+[0222] O Atq. Esp. de {VAR:0102,0000,0000} inimigo não pode subir\nmais!
+[0223] O Atq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode subir\nmais!
+[0224] A Def. Esp. de {VAR:0102,0000,0000} não pode subir mais!
+[0225] A Def. Esp. de {VAR:0102,0000,0000} selvagem não pode\nsubir mais!
+[0226] A Def. Esp. de {VAR:0102,0000,0000} inimigo não pode subir\nmais!
+[0227] A Def. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode subir\nmais!
+[0228] A Velocidade de {VAR:0102,0000,0000} não pode subir mais!
+[0229] A Velocidade de {VAR:0102,0000,0000} selvagem não pode\nsubir mais!
+[0230] A Velocidade de {VAR:0102,0000,0000} inimigo não pode\nsubir mais!
+[0231] A Velocidade de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode subir\nmais!
+[0232] A precisão de {VAR:0102,0000,0000} não pode subir mais!
+[0233] A precisão de {VAR:0102,0000,0000} selvagem não pode subir\nmais!
+[0234] A precisão de {VAR:0102,0000,0000} inimigo não pode subir\nmais!
+[0235] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode subir\nmais!
+[0236] A evasão de {VAR:0102,0000,0000} não pode subir mais!
+[0237] A evasão de {VAR:0102,0000,0000} selvagem não pode subir\nmais!
+[0238] A evasão de {VAR:0102,0000,0000} inimigo não pode subir\nmais!
+[0239] A evasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode subir mais!
+[0240] O Ataque de {VAR:0102,0000,0000} não pode cair mais!
+[0241] O Ataque de {VAR:0102,0000,0000} selvagem não pode cair\nmais!
+[0242] O Ataque de {VAR:0102,0000,0000} inimigo não pode cair\nmais!
+[0243] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair mais!
+[0244] A Defesa de {VAR:0102,0000,0000} não pode cair mais!
+[0245] A Defesa de {VAR:0102,0000,0000} selvagem não pode cair\nmais!
+[0246] A Defesa de {VAR:0102,0000,0000} inimigo não pode cair\nmais!
+[0247] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair mais!
+[0248] O Atq. Esp. de {VAR:0102,0000,0000} não pode cair mais!
+[0249] O Atq. Esp. de {VAR:0102,0000,0000} selvagem não pode cair\nmais!
+[0250] O Atq. Esp. de {VAR:0102,0000,0000} inimigo não pode cair\nmais!
+[0251] O Atq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair\nmais!
+[0252] A Def. Esp. de {VAR:0102,0000,0000} não pode cair mais!
+[0253] A Def. Esp. de {VAR:0102,0000,0000} selvagem não pode cair\nmais!
+[0254] A Def. Esp. de {VAR:0102,0000,0000} inimigo não pode cair\nmais!
+[0255] A Def. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair\nmais!
+[0256] A Velocidade de {VAR:0102,0000,0000} não pode cair mais!
+[0257] A Velocidade de {VAR:0102,0000,0000} selvagem não pode\ncair mais!
+[0258] A Velocidade de {VAR:0102,0000,0000} inimigo não pode cair\nmais!
+[0259] A Velocidade de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair\nmais!
+[0260] A precisão de {VAR:0102,0000,0000} não pode cair mais!
+[0261] A precisão de {VAR:0102,0000,0000} selvagem não pode cair\nmais!
+[0262] A precisão de {VAR:0102,0000,0000} inimigo não pode cair\nmais!
+[0263] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair mais!
+[0264] A evasão de {VAR:0102,0000,0000} não pode cair mais!
+[0265] A evasão de {VAR:0102,0000,0000} selvagem não pode cair\nmais!
+[0266] A evasão de {VAR:0102,0000,0000} inimigo não pode cair\nmais!
+[0267] A evasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair mais!
+[0268] As mudanças de status de {VAR:0102,0000,0000} foram\nremovidas!
+[0269] As mudanças de status de {VAR:0102,0000,0000} selvagem\nforam removidas!
+[0270] As mudanças de status de {VAR:0102,0000,0000} inimigo\nforam removidas!
+[0271] As mudanças de status de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foram\nremovidas!
+[0272] Os status de {VAR:0102,0000,0000} não podem cair!
+[0273] Os status de {VAR:0102,0000,0000} selvagem não podem cair!
+[0274] Os status de {VAR:0102,0000,0000} inimigo não podem cair!
+[0275] Os status de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não podem cair!
+[0276] O Ataque de {VAR:0102,0000,0000} não pode cair!
+[0277] O Ataque de {VAR:0102,0000,0000} selvagem não pode cair!
+[0278] O Ataque de {VAR:0102,0000,0000} inimigo não pode cair!
+[0279] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair!
+[0280] A Defesa de {VAR:0102,0000,0000} não pode cair!
+[0281] A Defesa de {VAR:0102,0000,0000} selvagem não pode cair!
+[0282] A Defesa de {VAR:0102,0000,0000} inimigo não pode cair!
+[0283] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair!
+[0284] A precisão de {VAR:0102,0000,0000} não pode cair!
+[0285] A precisão de {VAR:0102,0000,0000} selvagem não pode cair!
+[0286] A precisão de {VAR:0102,0000,0000} inimigo não pode cair!
+[0287] A precisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode cair!
+[0288] Parece não afetar {VAR:0102,0000,0000}...
+[0289] Parece não afetar {VAR:0102,0000,0000} selvagem...
+[0290] Parece não afetar {VAR:0102,0000,0000} inimigo...
+[0291] Parece não afetar {VAR:0102,0000,0000} de {VAR:0100,000A,0000}...
+[0292] {VAR:0102,0000,0000} desviou do ataque!
+[0293] {VAR:0102,0000,0000} selvagem desviou do ataque!
+[0294] {VAR:0102,0000,0000} inimigo desviou do ataque!
+[0295] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} desviou do ataque!
+[0296] Não teve efeito nenhum em {VAR:0102,0000,0000}!
+[0297] Não teve efeito nenhum em {VAR:0102,0000,0000} selvagem!
+[0298] Não teve efeito nenhum em {VAR:0102,0000,0000} inimigo!
+[0299] Não teve efeito nenhum em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0300] O {VAR:0109,0001,0000} enfraqueceu o dano em {VAR:0102,0000,0000}!
+[0301] O {VAR:0109,0001,0000} enfraqueceu o dano em {VAR:0102,0000,0000} selvagem!
+[0302] O {VAR:0109,0001,0000} enfraqueceu o dano em {VAR:0102,0000,0000} inimigo!
+[0303] O {VAR:0109,0001,0000} enfraqueceu o dano em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0304] {VAR:0102,0000,0000} se transformou!
+[0305] {VAR:0102,0000,0000} selvagem se transformou!
+[0306] {VAR:0102,0000,0000} inimigo se transformou!
+[0307] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se transformou!
+[0308] {VAR:0102,0000,0000} derrubou seu {VAR:0109,0001,0000}!
+[0309] {VAR:0102,0000,0000} selvagem derrubou seu {VAR:0109,0001,0000}!
+[0310] {VAR:0102,0000,0000} inimigo derrubou seu {VAR:0109,0001,0000}!
+[0311] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} derrubou seu {VAR:0109,0001,0000}!
+[0312] Os status de {VAR:0102,0000,0000} voltaram ao normal!
+[0313] Os status de {VAR:0102,0000,0000} selvagem voltaram ao\nnormal!
+[0314] Os status de {VAR:0102,0000,0000} inimigo voltaram ao\nnormal!
+[0315] Os status de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} voltaram ao normal!
+[0316] {VAR:0102,0000,0000} foi para o centro!
+[0317] {VAR:0102,0000,0000} selvagem foi para o centro!
+[0318] {VAR:0102,0000,0000} inimigo foi para o centro!
+[0319] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi para o centro!
+[0320] {VAR:0102,0000,0000} envenenou!
+[0321] {VAR:0102,0000,0000} selvagem envenenou!
+[0322] {VAR:0102,0000,0000} inimigo envenenou!
+[0323] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} envenenou!
+[0324] {VAR:0102,0000,0000} foi gravemente envenenado!
+[0325] {VAR:0102,0000,0000} selvagem foi gravemente envenenado!
+[0326] {VAR:0102,0000,0000} inimigo foi gravemente envenenado!
+[0327] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi gravemente envenenado!
+[0328] O {VAR:0109,0001,0000} envenenou gravemente {VAR:0102,0000,0000}!
+[0329] O {VAR:0109,0001,0000} envenenou gravemente {VAR:0102,0000,0000} selvagem!
+[0330] O {VAR:0109,0001,0000} envenenou gravemente {VAR:0102,0000,0000} inimigo!
+[0331] O {VAR:0109,0001,0000} envenenou gravemente {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0332] {VAR:0102,0000,0000} sofreu dano do veneno!
+[0333] {VAR:0102,0000,0000} selvagem sofreu dano do veneno!
+[0334] {VAR:0102,0000,0000} inimigo sofreu dano do veneno!
+[0335] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sofreu dano do veneno!
+[0336] {VAR:0102,0000,0000} se curou do envenenamento!
+[0337] {VAR:0102,0000,0000} selvagem se curou do envenenamento!
+[0338] {VAR:0102,0000,0000} inimigo se curou do envenenamento!
+[0339] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se curou do envenenamento!
+[0340] {VAR:0102,0000,0000} já está envenenado.
+[0341] {VAR:0102,0000,0000} selvagem já está envenenado.
+[0342] {VAR:0102,0000,0000} inimigo já está envenenado.
+[0343] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} já está envenenado.
+[0344] {VAR:0102,0000,0000} não pode ser envenenado!
+[0345] {VAR:0102,0000,0000} selvagem não pode ser envenenado!
+[0346] {VAR:0102,0000,0000} inimigo não pode ser envenenado!
+[0347] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode ser envenenado!
+[0348] {VAR:0102,0000,0000} sofreu uma queimadura!
+[0349] {VAR:0102,0000,0000} selvagem sofreu uma queimadura!
+[0350] {VAR:0102,0000,0000} inimigo sofreu uma queimadura!
+[0351] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sofreu uma queimadura!
+[0352] {VAR:0102,0000,0000} se queimou com o {VAR:0109,0001,0000}!
+[0353] {VAR:0102,0000,0000} selvagem se queimou com o {VAR:0109,0001,0000}!
+[0354] {VAR:0102,0000,0000} inimigo se queimou com o {VAR:0109,0001,0000}!
+[0355] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se queimou com o {VAR:0109,0001,0000}!
+[0356] {VAR:0102,0000,0000} sofreu dano da queimadura!
+[0357] {VAR:0102,0000,0000} selvagem sofreu dano da queimadura!
+[0358] {VAR:0102,0000,0000} inimigo sofreu dano da queimadura!
+[0359] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sofreu dano da queimadura!
+[0360] A queimadura de {VAR:0102,0000,0000} foi curada!
+[0361] A queimadura de {VAR:0102,0000,0000} selvagem foi curada!
+[0362] A queimadura de {VAR:0102,0000,0000} inimigo foi curada!
+[0363] A queimadura de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi curada!
+[0364] {VAR:0102,0000,0000} já está queimado.
+[0365] {VAR:0102,0000,0000} selvagem já está queimado.
+[0366] {VAR:0102,0000,0000} inimigo já está queimado.
+[0367] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} já está queimado.
+[0368] {VAR:0102,0000,0000} não pode ser queimado!
+[0369] {VAR:0102,0000,0000} selvagem não pode ser queimado!
+[0370] {VAR:0102,0000,0000} inimigo não pode ser queimado!
+[0371] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode ser queimado!
+[0372] {VAR:0102,0000,0000} está paralisado! Talvez não consiga\nagir!
+[0373] {VAR:0102,0000,0000} selvagem está paralisado! Talvez não\nconsiga agir!
+[0374] {VAR:0102,0000,0000} inimigo está paralisado! Talvez não\nconsiga agir!
+[0375] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está paralisado! Talvez não\nconsiga agir!
+[0376] {VAR:0102,0000,0000} está paralisado! Não consegue se\nmover!
+[0377] {VAR:0102,0000,0000} selvagem está paralisado! Não\nconsegue se mover!
+[0378] {VAR:0102,0000,0000} inimigo está paralisado! Não consegue\nse mover!
+[0379] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está paralisado! Não consegue se\nmover!
+[0380] {VAR:0102,0000,0000} se curou da paralisia!
+[0381] {VAR:0102,0000,0000} selvagem se curou da paralisia!
+[0382] {VAR:0102,0000,0000} inimigo se curou da paralisia!
+[0383] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se curou da paralisia!
+[0384] {VAR:0102,0000,0000} já está paralisado.
+[0385] {VAR:0102,0000,0000} selvagem já está paralisado.
+[0386] {VAR:0102,0000,0000} inimigo já está paralisado.
+[0387] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} já está paralisado.
+[0388] {VAR:0102,0000,0000} não pode ser paralisado!
+[0389] {VAR:0102,0000,0000} selvagem não pode ser paralisado!
+[0390] {VAR:0102,0000,0000} inimigo não pode ser paralisado!
+[0391] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode ser paralisado!
+[0392] {VAR:0102,0000,0000} foi congelado!
+[0393] {VAR:0102,0000,0000} selvagem foi congelado!
+[0394] {VAR:0102,0000,0000} inimigo foi congelado!
+[0395] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi congelado!
+[0396] {VAR:0102,0000,0000} está congelado!
+[0397] {VAR:0102,0000,0000} selvagem está congelado!
+[0398] {VAR:0102,0000,0000} inimigo está congelado!
+[0399] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está congelado!
+[0400] {VAR:0102,0000,0000} descongelou!
+[0401] {VAR:0102,0000,0000} selvagem descongelou!
+[0402] {VAR:0102,0000,0000} inimigo descongelou!
+[0403] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} descongelou!
+[0404] {VAR:0102,0000,0000} já está congelado.
+[0405] {VAR:0102,0000,0000} selvagem já está congelado.
+[0406] {VAR:0102,0000,0000} inimigo já está congelado.
+[0407] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} já está congelado.
+[0408] {VAR:0102,0000,0000} não pode ser congelado!
+[0409] {VAR:0102,0000,0000} selvagem não pode ser congelado!
+[0410] {VAR:0102,0000,0000} inimigo não pode ser congelado!
+[0411] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode ser congelado!
+[0412] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} derreteu o gelo!
+[0413] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} selvagem derreteu o gelo!
+[0414] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} inimigo derreteu o gelo!
+[0415] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} derreteu o gelo!
+[0416] {VAR:0102,0000,0000} adormeceu!
+[0417] {VAR:0102,0000,0000} selvagem adormeceu!
+[0418] {VAR:0102,0000,0000} inimigo adormeceu!
+[0419] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} adormeceu!
+[0420] {VAR:0102,0000,0000} está dormindo profundamente.
+[0421] {VAR:0102,0000,0000} selvagem está dormindo profundamente.
+[0422] {VAR:0102,0000,0000} inimigo está dormindo profundamente.
+[0423] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está dormindo profundamente.
+[0424] {VAR:0102,0000,0000} acordou!
+[0425] {VAR:0102,0000,0000} selvagem acordou!
+[0426] {VAR:0102,0000,0000} inimigo acordou!
+[0427] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} acordou!
+[0428] {VAR:0102,0000,0000} já está dormindo.
+[0429] {VAR:0102,0000,0000} selvagem já está dormindo.
+[0430] {VAR:0102,0000,0000} inimigo já está dormindo.
+[0431] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} já está dormindo.
+[0432] {VAR:0102,0000,0000} não pode dormir!
+[0433] {VAR:0102,0000,0000} selvagem não pode dormir!
+[0434] {VAR:0102,0000,0000} inimigo não pode dormir!
+[0435] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode dormir!
+[0436] {VAR:0102,0000,0000} começou a ter um pesadelo!
+[0437] {VAR:0102,0000,0000} selvagem começou a ter um pesadelo!
+[0438] {VAR:0102,0000,0000} inimigo começou a ter um pesadelo!
+[0439] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} começou a ter um pesadelo!
+[0440] {VAR:0102,0000,0000} está preso em um pesadelo!
+[0441] {VAR:0102,0000,0000} selvagem está preso em um pesadelo!
+[0442] {VAR:0102,0000,0000} inimigo está preso em um pesadelo!
+[0443] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está preso em um pesadelo!
+[0444] {VAR:0102,0000,0000} se apaixonou!
+[0445] {VAR:0102,0000,0000} selvagem se apaixonou!
+[0446] {VAR:0102,0000,0000} inimigo se apaixonou!
+[0447] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se apaixonou!
+[0448] {VAR:0102,0000,0000} se apaixonou por causa do {VAR:0109,0001,0000}!
+[0449] {VAR:0102,0000,0000} selvagem se apaixonou por causa do {VAR:0109,0001,0000}!
+[0450] {VAR:0102,0000,0000} inimigo se apaixonou por causa do {VAR:0109,0001,0000}!
+[0451] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se apaixonou por causa do {VAR:0109,0001,0000}!
+[0452] {VAR:0102,0000,0000} se apaixonou por {VAR:0102,0001,0000}!
+[0453] {VAR:0102,0000,0000} selvagem se apaixonou por {VAR:0102,0001,0000}!
+[0454] {VAR:0102,0000,0000} inimigo se apaixonou por {VAR:0102,0001,0000}!
+[0455] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se apaixonou por {VAR:0102,0001,0000}!
+[0456] {VAR:0102,0000,0000} está imobilizado pelo amor!
+[0457] {VAR:0102,0000,0000} selvagem está imobilizado pelo amor!
+[0458] {VAR:0102,0000,0000} inimigo está imobilizado pelo amor!
+[0459] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está imobilizado pelo amor!
+[0460] {VAR:0102,0000,0000} superou a paixão!
+[0461] {VAR:0102,0000,0000} selvagem superou a paixão!
+[0462] {VAR:0102,0000,0000} inimigo superou a paixão!
+[0463] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} superou a paixão!
+[0464] O status de {VAR:0102,0000,0000} voltou ao normal!
+[0465] O status de {VAR:0102,0000,0000} selvagem voltou ao\nnormal!
+[0466] O status de {VAR:0102,0000,0000} inimigo voltou ao normal!
+[0467] O status de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} voltou ao normal!
+[0468] {VAR:0102,0000,0000} confundiu-se!
+[0469] {VAR:0102,0000,0000} selvagem confundiu-se!
+[0470] {VAR:0102,0000,0000} inimigo confundiu-se!
+[0471] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} confundiu-se!
+[0472] {VAR:0102,0000,0000} está confuso!
+[0473] {VAR:0102,0000,0000} selvagem está confuso!
+[0474] {VAR:0102,0000,0000} inimigo está confuso!
+[0475] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está confuso!
+[0476] {VAR:0102,0000,0000} saiu da confusão!
+[0477] {VAR:0102,0000,0000} selvagem saiu da confusão!
+[0478] {VAR:0102,0000,0000} inimigo saiu da confusão!
+[0479] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} saiu da confusão!
+[0480] {VAR:0102,0000,0000} já está confuso.
+[0481] {VAR:0102,0000,0000} selvagem já está confuso.
+[0482] {VAR:0102,0000,0000} inimigo já está confuso.
+[0483] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} já está confuso.
+[0484] {VAR:0102,0000,0000} não pode ficar confuso!
+[0485] {VAR:0102,0000,0000} selvagem não pode ficar confuso!
+[0486] {VAR:0102,0000,0000} inimigo não pode ficar confuso!
+[0487] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode ficar confuso!
+[0488] {VAR:0102,0000,0000} ficou confuso de exaustão!
+[0489] {VAR:0102,0000,0000} selvagem ficou confuso de exaustão!
+[0490] {VAR:0102,0000,0000} inimigo ficou confuso de exaustão!
+[0491] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou confuso de exaustão!
+[0492] {VAR:0102,0000,0000} recuou e não pôde agir!
+[0493] {VAR:0102,0000,0000} selvagem recuou e não pôde agir!
+[0494] {VAR:0102,0000,0000} inimigo recuou e não pôde agir!
+[0495] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} recuou e não pôde agir!
+[0496] {VAR:0102,0000,0000} perdeu o foco e não agiu!
+[0497] {VAR:0102,0000,0000} selvagem perdeu o foco e não agiu!
+[0498] {VAR:0102,0000,0000} inimigo perdeu o foco e não agiu!
+[0499] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} perdeu o foco e não agiu!
+[0500] {VAR:0102,0000,0000} foi identificado!
+[0501] {VAR:0102,0000,0000} selvagem foi identificado!
+[0502] {VAR:0102,0000,0000} inimigo foi identificado!
+[0503] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi identificado!
+[0504] {VAR:0102,0000,0000} sofreu dano de {VAR:0107,0001,0000}!
+[0505] {VAR:0102,0000,0000} selvagem sofreu dano de {VAR:0107,0001,0000}!
+[0506] {VAR:0102,0000,0000} inimigo sofreu dano de {VAR:0107,0001,0000}!
+[0507] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sofreu dano de {VAR:0107,0001,0000}!
+[0508] {VAR:0102,0000,0000} se livrou de {VAR:0107,0001,0000}!
+[0509] {VAR:0102,0000,0000} selvagem se livrou de {VAR:0107,0001,0000}!
+[0510] {VAR:0102,0000,0000} inimigo se livrou de {VAR:0107,0001,0000}!
+[0511] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se livrou de {VAR:0107,0001,0000}!
+[0512] {VAR:0102,0000,0000} sofreu dano de recuo!
+[0513] {VAR:0102,0000,0000} selvagem sofreu dano de recuo!
+[0514] {VAR:0102,0000,0000} inimigo sofreu dano de recuo!
+[0515] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sofreu dano de recuo!
+[0516] Copiou {VAR:0106,0001,0000} de {VAR:0102,0000,0000}!
+[0517] Copiou {VAR:0106,0001,0000} de {VAR:0102,0000,0000} selvagem!
+[0518] Copiou {VAR:0106,0001,0000} de {VAR:0102,0000,0000} inimigo!
+[0519] Copiou {VAR:0106,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0520] {VAR:FF00,0001}Um golpe crítico{VAR:FF00,0000} em {VAR:0102,0000,0000}{VAR:FF00,0001}!{VAR:FF00,0000}
+[0521] {VAR:FF00,0001}Um golpe crítico{VAR:FF00,0000} em {VAR:0102,0000,0000} selvagem{VAR:FF00,0001}!{VAR:FF00,0000}
+[0522] {VAR:FF00,0001}Um golpe crítico{VAR:FF00,0000} em {VAR:0102,0000,0000} inimigo{VAR:FF00,0001}!{VAR:FF00,0000}
+[0523] {VAR:FF00,0001}Um golpe crítico{VAR:FF00,0000} em {VAR:0102,0000,0000} de {VAR:0100,000A,0000}{VAR:FF00,0001}!{VAR:FF00,0000}
+[0524] O HP de {VAR:0102,0000,0000} foi restaurado.
+[0525] O HP de {VAR:0102,0000,0000} selvagem foi restaurado.
+[0526] O HP de {VAR:0102,0000,0000} inimigo foi restaurado.
+[0527] O HP de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi restaurado.
+[0528] {VAR:0102,0000,0000} restaurou o PP de {VAR:0107,0001,0000}!
+[0529] {VAR:0102,0000,0000} selvagem restaurou o PP de {VAR:0107,0001,0000}!
+[0530] {VAR:0102,0000,0000} inimigo restaurou o PP de {VAR:0107,0001,0000}!
+[0531] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} restaurou o PP de {VAR:0107,0001,0000}!
+[0532] {VAR:0102,0000,0000} restaurou o PP de todos os golpes!
+[0533] {VAR:0102,0000,0000} selvagem restaurou o PP de todos os\ngolpes!
+[0534] {VAR:0102,0000,0000} inimigo restaurou o PP de todos os\ngolpes!
+[0535] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} restaurou o PP de todos os\ngolpes!
+[0536] {VAR:0102,0000,0000} é atingido pela tempestade de areia!
+[0537] {VAR:0102,0000,0000} selvagem é atingido pela tempestade\nde areia!
+[0538] {VAR:0102,0000,0000} inimigo é atingido pela tempestade de\nareia!
+[0539] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} é atingido pela tempestade de\nareia!
+[0540] {VAR:0102,0000,0000} é atingido pelo granizo!
+[0541] {VAR:0102,0000,0000} selvagem é atingido pelo granizo!
+[0542] {VAR:0102,0000,0000} inimigo é atingido pelo granizo!
+[0543] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} é atingido pelo granizo!
+[0544] {VAR:0102,0000,0000} sofreu dano!
+[0545] {VAR:0102,0000,0000} selvagem sofreu dano!
+[0546] {VAR:0102,0000,0000} inimigo sofreu dano!
+[0547] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sofreu dano!
+[0548] A Ability de {VAR:0102,0000,0000} virou {VAR:0106,0001,0000}!
+[0549] A Ability de {VAR:0102,0000,0000} selvagem virou {VAR:0106,0001,0000}!
+[0550] A Ability de {VAR:0102,0000,0000} inimigo virou {VAR:0106,0001,0000}!
+[0551] A Ability de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} virou {VAR:0106,0001,0000}!
+[0552] {VAR:0102,0000,0000} flutua no ar com seu Air Balloon!
+[0553] {VAR:0102,0000,0000} selvagem flutua no ar com seu Air\nBalloon!
+[0554] {VAR:0102,0000,0000} inimigo flutua no ar com seu Air\nBalloon!
+[0555] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} flutua no ar com seu Air Balloon!
+[0556] O Air Balloon de {VAR:0102,0000,0000} estourou!
+[0557] O Air Balloon de {VAR:0102,0000,0000} selvagem estourou!
+[0558] O Air Balloon de {VAR:0102,0000,0000} inimigo estourou!
+[0559] O Air Balloon de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} estourou!
+[0560] {VAR:0102,0000,0000} foi trocado pelo Eject Button!
+[0561] {VAR:0102,0000,0000} selvagem foi trocado pelo Eject\nButton!
+[0562] {VAR:0102,0000,0000} inimigo foi trocado pelo Eject\nButton!
+[0563] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi trocado pelo Eject Button!
+[0564] {VAR:0102,0000,0000} ergueu seu Red Card contra {VAR:0102,0001,0000}!
+[0565] {VAR:0102,0000,0000} ergueu seu Red Card contra {VAR:0102,0001,0000} selvagem!
+[0566] {VAR:0102,0000,0000} ergueu seu Red Card contra {VAR:0102,0001,0000} inimigo!
+[0567] {VAR:0102,0000,0000} ergueu seu Red Card contra {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[0568] {VAR:0102,0000,0000} selvagem ergueu seu Red Card contra {VAR:0102,0001,0000}!
+[0569] {VAR:0102,0000,0000} selvagem ergueu seu Red Card contra {VAR:0102,0001,0000}\nselvagem!
+[0570] {VAR:0102,0000,0000} inimigo ergueu seu Red Card contra {VAR:0102,0001,0000}!
+[0571] {VAR:0102,0000,0000} inimigo ergueu seu Red Card contra {VAR:0102,0001,0000}\ninimigo!
+[0572] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ergueu seu Red Card contra {VAR:0102,0001,0000}!
+[0573] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ergueu seu Red Card contra {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[0574] {VAR:0102,0000,0000} se feriu com o Rocky Helmet!
+[0575] {VAR:0102,0000,0000} selvagem se feriu com o Rocky Helmet!
+[0576] {VAR:0102,0000,0000} inimigo se feriu com o Rocky Helmet!
+[0577] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se feriu com o Rocky Helmet!
+[0578] O poder dos golpes Fire de {VAR:0102,0000,0000} subiu!
+[0579] O poder dos golpes Fire de {VAR:0102,0000,0000} selvagem\nsubiu!
+[0580] O poder dos golpes Fire de {VAR:0102,0000,0000} inimigo\nsubiu!
+[0581] O poder dos golpes Fire de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu!
+[0582] {VAR:0102,0000,0000} se feriu!
+[0583] {VAR:0102,0000,0000} selvagem se feriu!
+[0584] {VAR:0102,0000,0000} inimigo se feriu!
+[0585] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se feriu!
+[0586] Percebeu o {VAR:0107,0001,0000} de {VAR:0102,0000,0000}!
+[0587] Percebeu o {VAR:0107,0001,0000} de {VAR:0102,0000,0000} selvagem!
+[0588] Percebeu o {VAR:0107,0001,0000} de {VAR:0102,0000,0000} inimigo!
+[0589] Percebeu o {VAR:0107,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0590] {VAR:0102,0000,0000} estremeceu!
+[0591] {VAR:0102,0000,0000} selvagem estremeceu!
+[0592] {VAR:0102,0000,0000} inimigo estremeceu!
+[0593] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} estremeceu!
+[0594] {VAR:0102,0000,0000} revistou {VAR:0102,0001,0000} e achou seu {VAR:0109,0002,0000}!
+[0595] {VAR:0102,0000,0000} selvagem revistou {VAR:0102,0001,0000} e achou seu {VAR:0109,0002,0000}!
+[0596] {VAR:0102,0000,0000} inimigo revistou {VAR:0102,0001,0000} e achou seu {VAR:0109,0002,0000}!
+[0597] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} revistou {VAR:0102,0001,0000} e achou seu {VAR:0109,0002,0000}!
+[0598] {VAR:0102,0000,0000} quebra o molde!
+[0599] {VAR:0102,0000,0000} selvagem quebra o molde!
+[0600] {VAR:0102,0000,0000} inimigo quebra o molde!
+[0601] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} quebra o molde!
+[0602] {VAR:0102,0000,0000} está vadiando!
+[0603] {VAR:0102,0000,0000} selvagem está vadiando!
+[0604] {VAR:0102,0000,0000} inimigo está vadiando!
+[0605] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está vadiando!
+[0606] {VAR:0102,0000,0000} recebeu o ataque!
+[0607] {VAR:0102,0000,0000} selvagem recebeu o ataque!
+[0608] {VAR:0102,0000,0000} inimigo recebeu o ataque!
+[0609] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} recebeu o ataque!
+[0610] {VAR:0102,0000,0000} continua acordado!
+[0611] {VAR:0102,0000,0000} selvagem continua acordado!
+[0612] {VAR:0102,0000,0000} inimigo continua acordado!
+[0613] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} continua acordado!
+[0614] {VAR:0102,0000,0000} se fixou com suas ventosas!
+[0615] {VAR:0102,0000,0000} selvagem se fixou com suas ventosas!
+[0616] {VAR:0102,0000,0000} inimigo se fixou com suas ventosas!
+[0617] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se fixou com suas ventosas!
+[0618] {VAR:0102,0000,0000} sugou a gosma líquida!
+[0619] {VAR:0102,0000,0000} selvagem sugou a gosma líquida!
+[0620] {VAR:0102,0000,0000} inimigo sugou a gosma líquida!
+[0621] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sugou a gosma líquida!
+[0622] Roubou {VAR:0109,0001,0000} de {VAR:0102,0000,0000}!
+[0623] Roubou {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem!
+[0624] Roubou {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo!
+[0625] Roubou {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0626] A Ability de {VAR:0102,0000,0000} virou Mummy!
+[0627] A Ability de {VAR:0102,0000,0000} selvagem virou Mummy!
+[0628] A Ability de {VAR:0102,0000,0000} inimigo virou Mummy!
+[0629] A Ability de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} virou Mummy!
+[0630] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} foi rebatido!
+[0631] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} selvagem foi rebatido!
+[0632] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} inimigo foi rebatido!
+[0633] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi rebatido!
+[0634] {VAR:0102,0000,0000} evita ataques de seu Pokémon aliado!
+[0635] {VAR:0102,0000,0000} selvagem evita ataques de seu Pokémon\naliado!
+[0636] {VAR:0102,0000,0000} inimigo evita ataques de seu Pokémon\naliado!
+[0637] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} evita ataques de seu Pokémon\naliado!
+[0638] {VAR:0102,0000,0000} envenenou!
+[0639] {VAR:0102,0000,0000} selvagem envenenou!
+[0640] {VAR:0102,0000,0000} inimigo envenenou!
+[0641] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} envenenou!
+[0642] {VAR:0102,0000,0000} colheu um {VAR:0109,0001,0000}!
+[0643] {VAR:0102,0000,0000} selvagem colheu um {VAR:0109,0001,0000}!
+[0644] {VAR:0102,0000,0000} inimigo colheu um {VAR:0109,0001,0000}!
+[0645] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} colheu um {VAR:0109,0001,0000}!
+[0646] A ilusão de {VAR:0102,0000,0000} acabou!
+[0647] A ilusão de {VAR:0102,0000,0000} selvagem acabou!
+[0648] A ilusão de {VAR:0102,0000,0000} inimigo acabou!
+[0649] A ilusão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} acabou!
+[0650] {VAR:0102,0000,0000} maximizou seu Ataque!
+[0651] {VAR:0102,0000,0000} selvagem maximizou seu Ataque!
+[0652] {VAR:0102,0000,0000} inimigo maximizou seu Ataque!
+[0653] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} maximizou seu Ataque!
+[0654] {VAR:0102,0000,0000} está preso em um pesadelo!
+[0655] {VAR:0102,0000,0000} selvagem está preso em um pesadelo!
+[0656] {VAR:0102,0000,0000} inimigo está preso em um pesadelo!
+[0657] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está preso em um pesadelo!
+[0658] {VAR:0102,0000,0000} está exercendo sua pressão!
+[0659] {VAR:0102,0000,0000} selvagem está exercendo sua pressão!
+[0660] {VAR:0102,0000,0000} inimigo está exercendo sua pressão!
+[0661] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está exercendo sua pressão!
+[0662] {VAR:0102,0000,0000} achou um {VAR:0109,0001,0000}!
+[0663] {VAR:0102,0000,0000} selvagem achou um {VAR:0109,0001,0000}!
+[0664] {VAR:0102,0000,0000} inimigo achou um {VAR:0109,0001,0000}!
+[0665] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} achou um {VAR:0109,0001,0000}!
+[0666] O item de {VAR:0102,0000,0000} não pode ser removido!
+[0667] O item de {VAR:0102,0000,0000} selvagem não pode ser\nremovido!
+[0668] O item de {VAR:0102,0000,0000} inimigo não pode ser\nremovido!
+[0669] O item de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode ser removido!
+[0670] {VAR:0102,0000,0000} não consegue engrenar!
+[0671] {VAR:0102,0000,0000} selvagem não consegue engrenar!
+[0672] {VAR:0102,0000,0000} inimigo não consegue engrenar!
+[0673] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não consegue engrenar!
+[0674] {VAR:0102,0000,0000} finalmente entrou no ritmo!
+[0675] {VAR:0102,0000,0000} selvagem finalmente entrou no ritmo!
+[0676] {VAR:0102,0000,0000} inimigo finalmente entrou no ritmo!
+[0677] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} finalmente entrou no ritmo!
+[0678] {VAR:0102,0000,0000} irradia uma aura explosiva!
+[0679] {VAR:0102,0000,0000} selvagem irradia uma aura explosiva!
+[0680] {VAR:0102,0000,0000} inimigo irradia uma aura explosiva!
+[0681] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} irradia uma aura explosiva!
+[0682] {VAR:0102,0000,0000} irradia uma aura flamejante!
+[0683] {VAR:0102,0000,0000} selvagem irradia uma aura flamejante!
+[0684] {VAR:0102,0000,0000} inimigo irradia uma aura flamejante!
+[0685] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} irradia uma aura flamejante!
+[0686] {VAR:0102,0000,0000} trocou Abilities com seu alvo!
+[0687] {VAR:0102,0000,0000} selvagem trocou Abilities com seu\nalvo!
+[0688] {VAR:0102,0000,0000} inimigo trocou Abilities com seu\nalvo!
+[0689] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} trocou Abilities com seu alvo!
+[0690] {VAR:0102,0000,0000} se preparou!
+[0691] {VAR:0102,0000,0000} selvagem se preparou!
+[0692] {VAR:0102,0000,0000} inimigo se preparou!
+[0693] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se preparou!
+[0694] {VAR:0102,0000,0000} resistiu ao golpe!
+[0695] {VAR:0102,0000,0000} selvagem resistiu ao golpe!
+[0696] {VAR:0102,0000,0000} inimigo resistiu ao golpe!
+[0697] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} resistiu ao golpe!
+[0698] {VAR:0102,0000,0000} se protegeu!
+[0699] {VAR:0102,0000,0000} selvagem se protegeu!
+[0700] {VAR:0102,0000,0000} inimigo se protegeu!
+[0701] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se protegeu!
+[0702] Atravessou a proteção de {VAR:0102,0000,0000}!
+[0703] Atravessou a proteção de {VAR:0102,0000,0000} selvagem!
+[0704] Atravessou a proteção de {VAR:0102,0000,0000} inimigo!
+[0705] Atravessou a proteção de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0706] {VAR:0102,0000,0000} se protegeu do ataque!
+[0707] {VAR:0102,0000,0000} selvagem se protegeu do ataque!
+[0708] {VAR:0102,0000,0000} inimigo se protegeu do ataque!
+[0709] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se protegeu do ataque!
+[0710] {VAR:0102,0000,0000} caiu na finta!
+[0711] {VAR:0102,0000,0000} selvagem caiu na finta!
+[0712] {VAR:0102,0000,0000} inimigo caiu na finta!
+[0713] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu na finta!
+[0714] {VAR:0102,0000,0000} voou bem alto!
+[0715] {VAR:0102,0000,0000} selvagem voou bem alto!
+[0716] {VAR:0102,0000,0000} inimigo voou bem alto!
+[0717] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} voou bem alto!
+[0718] A fúria de {VAR:0102,0000,0000} está aumentando!
+[0719] A fúria de {VAR:0102,0000,0000} selvagem está aumentando!
+[0720] A fúria de {VAR:0102,0000,0000} inimigo está aumentando!
+[0721] A fúria de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está aumentando!
+[0722] {VAR:0102,0000,0000} se escondeu na água!
+[0723] {VAR:0102,0000,0000} selvagem se escondeu na água!
+[0724] {VAR:0102,0000,0000} inimigo se escondeu na água!
+[0725] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se escondeu na água!
+[0726] {VAR:0102,0000,0000} cavou para baixo da terra!
+[0727] {VAR:0102,0000,0000} selvagem cavou para baixo da terra!
+[0728] {VAR:0102,0000,0000} inimigo cavou para baixo da terra!
+[0729] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} cavou para baixo da terra!
+[0730] {VAR:0102,0000,0000} sumiu num instante!
+[0731] {VAR:0102,0000,0000} selvagem sumiu num instante!
+[0732] {VAR:0102,0000,0000} inimigo sumiu num instante!
+[0733] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sumiu num instante!
+[0734] {VAR:0102,0000,0000} saltou para cima!
+[0735] {VAR:0102,0000,0000} selvagem saltou para cima!
+[0736] {VAR:0102,0000,0000} inimigo saltou para cima!
+[0737] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} saltou para cima!
+[0738] {VAR:0102,0000,0000} levantou um redemoinho!
+[0739] {VAR:0102,0000,0000} selvagem levantou um redemoinho!
+[0740] {VAR:0102,0000,0000} inimigo levantou um redemoinho!
+[0741] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} levantou um redemoinho!
+[0742] {VAR:0102,0000,0000} se cobriu com uma luz intensa!
+[0743] {VAR:0102,0000,0000} selvagem se cobriu com uma luz\nintensa!
+[0744] {VAR:0102,0000,0000} inimigo se cobriu com uma luz\nintensa!
+[0745] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se cobriu com uma luz intensa!
+[0746] {VAR:0102,0000,0000} absorveu luz!
+[0747] {VAR:0102,0000,0000} selvagem absorveu luz!
+[0748] {VAR:0102,0000,0000} inimigo absorveu luz!
+[0749] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} absorveu luz!
+[0750] {VAR:0102,0000,0000} recolheu a cabeça!
+[0751] {VAR:0102,0000,0000} selvagem recolheu a cabeça!
+[0752] {VAR:0102,0000,0000} inimigo recolheu a cabeça!
+[0753] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} recolheu a cabeça!
+[0754] {VAR:0102,0000,0000} recebeu um bis!
+[0755] {VAR:0102,0000,0000} selvagem recebeu um bis!
+[0756] {VAR:0102,0000,0000} inimigo recebeu um bis!
+[0757] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} recebeu um bis!
+[0758] O bis de {VAR:0102,0000,0000} acabou!
+[0759] O bis de {VAR:0102,0000,0000} selvagem acabou!
+[0760] O bis de {VAR:0102,0000,0000} inimigo acabou!
+[0761] O bis de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} acabou!
+[0762] A Ability de {VAR:0102,0000,0000} foi suprimida!
+[0763] A Ability de {VAR:0102,0000,0000} selvagem foi suprimida!
+[0764] A Ability de {VAR:0102,0000,0000} inimigo foi suprimida!
+[0765] A Ability de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi suprimida!
+[0766] {VAR:0102,0000,0000} caiu na provocação!
+[0767] {VAR:0102,0000,0000} selvagem caiu na provocação!
+[0768] {VAR:0102,0000,0000} inimigo caiu na provocação!
+[0769] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu na provocação!
+[0770] {VAR:0102,0000,0000} não pode usar {VAR:0107,0001,0000} após a provocação!
+[0771] {VAR:0102,0000,0000} selvagem não pode usar {VAR:0107,0001,0000} após a\nprovocação!
+[0772] {VAR:0102,0000,0000} inimigo não pode usar {VAR:0107,0001,0000} após a\nprovocação!
+[0773] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode usar {VAR:0107,0001,0000} após a provocação!
+[0774] {VAR:0102,0000,0000} superou a provocação!
+[0775] {VAR:0102,0000,0000} selvagem superou a provocação!
+[0776] {VAR:0102,0000,0000} inimigo superou a provocação!
+[0777] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} superou a provocação!
+[0778] {VAR:0102,0000,0000} sofreu tormento!
+[0779] {VAR:0102,0000,0000} selvagem sofreu tormento!
+[0780] {VAR:0102,0000,0000} inimigo sofreu tormento!
+[0781] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sofreu tormento!
+[0782] {VAR:0102,0000,0000} não pode repetir o golpe devido ao\ntormento!
+[0783] {VAR:0102,0000,0000} selvagem não pode repetir o golpe\ndevido ao tormento!
+[0784] {VAR:0102,0000,0000} inimigo não pode repetir o golpe\ndevido ao tormento!
+[0785] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode repetir o golpe devido\nao tormento!
+[0786] {VAR:0102,0000,0000} não está mais atormentado!
+[0787] {VAR:0102,0000,0000} selvagem não está mais atormentado!
+[0788] {VAR:0102,0000,0000} inimigo não está mais atormentado!
+[0789] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não está mais atormentado!
+[0790] {VAR:0102,0000,0000} selou golpes que o alvo divide com\nele!
+[0791] {VAR:0102,0000,0000} selvagem selou golpes que o alvo\ndivide com ele!
+[0792] {VAR:0102,0000,0000} inimigo selou golpes que o alvo\ndivide com ele!
+[0793] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} selou golpes que o alvo divide\ncom ele!
+[0794] {VAR:0102,0000,0000} não pode usar seu {VAR:0107,0001,0000} selado!
+[0795] {VAR:0102,0000,0000} selvagem não pode usar seu {VAR:0107,0001,0000} selado!
+[0796] {VAR:0102,0000,0000} inimigo não pode usar seu {VAR:0107,0001,0000} selado!
+[0797] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode usar seu {VAR:0107,0001,0000} selado!
+[0798] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} foi desativado!
+[0799] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} selvagem foi desativado!
+[0800] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} inimigo foi desativado!
+[0801] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi desativado!
+[0802] {VAR:0102,0000,0000} não pode usar {VAR:0107,0001,0000} por causa de Disable!
+[0803] {VAR:0102,0000,0000} selvagem não pode usar {VAR:0107,0001,0000} por causa de\nDisable!
+[0804] {VAR:0102,0000,0000} inimigo não pode usar {VAR:0107,0001,0000} por causa de\nDisable!
+[0805] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode usar {VAR:0107,0001,0000} por causa de\nDisable!
+[0806] O golpe de {VAR:0102,0000,0000} não está mais desativado!
+[0807] O golpe de {VAR:0102,0000,0000} selvagem não está mais\ndesativado!
+[0808] O golpe de {VAR:0102,0000,0000} inimigo não está mais\ndesativado!
+[0809] O golpe de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não está mais\ndesativado!
+[0810] {VAR:0102,0000,0000} se cercou com um véu de água!
+[0811] {VAR:0102,0000,0000} selvagem se cercou com um véu de\nágua!
+[0812] {VAR:0102,0000,0000} inimigo se cercou com um véu de água!
+[0813] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se cercou com um véu de água!
+[0814] Um véu de água restaurou o HP de {VAR:0102,0000,0000}!
+[0815] Um véu de água restaurou o HP de {VAR:0102,0000,0000}\nselvagem!
+[0816] Um véu de água restaurou o HP de {VAR:0102,0000,0000}\ninimigo!
+[0817] Um véu de água restaurou o HP de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0818] {VAR:0102,0000,0000} foi semeado!
+[0819] {VAR:0102,0000,0000} selvagem foi semeado!
+[0820] {VAR:0102,0000,0000} inimigo foi semeado!
+[0821] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi semeado!
+[0822] A saúde de {VAR:0102,0000,0000} é sugada por Leech Seed!
+[0823] A saúde de {VAR:0102,0000,0000} selvagem é sugada por\nLeech Seed!
+[0824] A saúde de {VAR:0102,0000,0000} inimigo é sugada por Leech\nSeed!
+[0825] A saúde de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} é sugada por Leech\nSeed!
+[0826] {VAR:0102,0000,0000} cortou o próprio HP e maximizou seu\nAtaque!
+[0827] {VAR:0102,0000,0000} selvagem cortou o próprio HP e\nmaximizou seu Ataque!
+[0828] {VAR:0102,0000,0000} inimigo cortou o próprio HP e\nmaximizou seu Ataque!
+[0829] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} cortou o próprio HP e maximizou\nseu Ataque!
+[0830] {VAR:0102,0000,0000} está se animando!
+[0831] {VAR:0102,0000,0000} selvagem está se animando!
+[0832] {VAR:0102,0000,0000} inimigo está se animando!
+[0833] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está se animando!
+[0834] {VAR:0102,0000,0000} copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000}!
+[0835] {VAR:0102,0000,0000} copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000} selvagem!
+[0836] {VAR:0102,0000,0000} copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000} inimigo!
+[0837] {VAR:0102,0000,0000} copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[0838] {VAR:0102,0000,0000} selvagem copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000}!
+[0839] {VAR:0102,0000,0000} selvagem copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000}\nselvagem!
+[0840] {VAR:0102,0000,0000} inimigo copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000}!
+[0841] {VAR:0102,0000,0000} inimigo copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000}\ninimigo!
+[0842] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000}!
+[0843] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} copiou a Ability {VAR:0106,0002,0000} de {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[0844] {VAR:0102,0000,0000} quer levar seu atacante junto!
+[0845] {VAR:0102,0000,0000} selvagem quer levar seu atacante\njunto!
+[0846] {VAR:0102,0000,0000} inimigo quer levar seu atacante\njunto!
+[0847] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} quer levar seu atacante junto!
+[0848] {VAR:0102,0000,0000} levou seu atacante junto!
+[0849] {VAR:0102,0000,0000} selvagem levou seu atacante junto!
+[0850] {VAR:0102,0000,0000} inimigo levou seu atacante junto!
+[0851] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} levou seu atacante junto!
+[0852] {VAR:0102,0000,0000} quer que o alvo guarde rancor!
+[0853] {VAR:0102,0000,0000} selvagem quer que o alvo guarde\nrancor!
+[0854] {VAR:0102,0000,0000} inimigo quer que o alvo guarde\nrancor!
+[0855] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} quer que o alvo guarde rancor!
+[0856] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} perdeu todo o PP devido ao\nrancor!
+[0857] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} selvagem perdeu todo o PP devido\nao rancor!
+[0858] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} inimigo perdeu todo o PP devido\nao rancor!
+[0859] {VAR:0107,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} perdeu todo o PP devido ao\nrancor!
+[0860] {VAR:0102,0000,0000} dormiu e ficou saudável!
+[0861] {VAR:0102,0000,0000} selvagem dormiu e ficou saudável!
+[0862] {VAR:0102,0000,0000} inimigo dormiu e ficou saudável!
+[0863] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} dormiu e ficou saudável!
+[0864] Reduziu o PP de {VAR:0107,0001,0000} de {VAR:0102,0000,0000} em {VAR:010F,0002,0000}!
+[0865] Reduziu o PP de {VAR:0107,0001,0000} de {VAR:0102,0000,0000} selvagem em {VAR:010F,0002,0000}!
+[0866] Reduziu o PP de {VAR:0107,0001,0000} de {VAR:0102,0000,0000} inimigo em {VAR:010F,0002,0000}!
+[0867] Reduziu o PP de {VAR:0107,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} em {VAR:010F,0002,0000}!
+[0868] {VAR:0102,0000,0000} se transformou em {VAR:0102,0001,0000}!
+[0869] {VAR:0102,0000,0000} se transformou em {VAR:0102,0001,0000} selvagem!
+[0870] {VAR:0102,0000,0000} se transformou em {VAR:0102,0001,0000} inimigo!
+[0871] {VAR:0102,0000,0000} se transformou em {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[0872] {VAR:0102,0000,0000} selvagem se transformou em {VAR:0102,0001,0000}!
+[0873] {VAR:0102,0000,0000} selvagem se transformou em {VAR:0102,0001,0000} selvagem!
+[0874] {VAR:0102,0000,0000} inimigo se transformou em {VAR:0102,0001,0000}!
+[0875] {VAR:0102,0000,0000} inimigo se transformou em {VAR:0102,0001,0000} inimigo!
+[0876] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se transformou em {VAR:0102,0001,0000}!
+[0877] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se transformou em {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[0878] {VAR:0102,0000,0000} mirou em {VAR:0102,0001,0000}!
+[0879] {VAR:0102,0000,0000} mirou em {VAR:0102,0001,0000} selvagem!
+[0880] {VAR:0102,0000,0000} mirou em {VAR:0102,0001,0000} inimigo!
+[0881] {VAR:0102,0000,0000} mirou em {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[0882] {VAR:0102,0000,0000} selvagem mirou em {VAR:0102,0001,0000}!
+[0883] {VAR:0102,0000,0000} selvagem mirou em {VAR:0102,0001,0000} selvagem!
+[0884] {VAR:0102,0000,0000} inimigo mirou em {VAR:0102,0001,0000}!
+[0885] {VAR:0102,0000,0000} inimigo mirou em {VAR:0102,0001,0000} inimigo!
+[0886] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} mirou em {VAR:0102,0001,0000}!
+[0887] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} mirou em {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[0888] {VAR:0102,0000,0000} levitou com eletromagnetismo!
+[0889] {VAR:0102,0000,0000} selvagem levitou com\neletromagnetismo!
+[0890] {VAR:0102,0000,0000} inimigo levitou com eletromagnetismo!
+[0891] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} levitou com eletromagnetismo!
+[0892] O eletromagnetismo de {VAR:0102,0000,0000} acabou!
+[0893] O eletromagnetismo de {VAR:0102,0000,0000} selvagem\nacabou!
+[0894] O eletromagnetismo de {VAR:0102,0000,0000} inimigo acabou!
+[0895] O eletromagnetismo de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} acabou!
+[0896] {VAR:0102,0000,0000} começou a carregar energia!
+[0897] {VAR:0102,0000,0000} selvagem começou a carregar energia!
+[0898] {VAR:0102,0000,0000} inimigo começou a carregar energia!
+[0899] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} começou a carregar energia!
+[0900] {VAR:0102,0000,0000} ficou sonolento!
+[0901] {VAR:0102,0000,0000} selvagem ficou sonolento!
+[0902] {VAR:0102,0000,0000} inimigo ficou sonolento!
+[0903] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou sonolento!
+[0904] {VAR:0102,0000,0000} virou o centro das atenções!
+[0905] {VAR:0102,0000,0000} selvagem virou o centro das atenções!
+[0906] {VAR:0102,0000,0000} inimigo virou o centro das atenções!
+[0907] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} virou o centro das atenções!
+[0908] {VAR:0102,0000,0000} trocou mudanças de status com o alvo!
+[0909] {VAR:0102,0000,0000} selvagem trocou mudanças de status\ncom o alvo!
+[0910] {VAR:0102,0000,0000} inimigo trocou mudanças de status com\no alvo!
+[0911] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} trocou mudanças de status com o\nalvo!
+[0912] {VAR:0102,0000,0000} trocou mudanças de Ataque e Atq. Esp.\ncom o alvo!
+[0913] {VAR:0102,0000,0000} selvagem trocou mudanças de Ataque e\nAtq. Esp. com o alvo!
+[0914] {VAR:0102,0000,0000} inimigo trocou mudanças de Ataque e\nAtq. Esp. com o alvo!
+[0915] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} trocou mudanças de Ataque e Atq.\nEsp. com o alvo!
+[0916] {VAR:0102,0000,0000} trocou mudanças de Defesa e Def. Esp.\ncom o alvo!
+[0917] {VAR:0102,0000,0000} selvagem trocou mudanças de Defesa e\nDef. Esp. com o alvo!
+[0918] {VAR:0102,0000,0000} inimigo trocou mudanças de Defesa e\nDef. Esp. com o alvo!
+[0919] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} trocou mudanças de Defesa e Def.\nEsp. com o alvo!
+[0920] {VAR:0102,0000,0000} trocou itens com seu alvo!
+[0921] {VAR:0102,0000,0000} selvagem trocou itens com seu alvo!
+[0922] {VAR:0102,0000,0000} inimigo trocou itens com seu alvo!
+[0923] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} trocou itens com seu alvo!
+[0924] {VAR:0102,0000,0000} obteve um {VAR:0109,0001,0000}!
+[0925] {VAR:0102,0000,0000} selvagem obteve um {VAR:0109,0001,0000}!
+[0926] {VAR:0102,0000,0000} inimigo obteve um {VAR:0109,0001,0000}!
+[0927] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} obteve um {VAR:0109,0001,0000}!
+[0928] {VAR:0102,0000,0000} aprendeu {VAR:0107,0001,0000}!
+[0929] {VAR:0102,0000,0000} selvagem aprendeu {VAR:0107,0001,0000}!
+[0930] {VAR:0102,0000,0000} inimigo aprendeu {VAR:0107,0001,0000}!
+[0931] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} aprendeu {VAR:0107,0001,0000}!
+[0932] {VAR:0102,0000,0000} esboçou {VAR:0107,0001,0000}!
+[0933] {VAR:0102,0000,0000} selvagem esboçou {VAR:0107,0001,0000}!
+[0934] {VAR:0102,0000,0000} inimigo esboçou {VAR:0107,0001,0000}!
+[0935] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} esboçou {VAR:0107,0001,0000}!
+[0936] {VAR:0102,0000,0000} se cobriu com um luar místico!
+[0937] {VAR:0102,0000,0000} selvagem se cobriu com um luar\nmístico!
+[0938] {VAR:0102,0000,0000} inimigo se cobriu com um luar\nmístico!
+[0939] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se cobriu com um luar místico!
+[0940] O desejo de cura se realizou para {VAR:0102,0000,0000}!
+[0941] O desejo de cura se realizou para {VAR:0102,0000,0000}\nselvagem!
+[0942] O desejo de cura se realizou para {VAR:0102,0000,0000}\ninimigo!
+[0943] O desejo de cura se realizou para {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000}!
+[0944] O desejo de {VAR:0102,0000,0000} se realizou!
+[0945] O desejo de {VAR:0102,0000,0000} selvagem se realizou!
+[0946] O desejo de {VAR:0102,0000,0000} inimigo se realizou!
+[0947] O desejo de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se realizou!
+[0948] {VAR:0102,0000,0000} causou um alvoroço!
+[0949] {VAR:0102,0000,0000} selvagem causou um alvoroço!
+[0950] {VAR:0102,0000,0000} inimigo causou um alvoroço!
+[0951] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} causou um alvoroço!
+[0952] O alvoroço acordou {VAR:0102,0000,0000}!
+[0953] O alvoroço acordou {VAR:0102,0000,0000} selvagem!
+[0954] O alvoroço acordou {VAR:0102,0000,0000} inimigo!
+[0955] O alvoroço acordou {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[0956] Mas o alvoroço manteve {VAR:0102,0000,0000} acordado!
+[0957] Mas o alvoroço manteve {VAR:0102,0000,0000} selvagem\nacordado!
+[0958] Mas o alvoroço manteve {VAR:0102,0000,0000} inimigo\nacordado!
+[0959] Mas o alvoroço manteve {VAR:0102,0000,0000} de {VAR:0100,000A,0000} acordado!
+[0960] Mas {VAR:0102,0000,0000} faz barulho demais para dormir!
+[0961] Mas {VAR:0102,0000,0000} selvagem faz barulho demais para\ndormir!
+[0962] Mas {VAR:0102,0000,0000} inimigo faz barulho demais para\ndormir!
+[0963] Mas {VAR:0102,0000,0000} de {VAR:0100,000A,0000} faz barulho demais para\ndormir!
+[0964] {VAR:0102,0000,0000} está fazendo um alvoroço!
+[0965] {VAR:0102,0000,0000} selvagem está fazendo um alvoroço!
+[0966] {VAR:0102,0000,0000} inimigo está fazendo um alvoroço!
+[0967] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está fazendo um alvoroço!
+[0968] {VAR:0102,0000,0000} se acalmou.
+[0969] {VAR:0102,0000,0000} selvagem se acalmou.
+[0970] {VAR:0102,0000,0000} inimigo se acalmou.
+[0971] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se acalmou.
+[0972] {VAR:0102,0000,0000} acumulou {VAR:010F,0001,0000}!
+[0973] {VAR:0102,0000,0000} selvagem acumulou {VAR:010F,0001,0000}!
+[0974] {VAR:0102,0000,0000} inimigo acumulou {VAR:010F,0001,0000}!
+[0975] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} acumulou {VAR:010F,0001,0000}!
+[0976] O efeito acumulado de {VAR:0102,0000,0000} acabou!
+[0977] O efeito acumulado de {VAR:0102,0000,0000} selvagem\nacabou!
+[0978] O efeito acumulado de {VAR:0102,0000,0000} inimigo acabou!
+[0979] O efeito acumulado de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} acabou!
+[0980] {VAR:0102,0000,0000} não pode mais usar itens!
+[0981] {VAR:0102,0000,0000} selvagem não pode mais usar itens!
+[0982] {VAR:0102,0000,0000} inimigo não pode mais usar itens!
+[0983] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode mais usar itens!
+[0984] {VAR:0102,0000,0000} pode usar itens de novo!
+[0985] {VAR:0102,0000,0000} selvagem pode usar itens de novo!
+[0986] {VAR:0102,0000,0000} inimigo pode usar itens de novo!
+[0987] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} pode usar itens de novo!
+[0988] {VAR:0102,0000,0000} achou um {VAR:0109,0001,0000}!
+[0989] {VAR:0102,0000,0000} selvagem achou um {VAR:0109,0001,0000}!
+[0990] {VAR:0102,0000,0000} inimigo achou um {VAR:0109,0001,0000}!
+[0991] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} achou um {VAR:0109,0001,0000}!
+[0992] {VAR:0102,0000,0000} plantou suas raízes!
+[0993] {VAR:0102,0000,0000} selvagem plantou suas raízes!
+[0994] {VAR:0102,0000,0000} inimigo plantou suas raízes!
+[0995] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} plantou suas raízes!
+[0996] {VAR:0102,0000,0000} absorveu nutrientes com suas raízes!
+[0997] {VAR:0102,0000,0000} selvagem absorveu nutrientes com suas\nraízes!
+[0998] {VAR:0102,0000,0000} inimigo absorveu nutrientes com suas\nraízes!
+[0999] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} absorveu nutrientes com suas\nraízes!
+[1000] {VAR:0102,0000,0000} se fixou com suas raízes!
+[1001] {VAR:0102,0000,0000} selvagem se fixou com suas raízes!
+[1002] {VAR:0102,0000,0000} inimigo se fixou com suas raízes!
+[1003] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se fixou com suas raízes!
+[1004] {VAR:0102,0000,0000} está armazenando energia!
+[1005] {VAR:0102,0000,0000} selvagem está armazenando energia!
+[1006] {VAR:0102,0000,0000} inimigo está armazenando energia!
+[1007] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está armazenando energia!
+[1008] {VAR:0102,0000,0000} liberou sua energia!
+[1009] {VAR:0102,0000,0000} selvagem liberou sua energia!
+[1010] {VAR:0102,0000,0000} inimigo liberou sua energia!
+[1011] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} liberou sua energia!
+[1012] {VAR:0102,0000,0000} espera um alvo se mover!
+[1013] {VAR:0102,0000,0000} selvagem espera um alvo se mover!
+[1014] {VAR:0102,0000,0000} inimigo espera um alvo se mover!
+[1015] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} espera um alvo se mover!
+[1016] {VAR:0102,0000,0000} roubou o golpe de {VAR:0102,0001,0000}!
+[1017] {VAR:0102,0000,0000} roubou o golpe de {VAR:0102,0001,0000} selvagem!
+[1018] {VAR:0102,0000,0000} roubou o golpe de {VAR:0102,0001,0000} inimigo!
+[1019] {VAR:0102,0000,0000} roubou o golpe de {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1020] {VAR:0102,0000,0000} selvagem roubou o golpe de {VAR:0102,0001,0000}!
+[1021] {VAR:0102,0000,0000} selvagem roubou o golpe de {VAR:0102,0001,0000} selvagem!
+[1022] {VAR:0102,0000,0000} inimigo roubou o golpe de {VAR:0102,0001,0000}!
+[1023] {VAR:0102,0000,0000} inimigo roubou o golpe de {VAR:0102,0001,0000} inimigo!
+[1024] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} roubou o golpe de {VAR:0102,0001,0000}!
+[1025] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} roubou o golpe de {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1026] {VAR:0102,0000,0000} se envolveu com Magic Coat!
+[1027] {VAR:0102,0000,0000} selvagem se envolveu com Magic Coat!
+[1028] {VAR:0102,0000,0000} inimigo se envolveu com Magic Coat!
+[1029] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se envolveu com Magic Coat!
+[1030] {VAR:0102,0000,0000} rebateu {VAR:0107,0001,0000} de volta!
+[1031] {VAR:0102,0000,0000} selvagem rebateu {VAR:0107,0001,0000} de volta!
+[1032] {VAR:0102,0000,0000} inimigo rebateu {VAR:0107,0001,0000} de volta!
+[1033] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} rebateu {VAR:0107,0001,0000} de volta!
+[1034] {VAR:0102,0000,0000} fugiu da batalha!
+[1035] {VAR:0102,0000,0000} selvagem fugiu da batalha!
+[1036] {VAR:0102,0000,0000} inimigo fugiu da batalha!
+[1037] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} fugiu da batalha!
+[1038] {VAR:0102,0000,0000} voltou para {VAR:0100,0001,0000}!
+[1039] {VAR:0102,0000,0000} selvagem voltou para {VAR:0100,0001,0000}!
+[1040] {VAR:0102,0000,0000} inimigo voltou para {VAR:0100,0001,0000}!
+[1041] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} voltou para {VAR:0100,0001,0000}!
+[1042] {VAR:0102,0000,0000} trocou seu Ataque e Defesa!
+[1043] {VAR:0102,0000,0000} selvagem trocou seu Ataque e Defesa!
+[1044] {VAR:0102,0000,0000} inimigo trocou seu Ataque e Defesa!
+[1045] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} trocou seu Ataque e Defesa!
+[1046] {VAR:0102,0000,0000} roubou e comeu {VAR:0109,0001,0000} do alvo!
+[1047] {VAR:0102,0000,0000} selvagem roubou e comeu {VAR:0109,0001,0000} do alvo!
+[1048] {VAR:0102,0000,0000} inimigo roubou e comeu {VAR:0109,0001,0000} do alvo!
+[1049] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} roubou e comeu {VAR:0109,0001,0000} do alvo!
+[1050] {VAR:0102,0000,0000} arremessou seu {VAR:0109,0001,0000}!
+[1051] {VAR:0102,0000,0000} selvagem arremessou seu {VAR:0109,0001,0000}!
+[1052] {VAR:0102,0000,0000} inimigo arremessou seu {VAR:0109,0001,0000}!
+[1053] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} arremessou seu {VAR:0109,0001,0000}!
+[1054] {VAR:0102,0000,0000} soprou {VAR:0107,0001,0000} para longe!
+[1055] {VAR:0102,0000,0000} selvagem soprou {VAR:0107,0001,0000} para longe!
+[1056] {VAR:0102,0000,0000} inimigo soprou {VAR:0107,0001,0000} para longe!
+[1057] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} soprou {VAR:0107,0001,0000} para longe!
+[1058] {VAR:0102,0000,0000} colocou um substituto!
+[1059] {VAR:0102,0000,0000} selvagem colocou um substituto!
+[1060] {VAR:0102,0000,0000} inimigo colocou um substituto!
+[1061] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} colocou um substituto!
+[1062] Mas {VAR:0102,0000,0000} já tem um substituto!
+[1063] Mas {VAR:0102,0000,0000} selvagem já tem um substituto!
+[1064] Mas {VAR:0102,0000,0000} inimigo já tem um substituto!
+[1065] Mas {VAR:0102,0000,0000} de {VAR:0100,000A,0000} já tem um substituto!
+[1066] O substituto sofreu dano por {VAR:0102,0000,0000}!
+[1067] O substituto sofreu dano por {VAR:0102,0000,0000}\nselvagem!
+[1068] O substituto sofreu dano por {VAR:0102,0000,0000} inimigo!
+[1069] O substituto sofreu dano por {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1070] O substituto de {VAR:0102,0000,0000} sumiu!
+[1071] O substituto de {VAR:0102,0000,0000} selvagem sumiu!
+[1072] O substituto de {VAR:0102,0000,0000} inimigo sumiu!
+[1073] O substituto de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} sumiu!
+[1074] {VAR:0102,0000,0000} foi protegido por Wide Guard!
+[1075] {VAR:0102,0000,0000} selvagem foi protegido por Wide\nGuard!
+[1076] {VAR:0102,0000,0000} inimigo foi protegido por Wide Guard!
+[1077] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi protegido por Wide Guard!
+[1078] {VAR:0102,0000,0000} foi protegido por Quick Guard!
+[1079] {VAR:0102,0000,0000} selvagem foi protegido por Quick\nGuard!
+[1080] {VAR:0102,0000,0000} inimigo foi protegido por Quick\nGuard!
+[1081] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi protegido por Quick Guard!
+[1082] {VAR:0102,0000,0000} foi protegido por Crafty Shield!
+[1083] {VAR:0102,0000,0000} selvagem foi protegido por Crafty\nShield!
+[1084] {VAR:0102,0000,0000} inimigo foi protegido por Crafty\nShield!
+[1085] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi protegido por Crafty Shield!
+[1086] {VAR:0102,0000,0000} foi esmagado por {VAR:0102,0001,0000}!
+[1087] {VAR:0102,0000,0000} foi esmagado por {VAR:0102,0001,0000} selvagem!
+[1088] {VAR:0102,0000,0000} foi esmagado por {VAR:0102,0001,0000} inimigo!
+[1089] {VAR:0102,0000,0000} foi esmagado por {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1090] {VAR:0102,0000,0000} selvagem foi esmagado por {VAR:0102,0001,0000}!
+[1091] {VAR:0102,0000,0000} selvagem foi esmagado por {VAR:0102,0001,0000} selvagem!
+[1092] {VAR:0102,0000,0000} inimigo foi esmagado por {VAR:0102,0001,0000}!
+[1093] {VAR:0102,0000,0000} inimigo foi esmagado por {VAR:0102,0001,0000} inimigo!
+[1094] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi esmagado por {VAR:0102,0001,0000}!
+[1095] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi esmagado por {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1096] {VAR:0102,0000,0000} entrou em {VAR:0102,0001,0000}!
+[1097] {VAR:0102,0000,0000} entrou em {VAR:0102,0001,0000} selvagem!
+[1098] {VAR:0102,0000,0000} entrou em {VAR:0102,0001,0000} inimigo!
+[1099] {VAR:0102,0000,0000} entrou em {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1100] {VAR:0102,0000,0000} selvagem entrou em {VAR:0102,0001,0000}!
+[1101] {VAR:0102,0000,0000} selvagem entrou em\n{VAR:0102,0001,0000} selvagem!
+[1102] {VAR:0102,0000,0000} inimigo entrou em\n{VAR:0102,0001,0000}!
+[1103] {VAR:0102,0000,0000} inimigo entrou em\n{VAR:0102,0001,0000} inimigo!
+[1104] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi envolvido\npor {VAR:0102,0001,0000}!
+[1105] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi envolvido\npor {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1106] {VAR:0102,0000,0000} foi preso por {VAR:0102,0001,0000}!
+[1107] {VAR:0102,0000,0000} foi preso por {VAR:0102,0001,0000}\nselvagem!
+[1108] {VAR:0102,0000,0000} foi preso por {VAR:0102,0001,0000}\ninimigo!
+[1109] {VAR:0102,0000,0000} foi preso por {VAR:0102,0001,0000} de\n{VAR:0100,000B,0000}!
+[1110] {VAR:0102,0000,0000} selvagem foi preso por\n{VAR:0102,0001,0000}!
+[1111] {VAR:0102,0000,0000} selvagem foi preso por\n{VAR:0102,0001,0000} selvagem!
+[1112] {VAR:0102,0000,0000} inimigo foi preso por\n{VAR:0102,0001,0000}!
+[1113] {VAR:0102,0000,0000} inimigo foi preso por\n{VAR:0102,0001,0000} inimigo!
+[1114] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi preso por\n{VAR:0102,0001,0000}!
+[1115] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi preso por\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1116] {VAR:0102,0000,0000} ficou preso no vórtice!
+[1117] {VAR:0102,0000,0000} selvagem ficou preso no\nvórtice!
+[1118] {VAR:0102,0000,0000} inimigo ficou preso no\nvórtice!
+[1119] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou preso\nno vórtice!
+[1120] {VAR:0102,0000,0000} ficou preso no vórtice de\nfogo!
+[1121] {VAR:0102,0000,0000} selvagem ficou preso no\nvórtice de fogo!
+[1122] {VAR:0102,0000,0000} inimigo ficou preso no\nvórtice de fogo!
+[1123] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou preso\nno vórtice de fogo!
+[1124] {VAR:0102,0000,0000} ficou preso pelo magma\ngiratório!
+[1125] {VAR:0102,0000,0000} selvagem ficou preso pelo\nmagma giratório!
+[1126] {VAR:0102,0000,0000} inimigo ficou preso pelo\nmagma giratório!
+[1127] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou preso\npelo magma giratório!
+[1128] {VAR:0102,0000,0000} ficou preso na areia\nmovediça!
+[1129] {VAR:0102,0000,0000} selvagem ficou preso na\nareia movediça!
+[1130] {VAR:0102,0000,0000} inimigo ficou preso na\nareia movediça!
+[1131] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou preso\nna areia movediça!
+[1132] {VAR:0102,0000,0000} não tem mais movimentos!
+[1133] {VAR:0102,0000,0000} selvagem não tem mais\nmovimentos!
+[1134] {VAR:0102,0000,0000} inimigo não tem mais\nmovimentos!
+[1135] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não tem mais\nmovimentos!
+[1136] {VAR:0102,0000,0000} está protegido por\nSafeguard!
+[1137] {VAR:0102,0000,0000} selvagem está protegido por\nSafeguard!
+[1138] {VAR:0102,0000,0000} inimigo está protegido por\nSafeguard!
+[1139] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nprotegido por Safeguard!
+[1140] {VAR:0102,0000,0000} está protegido pela névoa!
+[1141] {VAR:0102,0000,0000} selvagem está protegido\npela névoa!
+[1142] {VAR:0102,0000,0000} inimigo está protegido pela\nnévoa!
+[1143] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nprotegido pela névoa!
+[1144] {VAR:0102,0000,0000} foi arrastado para fora!
+[1145] {VAR:0102,0000,0000} selvagem foi arrastado para\nfora!
+[1146] {VAR:0102,0000,0000} inimigo foi arrastado para\nfora!
+[1147] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi arrastado\npara fora!
+[1148] {VAR:0102,0000,0000} precisa recarregar!
+[1149] {VAR:0102,0000,0000} selvagem precisa\nrecarregar!
+[1150] {VAR:0102,0000,0000} inimigo precisa recarregar!
+[1151] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} precisa\nrecarregar!
+[1152] {VAR:0102,0000,0000} foi ferido pelos espinhos!
+[1153] {VAR:0102,0000,0000} selvagem foi ferido pelos\nespinhos!
+[1154] {VAR:0102,0000,0000} inimigo foi ferido pelos\nespinhos!
+[1155] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido\npelos espinhos!
+[1156] Pedras pontiagudas perfuraram\n{VAR:0102,0000,0000}!
+[1157] Pedras pontiagudas perfuraram\n{VAR:0102,0000,0000} selvagem!
+[1158] Pedras pontiagudas perfuraram\n{VAR:0102,0000,0000} inimigo!
+[1159] Pedras pontiagudas perfuraram\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1160] {VAR:0102,0000,0000} distorceu as dimensões!
+[1161] {VAR:0102,0000,0000} selvagem distorceu as\ndimensões!
+[1162] {VAR:0102,0000,0000} inimigo distorceu as\ndimensões!
+[1163] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} distorceu as\ndimensões!
+[1164] A contagem fatal de {VAR:0102,0000,0000} caiu\npara {VAR:010F,0001,0000}!
+[1165] A contagem fatal de {VAR:0102,0000,0000}\nselvagem caiu para {VAR:010F,0001,0000}!
+[1166] A contagem fatal de {VAR:0102,0000,0000} inimigo\ncaiu para {VAR:010F,0001,0000}!
+[1167] A contagem fatal de {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000} caiu para {VAR:010F,0001,0000}!
+[1168] {VAR:0102,0000,0000} foi envolto por uma luz\ncongelante!
+[1169] {VAR:0102,0000,0000} selvagem foi envolto por\numa luz congelante!
+[1170] {VAR:0102,0000,0000} inimigo foi envolto por uma\nluz congelante!
+[1171] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi envolto\npor uma luz congelante!
+[1172] {VAR:0102,0000,0000} foi envolto por um ar\ncongelante!
+[1173] {VAR:0102,0000,0000} selvagem foi envolto por um\nar congelante!
+[1174] {VAR:0102,0000,0000} inimigo foi envolto por um\nar congelante!
+[1175] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi envolto\npor um ar congelante!
+[1176] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} impede a\nfuga!
+[1177] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} selvagem\nimpede a fuga!
+[1178] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} inimigo\nimpede a fuga!
+[1179] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nimpede a fuga!
+[1180] {VAR:0102,0000,0000} não pode mais fugir!
+[1181] {VAR:0102,0000,0000} selvagem não pode mais\nfugir!
+[1182] {VAR:0102,0000,0000} inimigo não pode mais\nfugir!
+[1183] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode mais\nfugir!
+[1184] {VAR:0102,0000,0000} não consegue fugir!
+[1185] {VAR:0102,0000,0000} selvagem não consegue\nfugir!
+[1186] {VAR:0102,0000,0000} inimigo não consegue fugir!
+[1187] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não consegue\nfugir!
+[1188] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} impede a\ntroca!
+[1189] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} selvagem\nimpede a troca!
+[1190] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} inimigo\nimpede a troca!
+[1191] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nimpede a troca!
+[1192] {VAR:0102,0000,0000} foi impedido de se curar!
+[1193] {VAR:0102,0000,0000} selvagem foi impedido de se\ncurar!
+[1194] {VAR:0102,0000,0000} inimigo foi impedido de se\ncurar!
+[1195] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi impedido\nde se curar!
+[1196] O Heal Block de {VAR:0102,0000,0000} acabou!
+[1197] O Heal Block de {VAR:0102,0000,0000} selvagem\nacabou!
+[1198] O Heal Block de {VAR:0102,0000,0000} inimigo\nacabou!
+[1199] O Heal Block de {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000} acabou!
+[1200] {VAR:0102,0000,0000} não pode se curar por causa\nde Heal Block!
+[1201] {VAR:0102,0000,0000} selvagem não pode se curar\npor causa de Heal Block!
+[1202] {VAR:0102,0000,0000} inimigo não pode se curar\npor causa de Heal Block!
+[1203] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode se\ncurar por causa de Heal Block!
+[1204] {VAR:0102,0000,0000} não pode usar {VAR:0107,0001,0000}\npor causa de Heal Block!
+[1205] {VAR:0102,0000,0000} selvagem não pode usar\n{VAR:0107,0001,0000} por causa de Heal Block!
+[1206] {VAR:0102,0000,0000} inimigo não pode usar\n{VAR:0107,0001,0000} por causa de Heal Block!
+[1207] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode usar\n{VAR:0107,0001,0000} por causa de Heal Block!
+[1208] Mas o HP de {VAR:0102,0000,0000} está cheio!
+[1209] Mas o HP de {VAR:0102,0000,0000} selvagem está\ncheio!
+[1210] Mas o HP de {VAR:0102,0000,0000} inimigo está\ncheio!
+[1211] Mas o HP de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nestá cheio!
+[1212] {VAR:0102,0000,0000} se transformou no tipo\n{VAR:0103,0001,0000}!
+[1213] {VAR:0102,0000,0000} selvagem se transformou no\ntipo {VAR:0103,0001,0000}!
+[1214] {VAR:0102,0000,0000} inimigo se transformou no\ntipo {VAR:0103,0001,0000}!
+[1215] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se\ntransformou no tipo {VAR:0103,0001,0000}!
+[1216] O tipo {VAR:0103,0001,0000} foi adicionado a\n{VAR:0102,0000,0000}!
+[1217] O tipo {VAR:0103,0001,0000} foi adicionado a\n{VAR:0102,0000,0000} selvagem!
+[1218] O tipo {VAR:0103,0001,0000} foi adicionado a\n{VAR:0102,0000,0000} inimigo!
+[1219] O tipo {VAR:0103,0001,0000} foi adicionado a\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1220] {VAR:0102,0000,0000} teve sua energia drenada!
+[1221] {VAR:0102,0000,0000} selvagem teve sua energia\ndrenada!
+[1222] {VAR:0102,0000,0000} inimigo teve sua energia\ndrenada!
+[1223] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} teve sua\nenergia drenada!
+[1224] {VAR:0102,0000,0000} continuou e bateu!
+[1225] {VAR:0102,0000,0000} selvagem continuou e bateu!
+[1226] {VAR:0102,0000,0000} inimigo continuou e bateu!
+[1227] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} continuou e\nbateu!
+[1228] {VAR:0102,0000,0000} não pode usar {VAR:0107,0001,0000}!
+[1229] {VAR:0102,0000,0000} selvagem não pode usar\n{VAR:0107,0001,0000}!
+[1230] {VAR:0102,0000,0000} inimigo não pode usar\n{VAR:0107,0001,0000}!
+[1231] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode usar\n{VAR:0107,0001,0000}!
+[1232] {VAR:0102,0000,0000} restaurou sua saúde usando\n{VAR:0109,0001,0000}!
+[1233] {VAR:0102,0000,0000} selvagem restaurou sua\nsaúde usando {VAR:0109,0001,0000}!
+[1234] {VAR:0102,0000,0000} inimigo restaurou sua saúde\nusando {VAR:0109,0001,0000}!
+[1235] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} restaurou sua\nsaúde usando {VAR:0109,0001,0000}!
+[1236] {VAR:0102,0000,0000} restaurou o PP de\n{VAR:0107,0002,0000} usando {VAR:0109,0001,0000}!
+[1237] {VAR:0102,0000,0000} selvagem restaurou o PP de\n{VAR:0107,0002,0000} usando {VAR:0109,0001,0000}!
+[1238] {VAR:0102,0000,0000} inimigo restaurou o PP de\n{VAR:0107,0002,0000} usando {VAR:0109,0001,0000}!
+[1239] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} restaurou o\nPP de {VAR:0107,0002,0000} usando {VAR:0109,0001,0000}!
+[1240] {VAR:0102,0000,0000} restaurou um pouco de HP\nusando {VAR:0109,0001,0000}.
+[1241] {VAR:0102,0000,0000} selvagem restaurou um pouco\nde HP usando {VAR:0109,0001,0000}.
+[1242] {VAR:0102,0000,0000} inimigo restaurou um pouco\nde HP usando {VAR:0109,0001,0000}.
+[1243] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} restaurou um\npouco de HP usando {VAR:0109,0001,0000}.
+[1244] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} curou seu\nenvenenamento!
+[1245] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem\ncurou seu envenenamento!
+[1246] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo curou\nseu envenenamento!
+[1247] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\ncurou seu envenenamento!
+[1248] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} curou sua\nparalisia!
+[1249] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem\ncurou sua paralisia!
+[1250] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo curou\nsua paralisia!
+[1251] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\ncurou sua paralisia!
+[1252] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} o acordou!
+[1253] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem o\nacordou!
+[1254] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo o\nacordou!
+[1255] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\no acordou!
+[1256] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} o\ndescongelou!
+[1257] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem o\ndescongelou!
+[1258] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo o\ndescongelou!
+[1259] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\no descongelou!
+[1260] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} curou sua\nqueimadura!
+[1261] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem\ncurou sua queimadura!
+[1262] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo curou\nsua queimadura!
+[1263] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\ncurou sua queimadura!
+[1264] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} o tirou da\nconfusão!
+[1265] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem o\ntirou da confusão!
+[1266] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo o\ntirou da confusão!
+[1267] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\no tirou da confusão!
+[1268] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} curou sua\npaixão!
+[1269] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem\ncurou sua paixão!
+[1270] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo curou\nsua paixão!
+[1271] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\ncurou sua paixão!
+[1272] {VAR:0109,0001,0000} subiu o Ataque de\n{VAR:0102,0000,0000}!
+[1273] {VAR:0109,0001,0000} subiu o Ataque de\n{VAR:0102,0000,0000} selvagem!
+[1274] {VAR:0109,0001,0000} subiu o Ataque de\n{VAR:0102,0000,0000} inimigo!
+[1275] {VAR:0109,0001,0000} subiu o Ataque de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1276] {VAR:0109,0001,0000} subiu a Defesa de\n{VAR:0102,0000,0000}!
+[1277] {VAR:0109,0001,0000} subiu a Defesa de\n{VAR:0102,0000,0000} selvagem!
+[1278] {VAR:0109,0001,0000} subiu a Defesa de\n{VAR:0102,0000,0000} inimigo!
+[1279] {VAR:0109,0001,0000} subiu a Defesa de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1280] {VAR:0109,0001,0000} subiu o Atq. Esp. de\n{VAR:0102,0000,0000}!
+[1281] {VAR:0109,0001,0000} subiu o Atq. Esp. de\n{VAR:0102,0000,0000} selvagem!
+[1282] {VAR:0109,0001,0000} subiu o Atq. Esp. de\n{VAR:0102,0000,0000} inimigo!
+[1283] {VAR:0109,0001,0000} subiu o Atq. Esp. de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1284] {VAR:0109,0001,0000} subiu a Def. Esp. de\n{VAR:0102,0000,0000}!
+[1285] {VAR:0109,0001,0000} subiu a Def. Esp. de\n{VAR:0102,0000,0000} selvagem!
+[1286] {VAR:0109,0001,0000} subiu a Def. Esp. de\n{VAR:0102,0000,0000} inimigo!
+[1287] {VAR:0109,0001,0000} subiu a Def. Esp. de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1288] {VAR:0109,0001,0000} subiu a Velocidade de\n{VAR:0102,0000,0000}!
+[1289] {VAR:0109,0001,0000} subiu a Velocidade de\n{VAR:0102,0000,0000} selvagem!
+[1290] {VAR:0109,0001,0000} subiu a Velocidade de\n{VAR:0102,0000,0000} inimigo!
+[1291] {VAR:0109,0001,0000} subiu a Velocidade de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1292] {VAR:0109,0001,0000} subiu a precisão de\n{VAR:0102,0000,0000}!
+[1293] {VAR:0109,0001,0000} subiu a precisão de\n{VAR:0102,0000,0000} selvagem!
+[1294] {VAR:0109,0001,0000} subiu a precisão de\n{VAR:0102,0000,0000} inimigo!
+[1295] {VAR:0109,0001,0000} subiu a precisão de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1296] {VAR:0109,0001,0000} subiu a evasão de\n{VAR:0102,0000,0000}!
+[1297] {VAR:0109,0001,0000} subiu a evasão de\n{VAR:0102,0000,0000} selvagem!
+[1298] {VAR:0109,0001,0000} subiu a evasão de\n{VAR:0102,0000,0000} inimigo!
+[1299] {VAR:0109,0001,0000} subiu a evasão de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1300] {VAR:0109,0001,0000} subiu muito o Ataque de\n{VAR:0102,0000,0000}!
+[1301] {VAR:0109,0001,0000} subiu muito o Ataque de\n{VAR:0102,0000,0000} selvagem!
+[1302] {VAR:0109,0001,0000} subiu muito o Ataque de\n{VAR:0102,0000,0000} inimigo!
+[1303] {VAR:0109,0001,0000} subiu muito o Ataque de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1304] {VAR:0109,0001,0000} subiu muito a Defesa de\n{VAR:0102,0000,0000}!
+[1305] {VAR:0109,0001,0000} subiu muito a Defesa de\n{VAR:0102,0000,0000} selvagem!
+[1306] {VAR:0109,0001,0000} subiu muito a Defesa de\n{VAR:0102,0000,0000} inimigo!
+[1307] {VAR:0109,0001,0000} subiu muito a Defesa de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1308] {VAR:0109,0001,0000} subiu muito o Atq. Esp.\nde {VAR:0102,0000,0000}!
+[1309] {VAR:0109,0001,0000} subiu muito o Atq. Esp.\nde {VAR:0102,0000,0000} selvagem!
+[1310] {VAR:0109,0001,0000} subiu muito o Atq. Esp.\nde {VAR:0102,0000,0000} inimigo!
+[1311] {VAR:0109,0001,0000} subiu muito o Atq. Esp.\nde {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1312] {VAR:0109,0001,0000} subiu muito a Def. Esp.\nde {VAR:0102,0000,0000}!
+[1313] {VAR:0109,0001,0000} subiu muito a Def. Esp.\nde {VAR:0102,0000,0000} selvagem!
+[1314] {VAR:0109,0001,0000} subiu muito a Def. Esp.\nde {VAR:0102,0000,0000} inimigo!
+[1315] {VAR:0109,0001,0000} subiu muito a Def. Esp.\nde {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1316] {VAR:0109,0001,0000} subiu muito a Velocidade\nde {VAR:0102,0000,0000}!
+[1317] {VAR:0109,0001,0000} subiu muito a Velocidade\nde {VAR:0102,0000,0000} selvagem!
+[1318] {VAR:0109,0001,0000} subiu muito a Velocidade\nde {VAR:0102,0000,0000} inimigo!
+[1319] {VAR:0109,0001,0000} subiu muito a Velocidade\nde {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1320] {VAR:0109,0001,0000} subiu muito a precisão\nde {VAR:0102,0000,0000}!
+[1321] {VAR:0109,0001,0000} subiu muito a precisão\nde {VAR:0102,0000,0000} selvagem!
+[1322] {VAR:0109,0001,0000} subiu muito a precisão\nde {VAR:0102,0000,0000} inimigo!
+[1323] {VAR:0109,0001,0000} subiu muito a precisão\nde {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1324] {VAR:0109,0001,0000} subiu muito a evasão de\n{VAR:0102,0000,0000}!
+[1325] {VAR:0109,0001,0000} subiu muito a evasão de\n{VAR:0102,0000,0000} selvagem!
+[1326] {VAR:0109,0001,0000} subiu muito a evasão de\n{VAR:0102,0000,0000} inimigo!
+[1327] {VAR:0109,0001,0000} subiu muito a evasão de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1328] {VAR:0109,0001,0000} subiu drasticamente o\nAtaque de {VAR:0102,0000,0000}!
+[1329] {VAR:0109,0001,0000} subiu drasticamente o\nAtaque de {VAR:0102,0000,0000} selvagem!
+[1330] {VAR:0109,0001,0000} subiu drasticamente o\nAtaque de {VAR:0102,0000,0000} inimigo!
+[1331] {VAR:0109,0001,0000} subiu drasticamente o\nAtaque de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1332] {VAR:0109,0001,0000} subiu drasticamente a\nDefesa de {VAR:0102,0000,0000}!
+[1333] {VAR:0109,0001,0000} subiu drasticamente a\nDefesa de {VAR:0102,0000,0000} selvagem!
+[1334] {VAR:0109,0001,0000} subiu drasticamente a\nDefesa de {VAR:0102,0000,0000} inimigo!
+[1335] {VAR:0109,0001,0000} subiu drasticamente a\nDefesa de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1336] {VAR:0109,0001,0000} subiu drasticamente o\nAtq. Esp. de {VAR:0102,0000,0000}!
+[1337] {VAR:0109,0001,0000} subiu drasticamente o\nAtq. Esp. de {VAR:0102,0000,0000} selvagem!
+[1338] {VAR:0109,0001,0000} subiu drasticamente o\nAtq. Esp. de {VAR:0102,0000,0000} inimigo!
+[1339] {VAR:0109,0001,0000} subiu drasticamente o\nAtq. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1340] {VAR:0109,0001,0000} subiu drasticamente a\nDef. Esp. de {VAR:0102,0000,0000}!
+[1341] {VAR:0109,0001,0000} subiu drasticamente a\nDef. Esp. de {VAR:0102,0000,0000} selvagem!
+[1342] {VAR:0109,0001,0000} subiu drasticamente a\nDef. Esp. de {VAR:0102,0000,0000} inimigo!
+[1343] {VAR:0109,0001,0000} subiu drasticamente a\nDef. Esp. de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1344] {VAR:0109,0001,0000} subiu drasticamente a\nVelocidade de {VAR:0102,0000,0000}!
+[1345] {VAR:0109,0001,0000} subiu drasticamente a\nVelocidade de {VAR:0102,0000,0000} selvagem!
+[1346] {VAR:0109,0001,0000} subiu drasticamente a\nVelocidade de {VAR:0102,0000,0000} inimigo!
+[1347] {VAR:0109,0001,0000} subiu drasticamente a\nVelocidade de {VAR:0102,0000,0000} de\r{VAR:0100,000A,0000}!
+[1348] {VAR:0109,0001,0000} subiu drasticamente a\nprecisão de {VAR:0102,0000,0000}!
+[1349] {VAR:0109,0001,0000} subiu drasticamente a\nprecisão de {VAR:0102,0000,0000} selvagem!
+[1350] {VAR:0109,0001,0000} subiu drasticamente a\nprecisão de {VAR:0102,0000,0000} inimigo!
+[1351] {VAR:0109,0001,0000} subiu drasticamente a\nprecisão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1352] {VAR:0109,0001,0000} subiu drasticamente a\nevasão de {VAR:0102,0000,0000}!
+[1353] {VAR:0109,0001,0000} subiu drasticamente a\nevasão de {VAR:0102,0000,0000} selvagem!
+[1354] {VAR:0109,0001,0000} subiu drasticamente a\nevasão de {VAR:0102,0000,0000} inimigo!
+[1355] {VAR:0109,0001,0000} subiu drasticamente a\nevasão de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1356] {VAR:0102,0000,0000} usou {VAR:0109,0001,0000} para se\nempolgar!
+[1357] {VAR:0102,0000,0000} selvagem usou {VAR:0109,0001,0000}\npara se empolgar!
+[1358] {VAR:0102,0000,0000} inimigo usou {VAR:0109,0001,0000}\npara se empolgar!
+[1359] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} usou\n{VAR:0109,0001,0000} para se empolgar!
+[1360] {VAR:0102,0000,0000} fugiu usando {VAR:0109,0001,0000}!
+[1361] {VAR:0102,0000,0000} selvagem fugiu usando\n{VAR:0109,0001,0000}!
+[1362] {VAR:0102,0000,0000} inimigo fugiu usando\n{VAR:0109,0001,0000}!
+[1363] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} fugiu usando\n{VAR:0109,0001,0000}!
+[1364] {VAR:0102,0000,0000} resistiu usando {VAR:0109,0001,0000}!
+[1365] {VAR:0102,0000,0000} selvagem resistiu usando\n{VAR:0109,0001,0000}!
+[1366] {VAR:0102,0000,0000} inimigo resistiu usando\n{VAR:0109,0001,0000}!
+[1367] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} resistiu\nusando {VAR:0109,0001,0000}!
+[1368] {VAR:0102,0000,0000} voltou seus atributos ao\nnormal usando {VAR:0109,0001,0000}!
+[1369] {VAR:0102,0000,0000} selvagem voltou seus\natributos ao normal usando {VAR:0109,0001,0000}!
+[1370] {VAR:0102,0000,0000} inimigo voltou seus\natributos ao normal usando {VAR:0109,0001,0000}!
+[1371] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} voltou seus\natributos ao normal usando {VAR:0109,0001,0000}!
+[1372] {VAR:0102,0000,0000} perdeu um pouco de seu HP!
+[1373] {VAR:0102,0000,0000} selvagem perdeu um pouco de\nseu HP!
+[1374] {VAR:0102,0000,0000} inimigo perdeu um pouco de\nseu HP!
+[1375] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} perdeu um\npouco de seu HP!
+[1376] ...Mas {VAR:0102,0000,0000} não está aqui!
+[1377] ...Mas {VAR:0102,0000,0000} selvagem não está\naqui!
+[1378] ...Mas {VAR:0102,0000,0000} inimigo não está\naqui!
+[1379] ...Mas {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não\nestá aqui!
+[1380] ...Mas {VAR:0102,0000,0000} não tem nenhum item\nque possa usar!
+[1381] ...Mas {VAR:0102,0000,0000} selvagem não tem\nnenhum item que possa usar!
+[1382] ...Mas {VAR:0102,0000,0000} inimigo não tem\nnenhum item que possa usar!
+[1383] ...Mas {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não\ntem nenhum item que possa usar!
+[1384] {VAR:0102,0000,0000} ficou mais forte com\n{VAR:0109,0001,0000}!
+[1385] {VAR:0102,0000,0000} selvagem ficou mais forte\ncom {VAR:0109,0001,0000}!
+[1386] {VAR:0102,0000,0000} inimigo ficou mais forte\ncom {VAR:0109,0001,0000}!
+[1387] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou mais\nforte com {VAR:0109,0001,0000}!
+[1388] {VAR:0102,0000,0000} pode agir mais rápido que o\nnormal graças a {VAR:0109,0001,0000}!
+[1389] {VAR:0102,0000,0000} selvagem pode agir mais\nrápido que o normal graças a\r{VAR:0109,0001,0000}!
+[1390] {VAR:0102,0000,0000} inimigo pode agir mais\nrápido que o normal graças a\r{VAR:0109,0001,0000}!
+[1391] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} pode agir\nmais rápido que o normal graças a\r{VAR:0109,0001,0000}!
+[1392] {VAR:0102,0000,0000} subiu a precisão de seu\npróximo golpe usando {VAR:0109,0001,0000}!
+[1393] {VAR:0102,0000,0000} selvagem subiu a\nprecisão de seu próximo golpe usando\r{VAR:0109,0001,0000}!
+[1394] {VAR:0102,0000,0000} inimigo subiu a precisão\nde seu próximo golpe usando\r{VAR:0109,0001,0000}!
+[1395] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu a\nprecisão de seu próximo golpe usando\r{VAR:0109,0001,0000}!
+[1396] {VAR:0102,0000,0000} foi ferido por {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000}!
+[1397] {VAR:0102,0000,0000} selvagem foi ferido por\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[1398] {VAR:0102,0000,0000} inimigo foi ferido por\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[1399] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido\npor {VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[1400] {VAR:0102,0000,0000} foi ferido por {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} selvagem!
+[1401] {VAR:0102,0000,0000} foi ferido por {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} inimigo!
+[1402] {VAR:0102,0000,0000} foi ferido por {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1403] {VAR:0102,0000,0000} selvagem foi ferido por\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000} selvagem!
+[1404] {VAR:0102,0000,0000} inimigo foi ferido por\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000} inimigo!
+[1405] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido\npor {VAR:0109,0002,0000} de {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}!
+[1406] {VAR:0102,0000,0000} foi ferido por {VAR:0109,0001,0000}!
+[1407] {VAR:0102,0000,0000} selvagem foi ferido por\n{VAR:0109,0001,0000}!
+[1408] {VAR:0102,0000,0000} inimigo foi ferido por\n{VAR:0109,0001,0000}!
+[1409] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido\npor {VAR:0109,0001,0000}!
+[1410] {VAR:0102,0000,0000} está todo empolgado!
+[1411] {VAR:0102,0000,0000} selvagem está todo\nempolgado!
+[1412] {VAR:0102,0000,0000} inimigo está todo\nempolgado!
+[1413] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está todo\nempolgado!
+[1414] {VAR:0102,0000,0000} está pronto para ajudar\n{VAR:0102,0001,0000}!
+[1415] {VAR:0102,0000,0000} selvagem está pronto para\najudar {VAR:0102,0001,0000}!
+[1416] {VAR:0102,0000,0000} inimigo está pronto para\najudar {VAR:0102,0001,0000}!
+[1417] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está pronto\npara ajudar {VAR:0102,0001,0000}!
+[1418] {VAR:0102,0000,0000} copiou as mudanças de\natributos de {VAR:0102,0001,0000}!
+[1419] {VAR:0102,0000,0000} selvagem copiou as mudanças\nde atributos de {VAR:0102,0001,0000}!
+[1420] {VAR:0102,0000,0000} inimigo copiou as mudanças\nde atributos de {VAR:0102,0001,0000}!
+[1421] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} copiou as\nmudanças de atributos de {VAR:0102,0001,0000}!
+[1422] {VAR:0102,0000,0000} derrubou {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000}!
+[1423] {VAR:0102,0000,0000} derrubou {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} selvagem!
+[1424] {VAR:0102,0000,0000} derrubou {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} inimigo!
+[1425] {VAR:0102,0000,0000} derrubou {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1426] {VAR:0102,0000,0000} selvagem derrubou\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[1427] {VAR:0102,0000,0000} selvagem derrubou\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000} selvagem!
+[1428] {VAR:0102,0000,0000} inimigo derrubou {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000}!
+[1429] {VAR:0102,0000,0000} inimigo derrubou {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} inimigo!
+[1430] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} derrubou\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[1431] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} derrubou\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}!
+[1432] {VAR:0102,0000,0000} roubou {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000}!
+[1433] {VAR:0102,0000,0000} roubou {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} selvagem!
+[1434] {VAR:0102,0000,0000} roubou {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} inimigo!
+[1435] {VAR:0102,0000,0000} roubou {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1436] {VAR:0102,0000,0000} selvagem roubou {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000}!
+[1437] {VAR:0102,0000,0000} selvagem roubou {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} selvagem!
+[1438] {VAR:0102,0000,0000} inimigo roubou {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000}!
+[1439] {VAR:0102,0000,0000} inimigo roubou {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} inimigo!
+[1440] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} roubou\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[1441] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} roubou\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}!
+[1442] {VAR:0102,0000,0000} cortou o próprio HP e\nlançou uma maldição em {VAR:0102,0001,0000}!
+[1443] {VAR:0102,0000,0000} cortou o próprio HP e\nlançou uma maldição em {VAR:0102,0001,0000}\rselvagem!
+[1444] {VAR:0102,0000,0000} cortou o próprio HP e\nlançou uma maldição em {VAR:0102,0001,0000}\rinimigo!
+[1445] {VAR:0102,0000,0000} cortou o próprio HP e\nlançou uma maldição em {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}!
+[1446] {VAR:0102,0000,0000} selvagem cortou o próprio\nHP e lançou uma maldição em\r{VAR:0102,0001,0000}!
+[1447] {VAR:0102,0000,0000} selvagem cortou o próprio\nHP e lançou uma maldição em {VAR:0102,0001,0000}\rselvagem!
+[1448] {VAR:0102,0000,0000} inimigo cortou o próprio HP\ne lançou uma maldição em {VAR:0102,0001,0000}!
+[1449] {VAR:0102,0000,0000} inimigo cortou o próprio HP\ne lançou uma maldição em {VAR:0102,0001,0000}\rinimigo!
+[1450] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} cortou o\npróprio HP e lançou uma maldição em\r{VAR:0102,0001,0000}!
+[1451] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} cortou o\npróprio HP e lançou uma maldição em\r{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1452] {VAR:0102,0000,0000} está afligido pela\nmaldição!
+[1453] {VAR:0102,0000,0000} selvagem está afligido pela\nmaldição!
+[1454] {VAR:0102,0000,0000} inimigo está afligido pela\nmaldição!
+[1455] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está afligido\npela maldição!
+[1456] {VAR:0102,0000,0000} previu um ataque!
+[1457] {VAR:0102,0000,0000} selvagem previu um ataque!
+[1458] {VAR:0102,0000,0000} inimigo previu um ataque!
+[1459] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} previu um\nataque!
+[1460] {VAR:0102,0000,0000} escolheu Doom Desire como\nseu destino!
+[1461] {VAR:0102,0000,0000} selvagem escolheu Doom\nDesire como seu destino!
+[1462] {VAR:0102,0000,0000} inimigo escolheu Doom\nDesire como seu destino!
+[1463] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} escolheu Doom\nDesire como seu destino!
+[1464] {VAR:0102,0000,0000} recebeu o ataque\n{VAR:0107,0001,0000}!
+[1465] {VAR:0102,0000,0000} selvagem recebeu o ataque\n{VAR:0107,0001,0000}!
+[1466] {VAR:0102,0000,0000} inimigo recebeu o ataque\n{VAR:0107,0001,0000}!
+[1467] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} recebeu o\nataque {VAR:0107,0001,0000}!
+[1468] {VAR:0102,0000,0000} não conseguiu ficar no ar\npor causa da gravidade!
+[1469] {VAR:0102,0000,0000} selvagem não conseguiu\nficar no ar por causa da gravidade!
+[1470] {VAR:0102,0000,0000} inimigo não conseguiu ficar\nno ar por causa da gravidade!
+[1471] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não conseguiu\nficar no ar por causa da gravidade!
+[1472] {VAR:0102,0000,0000} não pode usar {VAR:0107,0001,0000}\npor causa da gravidade!
+[1473] {VAR:0102,0000,0000} selvagem não pode usar\n{VAR:0107,0001,0000} por causa da gravidade!
+[1474] {VAR:0102,0000,0000} inimigo não pode usar\n{VAR:0107,0001,0000} por causa da gravidade!
+[1475] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode usar\n{VAR:0107,0001,0000} por causa da gravidade!
+[1476] {VAR:0102,0000,0000} ficou com o mesmo tipo de\n{VAR:0102,0001,0000}!
+[1477] {VAR:0102,0000,0000} ficou com o mesmo tipo de\n{VAR:0102,0001,0000} selvagem!
+[1478] {VAR:0102,0000,0000} ficou com o mesmo tipo de\n{VAR:0102,0001,0000} inimigo!
+[1479] {VAR:0102,0000,0000} ficou com o mesmo tipo de\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1480] {VAR:0102,0000,0000} selvagem ficou com o mesmo\ntipo de {VAR:0102,0001,0000}!
+[1481] {VAR:0102,0000,0000} selvagem ficou com o mesmo\ntipo de {VAR:0102,0001,0000} selvagem!
+[1482] {VAR:0102,0000,0000} inimigo ficou com o mesmo\ntipo de {VAR:0102,0001,0000}!
+[1483] {VAR:0102,0000,0000} inimigo ficou com o mesmo\ntipo de {VAR:0102,0001,0000} inimigo!
+[1484] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou com o\nmesmo tipo de {VAR:0102,0001,0000}!
+[1485] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou com o\nmesmo tipo de {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}!
+[1486] {VAR:0102,0000,0000} compartilhou seu poder com\no alvo!
+[1487] {VAR:0102,0000,0000} selvagem compartilhou seu\npoder com o alvo!
+[1488] {VAR:0102,0000,0000} inimigo compartilhou seu\npoder com o alvo!
+[1489] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} compartilhou\nseu poder com o alvo!
+[1490] {VAR:0102,0000,0000} compartilhou sua guarda com\no alvo!
+[1491] {VAR:0102,0000,0000} selvagem compartilhou sua\nguarda com o alvo!
+[1492] {VAR:0102,0000,0000} inimigo compartilhou sua\nguarda com o alvo!
+[1493] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} compartilhou\nsua guarda com o alvo!
+[1494] {VAR:0102,0000,0000} ficou ágil!
+[1495] {VAR:0102,0000,0000} selvagem ficou ágil!
+[1496] {VAR:0102,0000,0000} inimigo ficou ágil!
+[1497] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou ágil!
+[1498] A chama explosiva atingiu {VAR:0102,0000,0000}!
+[1499] A chama explosiva atingiu {VAR:0102,0000,0000}\nselvagem!
+[1500] A chama explosiva atingiu {VAR:0102,0000,0000}\ninimigo!
+[1501] A chama explosiva atingiu {VAR:0102,0000,0000}\nde {VAR:0100,000A,0000}!
+[1502] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} queimou!
+[1503] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} selvagem foi\nqueimado!
+[1504] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} inimigo foi\nqueimado!
+[1505] {VAR:0109,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nqueimou!
+[1506] {VAR:0102,0000,0000} recebeu {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000}!
+[1507] {VAR:0102,0000,0000} recebeu {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} selvagem!
+[1508] {VAR:0102,0000,0000} recebeu {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} inimigo!
+[1509] {VAR:0102,0000,0000} recebeu {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1510] {VAR:0102,0000,0000} selvagem recebeu {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000}!
+[1511] {VAR:0102,0000,0000} selvagem recebeu {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} selvagem!
+[1512] {VAR:0102,0000,0000} inimigo recebeu {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000}!
+[1513] {VAR:0102,0000,0000} inimigo recebeu {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} inimigo!
+[1514] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} recebeu\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[1515] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} recebeu\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}!
+[1516] {VAR:0102,0000,0000} levou {VAR:0102,0001,0000} para o\ncéu!
+[1517] {VAR:0102,0000,0000} levou {VAR:0102,0001,0000} selvagem\npara o céu!
+[1518] {VAR:0102,0000,0000} levou {VAR:0102,0001,0000} inimigo\npara o céu!
+[1519] {VAR:0102,0000,0000} levou {VAR:0102,0001,0000} de\n{VAR:0100,000B,0000} para o céu!
+[1520] {VAR:0102,0000,0000} selvagem levou {VAR:0102,0001,0000}\npara o céu!
+[1521] {VAR:0102,0000,0000} selvagem levou {VAR:0102,0001,0000}\nselvagem para o céu!
+[1522] {VAR:0102,0000,0000} inimigo levou {VAR:0102,0001,0000}\npara o céu!
+[1523] {VAR:0102,0000,0000} inimigo levou {VAR:0102,0001,0000}\ninimigo para o céu!
+[1524] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} levou\n{VAR:0102,0001,0000} para o céu!
+[1525] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} levou\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000} para o céu!
+[1526] {VAR:0102,0000,0000} foi libertado de Sky Drop!
+[1527] {VAR:0102,0000,0000} selvagem foi libertado de\nSky Drop!
+[1528] {VAR:0102,0000,0000} inimigo foi libertado de\nSky Drop!
+[1529] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi libertado\nde Sky Drop!
+[1530] {VAR:0102,0000,0000} caiu em linha reta!
+[1531] {VAR:0102,0000,0000} selvagem caiu em linha\nreta!
+[1532] {VAR:0102,0000,0000} inimigo caiu em linha reta!
+[1533] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} caiu em linha\nreta!
+[1534] O movimento de {VAR:0102,0000,0000} foi adiado!
+[1535] O movimento de {VAR:0102,0000,0000} selvagem foi\nadiado!
+[1536] O movimento de {VAR:0102,0000,0000} inimigo foi\nadiado!
+[1537] O movimento de {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000} foi adiado!
+[1538] {VAR:0102,0000,0000} aceitou a gentil oferta!
+[1539] {VAR:0102,0000,0000} selvagem aceitou a gentil\noferta!
+[1540] {VAR:0102,0000,0000} inimigo aceitou a gentil\noferta!
+[1541] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} aceitou a\ngentil oferta!
+[1542] {VAR:0102,0000,0000} e {VAR:0102,0001,0000} trocaram de\nlugar!
+[1543] {VAR:0102,0000,0000} selvagem e {VAR:0102,0001,0000}\ntrocaram de lugar!
+[1544] {VAR:0102,0000,0000} inimigo e {VAR:0102,0001,0000}\ntrocaram de lugar!
+[1545] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} e {VAR:0102,0001,0000}\ntrocaram de lugar!
+[1546] {VAR:0102,0000,0000} foi feito flutuar no ar!
+[1547] {VAR:0102,0000,0000} selvagem foi feito flutuar\nno ar!
+[1548] {VAR:0102,0000,0000} inimigo foi feito flutuar\nno ar!
+[1549] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi feito\nflutuar no ar!
+[1550] {VAR:0102,0000,0000} foi libertado da\ntelecinésia!
+[1551] {VAR:0102,0000,0000} selvagem foi libertado da\ntelecinésia!
+[1552] {VAR:0102,0000,0000} inimigo foi libertado da\ntelecinésia!
+[1553] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi libertado\nda telecinésia!
+[1554] {VAR:0102,0000,0000} está esperando por\n{VAR:0102,0001,0000}...
+[1555] {VAR:0102,0000,0000} está esperando por\n{VAR:0102,0001,0000} selvagem...
+[1556] {VAR:0102,0000,0000} está esperando por\n{VAR:0102,0001,0000} inimigo...
+[1557] {VAR:0102,0000,0000} está esperando por\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}...
+[1558] {VAR:0102,0000,0000} selvagem está esperando por\n{VAR:0102,0001,0000}...
+[1559] {VAR:0102,0000,0000} selvagem está esperando por\n{VAR:0102,0001,0000} selvagem...
+[1560] {VAR:0102,0000,0000} inimigo está esperando por\n{VAR:0102,0001,0000}...
+[1561] {VAR:0102,0000,0000} inimigo está esperando por\n{VAR:0102,0001,0000} inimigo...
+[1562] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nesperando por {VAR:0102,0001,0000}...
+[1563] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nesperando por {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}...
+[1564] Seu coração agora está em sincronia\ncom {VAR:0102,0000,0000}!
+[1565] Seu coração agora está em sincronia\ncom {VAR:0102,0000,0000} selvagem!
+[1566] Seu coração agora está em sincronia\ncom {VAR:0102,0000,0000} inimigo!
+[1567] Seu coração agora está em sincronia\ncom {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1568] {VAR:0102,0000,0000} foi ferido pelo mar de\nfogo!
+[1569] {VAR:0102,0000,0000} selvagem foi ferido pelo\nmar de fogo!
+[1570] {VAR:0102,0000,0000} inimigo foi ferido pelo mar\nde fogo!
+[1571] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido\npelo mar de fogo!
+[1572] {VAR:0109,0002,0000} de {VAR:0102,0000,0000} está reagindo\na {VAR:0109,0003,0000} de {VAR:0100,0001,0000}!
+[1573] {VAR:0102,0000,0000} selvagem está reagindo a\n{VAR:0109,0002,0000} de {VAR:0100,0001,0000}!
+[1574] {VAR:0109,0002,0000} de {VAR:0102,0000,0000} inimigo está\nreagindo a {VAR:0109,0003,0000} de {VAR:0100,0001,0000}!
+[1575] {VAR:0109,0002,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nestá reagindo a {VAR:0109,0003,0000} de\r{VAR:0100,0001,0000}!
+[1576] {VAR:0102,0000,0000} Mega Evoluiu para Mega\n{VAR:0101,0001,0000}!
+[1577] {VAR:0102,0000,0000} selvagem Mega Evoluiu para\nMega {VAR:0101,0001,0000}!
+[1578] {VAR:0102,0000,0000} inimigo Mega Evoluiu para\nMega {VAR:0101,0001,0000}!
+[1579] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} Mega Evoluiu\npara Mega {VAR:0101,0001,0000}!
+[1580] As mudanças de atributos de {VAR:0102,0000,0000}\nforam invertidas!
+[1581] As mudanças de atributos de {VAR:0102,0000,0000}\nselvagem foram invertidas!
+[1582] As mudanças de atributos de {VAR:0102,0000,0000}\ninimigo foram invertidas!
+[1583] As mudanças de atributos de {VAR:0102,0000,0000}\nde {VAR:0100,000A,0000} foram invertidas!
+[1584] {VAR:0102,0000,0000} está protegido por Flower\nVeil!
+[1585] {VAR:0102,0000,0000} selvagem está protegido por\nFlower Veil!
+[1586] {VAR:0102,0000,0000} inimigo está protegido por\nFlower Veil!
+[1587] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nprotegido por Flower Veil!
+[1588] {VAR:0102,0000,0000} está protegido por um véu\naromático!
+[1589] {VAR:0102,0000,0000} selvagem está protegido por\num véu aromático!
+[1590] {VAR:0102,0000,0000} inimigo está protegido por\num véu aromático!
+[1591] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nprotegido por um véu aromático!
+[1592] {VAR:0102,0000,0000} não pode dormir devido a um\nvéu de doçura!
+[1593] {VAR:0102,0000,0000} selvagem não pode dormir\ndevido a um véu de doçura!
+[1594] {VAR:0102,0000,0000} inimigo não pode dormir\ndevido a um véu de doçura!
+[1595] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode\ndormir devido a um véu de doçura!
+[1596] {VAR:0102,0000,0000} pretende levantar um tatame\ne bloquear ataques!
+[1597] {VAR:0102,0000,0000} selvagem pretende levantar\num tatame e bloquear ataques!
+[1598] {VAR:0102,0000,0000} inimigo pretende levantar\num tatame e bloquear ataques!
+[1599] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} pretende\nlevantar um tatame e bloquear ataques!
+[1600] {VAR:0102,0000,0000} não comeu nenhuma Berry,\nentão não pode arrotar!
+[1601] {VAR:0102,0000,0000} selvagem não comeu nenhuma\nBerry, então não pode arrotar!
+[1602] {VAR:0102,0000,0000} inimigo não comeu nenhuma\nBerry, então não pode arrotar!
+[1603] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não comeu\nnenhuma Berry, então não pode arrotar!
+[1604] Os movimentos de {VAR:0102,0000,0000} foram\neletrificados!
+[1605] Os movimentos de {VAR:0102,0000,0000} selvagem\nforam eletrificados!
+[1606] Os movimentos de {VAR:0102,0000,0000} inimigo\nforam eletrificados!
+[1607] Os movimentos de {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000} foram eletrificados!
+[1608] {VAR:0102,0000,0000} não é afetado por\n{VAR:0107,0002,0000} graças a {VAR:0109,0001,0000}!
+[1609] {VAR:0102,0000,0000} selvagem não é afetado por\n{VAR:0107,0002,0000} graças a {VAR:0109,0001,0000}!
+[1610] {VAR:0102,0000,0000} inimigo não é afetado por\n{VAR:0107,0002,0000} graças a {VAR:0109,0001,0000}!
+[1611] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não é afetado\npor {VAR:0107,0002,0000} graças a {VAR:0109,0001,0000}!
+[1612] {VAR:0102,0000,0000} está irradiando uma aura\nsombria!
+[1613] {VAR:0102,0000,0000} selvagem está irradiando\numa aura sombria!
+[1614] {VAR:0102,0000,0000} inimigo está irradiando uma\naura sombria!
+[1615] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nirradiando uma aura sombria!
+[1616] {VAR:0102,0000,0000} está irradiando uma aura de\nfada!
+[1617] {VAR:0102,0000,0000} selvagem está irradiando\numa aura de fada!
+[1618] {VAR:0102,0000,0000} inimigo está irradiando uma\naura de fada!
+[1619] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nirradiando uma aura de fada!
+[1620] {VAR:0102,0000,0000} está protegido pelo\nElectric Terrain!
+[1621] {VAR:0102,0000,0000} selvagem está protegido\npelo Electric Terrain!
+[1622] {VAR:0102,0000,0000} inimigo está protegido pelo\nElectric Terrain!
+[1623] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nprotegido pelo Electric Terrain!
+[1624] {VAR:0102,0000,0000} está coberto de pó!
+[1625] {VAR:0102,0000,0000} selvagem está coberto de\npó!
+[1626] {VAR:0102,0000,0000} inimigo está coberto de pó!
+[1627] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está coberto\nde pó!
+[1628] {VAR:0102,0000,0000} está absorvendo poder!
+[1629] {VAR:0102,0000,0000} selvagem está absorvendo\npoder!
+[1630] {VAR:0102,0000,0000} inimigo está absorvendo\npoder!
+[1631] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nabsorvendo poder!
+[1632] {VAR:0102,0000,0000} foi ferido!
+[1633] {VAR:0102,0000,0000} selvagem foi ferido!
+[1634] {VAR:0102,0000,0000} inimigo foi ferido!
+[1635] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido!
+[1636] {VAR:0102,0000,0000} compartilhou {VAR:0109,0001,0000} com\n{VAR:0102,0002,0000}!
+[1637] {VAR:0102,0000,0000} selvagem compartilhou\n{VAR:0109,0001,0000} com {VAR:0102,0002,0000}!
+[1638] {VAR:0102,0000,0000} inimigo compartilhou\n{VAR:0109,0001,0000} com {VAR:0102,0002,0000}!
+[1639] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} compartilhou\n{VAR:0109,0001,0000} com {VAR:0102,0002,0000} de\r{VAR:0100,000C,0000}!
+[1640] {VAR:0102,0000,0000} ficou preso em uma teia\npegajosa!
+[1641] {VAR:0102,0000,0000} selvagem ficou preso em uma\nteia pegajosa!
+[1642] {VAR:0102,0000,0000} inimigo ficou preso em uma\nteia pegajosa!
+[1643] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou preso\nem uma teia pegajosa!
+[1644] {VAR:0102,0000,0000} está protegido pelo Misty\nTerrain!
+[1645] {VAR:0102,0000,0000} selvagem está protegido\npelo Misty Terrain!
+[1646] {VAR:0102,0000,0000} inimigo está protegido pelo\nMisty Terrain!
+[1647] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nprotegido pelo Misty Terrain!
+[1648] {VAR:0102,0000,0000} é pesado demais para ser\nlevantado!
+[1649] {VAR:0102,0000,0000} selvagem é pesado demais\npara ser levantado!
+[1650] {VAR:0102,0000,0000} inimigo é pesado demais\npara ser levantado!
+[1651] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} é pesado\ndemais para ser levantado!
+[1652] {VAR:0102,0000,0000} inverteu as auras de todos\nos outros Pokémon!
+[1653] {VAR:0102,0000,0000} selvagem inverteu as auras\nde todos os outros Pokémon!
+[1654] {VAR:0102,0000,0000} inimigo inverteu as auras\nde todos os outros Pokémon!
+[1655] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} inverteu as\nauras de todos os outros Pokémon!
+[1656] {VAR:0102,0000,0000} está sendo atormentado por\n{VAR:0102,0001,0000}!
+[1657] {VAR:0102,0000,0000} está sendo atormentado por\n{VAR:0102,0001,0000} selvagem!
+[1658] {VAR:0102,0000,0000} está sendo atormentado por\n{VAR:0102,0001,0000} inimigo!
+[1659] {VAR:0102,0000,0000} está sendo atormentado por\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[1660] {VAR:0102,0000,0000} selvagem está sendo\natormentado por {VAR:0102,0001,0000}!
+[1661] {VAR:0102,0000,0000} selvagem está sendo\natormentado por {VAR:0102,0001,0000} selvagem!
+[1662] {VAR:0102,0000,0000} inimigo está sendo\natormentado por {VAR:0102,0001,0000}!
+[1663] {VAR:0102,0000,0000} inimigo está sendo\natormentado por {VAR:0102,0001,0000} inimigo!
+[1664] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está sendo\natormentado por {VAR:0102,0001,0000}!
+[1665] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está sendo\natormentado por {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}!
+[1666] Reversão Primitiva de {VAR:0102,0000,0000}!\nVoltou à sua forma primitiva!
+[1667] Reversão Primitiva de {VAR:0102,0000,0000}\nselvagem! Voltou à sua forma\rprimitiva!
+[1668] Reversão Primitiva de {VAR:0102,0000,0000}\ninimigo! Voltou à sua forma primitiva!
+[1669] Reversão Primitiva de {VAR:0102,0000,0000}!\nVoltou à sua forma primitiva!
+[1670] Reversão Primitiva de {VAR:0102,0000,0000}\nselvagem! Voltou à sua forma\rprimitiva!
+[1671] Reversão Primitiva de {VAR:0102,0000,0000}\ninimigo! Voltou à sua forma primitiva!
+[1672] O desejo fervoroso de {VAR:0100,0001,0000}\nalcançou {VAR:0102,0000,0000}!
+[1673] O desejo fervoroso de {VAR:0100,0001,0000}\nalcançou {VAR:0102,0000,0000} selvagem!
+[1674] O desejo fervoroso de {VAR:0100,0001,0000}\nalcançou {VAR:0102,0000,0000} inimigo!
+[1675] O desejo fervoroso de {VAR:0100,0001,0000}\nalcançou {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1676] {VAR:0102,0000,0000} Mega Evoluiu para Mega\n{VAR:0101,0001,0000}!
+[1677] {VAR:0102,0000,0000} selvagem Mega Evoluiu para\nMega {VAR:0101,0001,0000}!
+[1678] {VAR:0102,0000,0000} inimigo Mega Evoluiu para\nMega {VAR:0101,0001,0000}!
+[1679] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} Mega Evoluiu\npara Mega {VAR:0101,0001,0000}!
+[1680] {VAR:0102,0000,0000} libera seu Z-Move com força\ntotal!
+[1681] {VAR:0102,0000,0000} selvagem libera seu Z-Move\ncom força total!
+[1682] {VAR:0102,0000,0000} inimigo libera seu Z-Move\ncom força total!
+[1683] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} libera seu\nZ-Move com força total!
+[1684] {VAR:0102,0000,0000} se cercou com seu Z-Power!
+[1685] {VAR:0102,0000,0000} selvagem se cercou com seu\nZ-Power!
+[1686] {VAR:0102,0000,0000} inimigo se cercou com seu\nZ-Power!
+[1687] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se cercou com\nseu Z-Power!
+[1688] {VAR:0102,0000,0000} subiu sua taxa de acerto\ncrítico usando seu Z-Power!
+[1689] {VAR:0102,0000,0000} selvagem subiu sua taxa\nde acerto crítico usando seu Z-Power!
+[1690] {VAR:0102,0000,0000} inimigo subiu sua taxa\nde acerto crítico usando seu Z-Power!
+[1691] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu sua\ntaxa de acerto crítico usando seu\rZ-Power!
+[1692] {VAR:0102,0000,0000} subiu o Ataque usando\nseu Z-Power!
+[1693] {VAR:0102,0000,0000} selvagem subiu o Ataque\nusando seu Z-Power!
+[1694] {VAR:0102,0000,0000} inimigo subiu o Ataque\nusando seu Z-Power!
+[1695] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu o\nAtaque usando seu Z-Power!
+[1696] {VAR:0102,0000,0000} subiu a Defesa usando\nseu Z-Power!
+[1697] {VAR:0102,0000,0000} selvagem subiu a Defesa\nusando seu Z-Power!
+[1698] {VAR:0102,0000,0000} inimigo subiu a Defesa\nusando seu Z-Power!
+[1699] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu a\nDefesa usando seu Z-Power!
+[1700] {VAR:0102,0000,0000} subiu o Atq. Esp. usando\nseu Z-Power!
+[1701] {VAR:0102,0000,0000} selvagem subiu o Atq.\nEsp. usando seu Z-Power!
+[1702] {VAR:0102,0000,0000} inimigo subiu o Atq.\nEsp. usando seu Z-Power!
+[1703] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu o\nAtq. Esp. usando seu Z-Power!
+[1704] {VAR:0102,0000,0000} subiu a Def. Esp. usando\nseu Z-Power!
+[1705] {VAR:0102,0000,0000} selvagem subiu a Def.\nEsp. usando seu Z-Power!
+[1706] {VAR:0102,0000,0000} inimigo subiu a Def.\nEsp. usando seu Z-Power!
+[1707] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu a\nDef. Esp. usando seu Z-Power!
+[1708] {VAR:0102,0000,0000} subiu a Velocidade\nusando seu Z-Power!
+[1709] {VAR:0102,0000,0000} selvagem subiu a\nVelocidade usando seu Z-Power!
+[1710] {VAR:0102,0000,0000} inimigo subiu a\nVelocidade usando seu Z-Power!
+[1711] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu a\nVelocidade usando seu Z-Power!
+[1712] {VAR:0102,0000,0000} subiu a precisão usando\nseu Z-Power!
+[1713] {VAR:0102,0000,0000} selvagem subiu a\nprecisão usando seu Z-Power!
+[1714] {VAR:0102,0000,0000} inimigo subiu a precisão\nusando seu Z-Power!
+[1715] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu a\nprecisão usando seu Z-Power!
+[1716] {VAR:0102,0000,0000} subiu a evasão usando\nseu Z-Power!
+[1717] {VAR:0102,0000,0000} selvagem subiu a evasão\nusando seu Z-Power!
+[1718] {VAR:0102,0000,0000} inimigo subiu a evasão\nusando seu Z-Power!
+[1719] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu a\nevasão usando seu Z-Power!
+[1720] {VAR:0102,0000,0000} subiu muito o Ataque\nusando seu Z-Power!
+[1721] {VAR:0102,0000,0000} selvagem subiu muito o\nAtaque usando seu Z-Power!
+[1722] {VAR:0102,0000,0000} inimigo subiu muito o\nAtaque usando seu Z-Power!
+[1723] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\nmuito o Ataque usando seu Z-Power!
+[1724] {VAR:0102,0000,0000} subiu muito a Defesa\nusando seu Z-Power!
+[1725] {VAR:0102,0000,0000} selvagem subiu muito a\nDefesa usando seu Z-Power!
+[1726] {VAR:0102,0000,0000} inimigo subiu muito a\nDefesa usando seu Z-Power!
+[1727] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\nmuito a Defesa usando seu Z-Power!
+[1728] {VAR:0102,0000,0000} subiu muito o Atq. Esp.\nusando seu Z-Power!
+[1729] {VAR:0102,0000,0000} selvagem subiu muito o\nAtq. Esp. usando seu Z-Power!
+[1730] {VAR:0102,0000,0000} inimigo subiu muito o\nAtq. Esp. usando seu Z-Power!
+[1731] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\nmuito o Atq. Esp. usando seu Z-Power!
+[1732] {VAR:0102,0000,0000} subiu muito a Def. Esp.\nusando seu Z-Power!
+[1733] {VAR:0102,0000,0000} selvagem subiu muito a\nDef. Esp. usando seu Z-Power!
+[1734] {VAR:0102,0000,0000} inimigo subiu muito a\nDef. Esp. usando seu Z-Power!
+[1735] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\nmuito a Def. Esp. usando seu Z-Power!
+[1736] {VAR:0102,0000,0000} subiu muito a Velocidade\nusando seu Z-Power!
+[1737] {VAR:0102,0000,0000} selvagem subiu muito a\nVelocidade usando seu Z-Power!
+[1738] {VAR:0102,0000,0000} inimigo subiu muito a\nVelocidade usando seu Z-Power!
+[1739] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\nmuito a Velocidade usando seu Z-Power!
+[1740] {VAR:0102,0000,0000} subiu muito a precisão\nusando seu Z-Power!
+[1741] {VAR:0102,0000,0000} selvagem subiu muito a\nprecisão usando seu Z-Power!
+[1742] {VAR:0102,0000,0000} inimigo subiu muito a\nprecisão usando seu Z-Power!
+[1743] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\nmuito a precisão usando seu Z-Power!
+[1744] {VAR:0102,0000,0000} subiu muito a evasão\nusando seu Z-Power!
+[1745] {VAR:0102,0000,0000} selvagem subiu muito a\nevasão usando seu Z-Power!
+[1746] {VAR:0102,0000,0000} inimigo subiu muito a\nevasão usando seu Z-Power!
+[1747] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\nmuito a evasão usando seu Z-Power!
+[1748] {VAR:0102,0000,0000} subiu drasticamente o\nAtaque usando seu Z-Power!
+[1749] {VAR:0102,0000,0000} selvagem subiu\ndrasticamente o Ataque usando seu\rZ-Power!
+[1750] {VAR:0102,0000,0000} inimigo subiu\ndrasticamente o Ataque usando seu\rZ-Power!
+[1751] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente o Ataque usando seu\rZ-Power!
+[1752] {VAR:0102,0000,0000} subiu drasticamente a\nDefesa usando seu Z-Power!
+[1753] {VAR:0102,0000,0000} selvagem subiu\ndrasticamente a Defesa usando seu\rZ-Power!
+[1754] {VAR:0102,0000,0000} inimigo subiu\ndrasticamente a Defesa usando seu\rZ-Power!
+[1755] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente a Defesa usando seu\rZ-Power!
+[1756] {VAR:0102,0000,0000} subiu drasticamente o\nAtq. Esp. usando seu Z-Power!
+[1757] {VAR:0102,0000,0000} selvagem subiu\ndrasticamente o Atq. Esp. usando seu\rZ-Power!
+[1758] {VAR:0102,0000,0000} inimigo subiu\ndrasticamente o Atq. Esp. usando seu\rZ-Power!
+[1759] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente o Atq. Esp. usando seu\rZ-Power!
+[1760] {VAR:0102,0000,0000} subiu drasticamente a\nDef. Esp. usando seu Z-Power!
+[1761] {VAR:0102,0000,0000} selvagem subiu\ndrasticamente a Def. Esp. usando seu\rZ-Power!
+[1762] {VAR:0102,0000,0000} inimigo subiu\ndrasticamente a Def. Esp. usando seu\rZ-Power!
+[1763] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente a Def. Esp. usando seu\rZ-Power!
+[1764] {VAR:0102,0000,0000} subiu drasticamente a\nVelocidade usando seu Z-Power!
+[1765] {VAR:0102,0000,0000} selvagem subiu\ndrasticamente a Velocidade usando seu\rZ-Power!
+[1766] {VAR:0102,0000,0000} inimigo subiu\ndrasticamente a Velocidade usando seu\rZ-Power!
+[1767] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente a Velocidade usando seu\rZ-Power!
+[1768] {VAR:0102,0000,0000} subiu drasticamente a\nprecisão usando seu Z-Power!
+[1769] {VAR:0102,0000,0000} selvagem subiu\ndrasticamente a precisão usando seu\rZ-Power!
+[1770] {VAR:0102,0000,0000} inimigo subiu\ndrasticamente a precisão usando seu\rZ-Power!
+[1771] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente a precisão usando seu\rZ-Power!
+[1772] {VAR:0102,0000,0000} subiu drasticamente a\nevasão usando seu Z-Power!
+[1773] {VAR:0102,0000,0000} selvagem subiu\ndrasticamente a evasão usando seu\rZ-Power!
+[1774] {VAR:0102,0000,0000} inimigo subiu\ndrasticamente a evasão usando seu\rZ-Power!
+[1775] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente a evasão usando seu\rZ-Power!
+[1776] {VAR:0102,0000,0000} subiu seus atributos\nusando seu Z-Power!
+[1777] {VAR:0102,0000,0000} selvagem subiu seus\natributos usando seu Z-Power!
+[1778] {VAR:0102,0000,0000} inimigo subiu seus\natributos usando seu Z-Power!
+[1779] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu seus\natributos usando seu Z-Power!
+[1780] {VAR:0102,0000,0000} subiu muito seus\natributos usando seu Z-Power!
+[1781] {VAR:0102,0000,0000} selvagem subiu muito\nseus atributos usando seu Z-Power!
+[1782] {VAR:0102,0000,0000} inimigo subiu muito seus\natributos usando seu Z-Power!
+[1783] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\nmuito seus atributos usando seu\rZ-Power!
+[1784] {VAR:0102,0000,0000} subiu drasticamente seus\natributos usando seu Z-Power!
+[1785] {VAR:0102,0000,0000} selvagem subiu\ndrasticamente seus atributos usando\rseu Z-Power!
+[1786] {VAR:0102,0000,0000} inimigo subiu\ndrasticamente seus atributos usando\rseu Z-Power!
+[1787] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} subiu\ndrasticamente seus atributos usando\rseu Z-Power!
+[1788] {VAR:0102,0000,0000} voltou seus atributos\nreduzidos ao normal com seu Z-Power!
+[1789] {VAR:0102,0000,0000} selvagem voltou seus\natributos reduzidos ao normal com seu\rZ-Power!
+[1790] {VAR:0102,0000,0000} inimigo voltou seus\natributos reduzidos ao normal com seu\rZ-Power!
+[1791] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} voltou seus\natributos reduzidos ao normal com seu\rZ-Power!
+[1792] {VAR:0102,0000,0000} restaurou seu HP usando seu\nZ-Power!
+[1793] {VAR:0102,0000,0000} selvagem restaurou seu HP\nusando seu Z-Power!
+[1794] {VAR:0102,0000,0000} inimigo restaurou seu HP\nusando seu Z-Power!
+[1795] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} restaurou seu\nHP usando seu Z-Power!
+[1796] {VAR:0102,0000,0000} restaurará o HP de seu\nsubstituto usando seu Z-Power!
+[1797] {VAR:0102,0000,0000} selvagem restaurará o HP de\nseu substituto usando seu Z-Power!
+[1798] {VAR:0102,0000,0000} inimigo restaurará o HP de\nseu substituto usando seu Z-Power!
+[1799] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} restaurará o\nHP de seu substituto usando seu\rZ-Power!
+[1800] O HP de {VAR:0102,0000,0000} foi restaurado pelo\nseu Z-Power!
+[1801] O HP de {VAR:0102,0000,0000} selvagem foi\nrestaurado pelo seu Z-Power!
+[1802] O HP de {VAR:0102,0000,0000} inimigo foi\nrestaurado pelo seu Z-Power!
+[1803] O HP de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi\nrestaurado pelo seu Z-Power!
+[1804] {VAR:0102,0000,0000} se tornou o centro das\natenções usando seu Z-Power!
+[1805] {VAR:0102,0000,0000} selvagem se tornou o centro\ndas atenções usando seu Z-Power!
+[1806] {VAR:0102,0000,0000} inimigo se tornou o centro\ndas atenções usando seu Z-Power!
+[1807] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se tornou o\ncentro das atenções usando seu\rZ-Power!
+[1808] {VAR:0102,0000,0000} transformou {VAR:0107,0001,0000} de\nMetronome em um Z-Move!
+[1809] {VAR:0102,0000,0000} selvagem transformou\n{VAR:0107,0001,0000} de Metronome em um Z-Move!
+[1810] {VAR:0102,0000,0000} inimigo transformou\n{VAR:0107,0001,0000} de Metronome em um Z-Move!
+[1811] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} transformou\n{VAR:0107,0001,0000} de Metronome em um Z-Move!
+[1812] {VAR:0102,0000,0000} transformou {VAR:0107,0001,0000} de\nMirror Move em um Z-Move!
+[1813] {VAR:0102,0000,0000} selvagem transformou\n{VAR:0107,0001,0000} de Mirror Move em um\rZ-Move!
+[1814] {VAR:0102,0000,0000} inimigo transformou\n{VAR:0107,0001,0000} de Mirror Move em um\rZ-Move!
+[1815] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} transformou\n{VAR:0107,0001,0000} de Mirror Move em um\rZ-Move!
+[1816] Nature Power de {VAR:0102,0000,0000} se\ntransformou em {VAR:0107,0001,0000}!
+[1817] Nature Power de {VAR:0102,0000,0000} selvagem se\ntransformou em {VAR:0107,0001,0000}!
+[1818] Nature Power de {VAR:0102,0000,0000} inimigo se\ntransformou em {VAR:0107,0001,0000}!
+[1819] Nature Power de {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000} se transformou em\r{VAR:0107,0001,0000}!
+[1820] {VAR:0102,0000,0000} transformou {VAR:0107,0001,0000} de\nAssist em um Z-Move!
+[1821] {VAR:0102,0000,0000} selvagem transformou\n{VAR:0107,0001,0000} de Assist em um Z-Move!
+[1822] {VAR:0102,0000,0000} inimigo transformou\n{VAR:0107,0001,0000} de Assist em um Z-Move!
+[1823] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} transformou\n{VAR:0107,0001,0000} de Assist em um Z-Move!
+[1824] {VAR:0102,0000,0000} transformou {VAR:0107,0001,0000} de\nMe First em um Z-Move!
+[1825] {VAR:0102,0000,0000} selvagem transformou\n{VAR:0107,0001,0000} de Me First em um Z-Move!
+[1826] {VAR:0102,0000,0000} inimigo transformou\n{VAR:0107,0001,0000} de Me First em um Z-Move!
+[1827] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} transformou\n{VAR:0107,0001,0000} de Me First em um Z-Move!
+[1828] {VAR:0102,0000,0000} transformou {VAR:0107,0001,0000} de\nSleep Talk em um Z-Move!
+[1829] {VAR:0102,0000,0000} selvagem transformou\n{VAR:0107,0001,0000} de Sleep Talk em um Z-Move!
+[1830] {VAR:0102,0000,0000} inimigo transformou\n{VAR:0107,0001,0000} de Sleep Talk em um Z-Move!
+[1831] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} transformou\n{VAR:0107,0001,0000} de Sleep Talk em um Z-Move!
+[1832] {VAR:0102,0000,0000} transformou {VAR:0107,0001,0000} de\nCopycat em um Z-Move!
+[1833] {VAR:0102,0000,0000} selvagem transformou\n{VAR:0107,0001,0000} de Copycat em um Z-Move!
+[1834] {VAR:0102,0000,0000} inimigo transformou\n{VAR:0107,0001,0000} de Copycat em um Z-Move!
+[1835] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} transformou\n{VAR:0107,0001,0000} de Copycat em um Z-Move!
+[1836] A Habilidade de {VAR:0102,0000,0000} foi\nanulada!
+[1837] A Habilidade de {VAR:0102,0000,0000} selvagem\nfoi anulada!
+[1838] A Habilidade de {VAR:0102,0000,0000} inimigo foi\nanulada!
+[1839] A Habilidade de {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000} foi anulada!
+[1840] {VAR:0102,0000,0000} se concentrou intensamente!
+[1841] {VAR:0102,0000,0000} selvagem se concentrou\nintensamente!
+[1842] {VAR:0102,0000,0000} inimigo se concentrou\nintensamente!
+[1843] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se concentrou\nintensamente!
+[1844] {VAR:0102,0000,0000} trocou de Velocidade com o\nalvo!
+[1845] {VAR:0102,0000,0000} selvagem trocou de\nVelocidade com o alvo!
+[1846] {VAR:0102,0000,0000} inimigo trocou de\nVelocidade com o alvo!
+[1847] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} trocou de\nVelocidade com o alvo!
+[1848] {VAR:0102,0000,0000} se esgotou por completo!
+[1849] {VAR:0102,0000,0000} selvagem se esgotou por\ncompleto!
+[1850] {VAR:0102,0000,0000} inimigo se esgotou por\ncompleto!
+[1851] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se esgotou\npor completo!
+[1852] Os efeitos de Throat Chop impedem\n{VAR:0102,0000,0000} de usar certos golpes!
+[1853] Os efeitos de Throat Chop impedem\n{VAR:0102,0000,0000} selvagem de usar certos\rgolpes!
+[1854] Os efeitos de Throat Chop impedem\n{VAR:0102,0000,0000} inimigo de usar certos\rgolpes!
+[1855] Os efeitos de Throat Chop impedem\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000} de usar\rcertos golpes!
+[1856] {VAR:0102,0000,0000} formou um cardume!
+[1857] {VAR:0102,0000,0000} selvagem formou um cardume!
+[1858] {VAR:0102,0000,0000} inimigo formou um cardume!
+[1859] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} formou um\ncardume!
+[1860] {VAR:0102,0000,0000} desfez o cardume!
+[1861] {VAR:0102,0000,0000} selvagem desfez o cardume!
+[1862] {VAR:0102,0000,0000} inimigo desfez o cardume!
+[1863] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} desfez o\ncardume!
+[1864] {VAR:0102,0000,0000} está protegido pelo Psychic\nTerrain!
+[1865] {VAR:0102,0000,0000} selvagem está protegido\npelo Psychic Terrain!
+[1866] {VAR:0102,0000,0000} inimigo está protegido pelo\nPsychic Terrain!
+[1867] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nprotegido pelo Psychic Terrain!
+[1868] {VAR:0102,0000,0000} se tornou o centro das\natenções!
+[1869] {VAR:0102,0000,0000} selvagem se tornou o centro\ndas atenções!
+[1870] {VAR:0102,0000,0000} inimigo se tornou o centro\ndas atenções!
+[1871] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se tornou o\ncentro das atenções!
+[1872] {VAR:0102,0000,0000} começou a aquecer seu bico!
+[1873] {VAR:0102,0000,0000} selvagem começou a aquecer\nseu bico!
+[1874] {VAR:0102,0000,0000} inimigo começou a aquecer\nseu bico!
+[1875] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} começou a\naquecer seu bico!
+[1876] {VAR:0102,0000,0000} armou uma armadilha de\ncasco!
+[1877] {VAR:0102,0000,0000} selvagem armou uma\narmadilha de casco!
+[1878] {VAR:0102,0000,0000} inimigo armou uma armadilha\nde casco!
+[1879] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} armou uma\narmadilha de casco!
+[1880] A armadilha de casco de {VAR:0102,0000,0000} não\nfuncionou!
+[1881] A armadilha de casco de {VAR:0102,0000,0000}\nselvagem não funcionou!
+[1882] A armadilha de casco de {VAR:0102,0000,0000}\ninimigo não funcionou!
+[1883] A armadilha de casco de {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000} não funcionou!
+[1884] {VAR:0102,0001,0000} usou o golpe instruído por\n{VAR:0102,0000,0000}!
+[1885] {VAR:0102,0001,0000} selvagem usou o golpe\ninstruído por {VAR:0102,0000,0000}!
+[1886] {VAR:0102,0001,0000} inimigo usou o golpe\ninstruído por {VAR:0102,0000,0000}!
+[1887] {VAR:0102,0001,0000} de {VAR:0100,000B,0000} usou o golpe\ninstruído por {VAR:0102,0000,0000}!
+[1888] {VAR:0102,0001,0000} usou o golpe instruído por\n{VAR:0102,0000,0000} selvagem!
+[1889] {VAR:0102,0001,0000} selvagem usou o golpe\ninstruído por {VAR:0102,0000,0000} selvagem!
+[1890] {VAR:0102,0001,0000} usou o golpe instruído por\n{VAR:0102,0000,0000} inimigo!
+[1891] {VAR:0102,0001,0000} inimigo usou o golpe\ninstruído por {VAR:0102,0000,0000} inimigo!
+[1892] {VAR:0102,0001,0000} usou o golpe instruído por\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1893] {VAR:0102,0001,0000} de {VAR:0100,000B,0000} usou o golpe\ninstruído por {VAR:0102,0000,0000} de\r{VAR:0100,000A,0000}!
+[1894] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} foi tomada!
+[1895] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} selvagem foi\ntomada!
+[1896] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} inimigo foi\ntomada!
+[1897] {VAR:0106,0001,0000} de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nfoi tomada!
+[1898] {VAR:0102,0000,0000} está sonolento!
+[1899] {VAR:0102,0000,0000} selvagem está sonolento!
+[1900] {VAR:0102,0000,0000} inimigo está sonolento!
+[1901] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nsonolento!
+[1902] O disfarce de {VAR:0102,0000,0000} foi revelado!
+[1903] O disfarce de {VAR:0102,0000,0000} selvagem foi\nrevelado!
+[1904] O disfarce de {VAR:0102,0000,0000} inimigo foi\nrevelado!
+[1905] O disfarce de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nfoi revelado!
+[1906] {VAR:0102,0000,0000} ficou totalmente carregado\npelo vínculo com seu Treinador!
+[1907] {VAR:0102,0000,0000} selvagem ficou totalmente\ncarregado pelo vínculo com seu\rTreinador!
+[1908] {VAR:0102,0000,0000} inimigo ficou totalmente\ncarregado pelo vínculo com seu\rTreinador!
+[1909] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou\ntotalmente carregado pelo vínculo com\rseu Treinador!
+[1910] {VAR:0102,0000,0000} se tornou Ash-Greninja!
+[1911] {VAR:0102,0000,0000} selvagem se tornou\nAsh-Greninja!
+[1912] {VAR:0102,0000,0000} inimigo se tornou\nAsh-Greninja!
+[1913] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se tornou\nAsh-Greninja!
+[1914] {VAR:0102,0000,0000} se transformou em sua\nComplete Forme!
+[1915] {VAR:0102,0000,0000} selvagem se transformou em\nsua Complete Forme!
+[1916] {VAR:0102,0000,0000} inimigo se transformou em\nsua Complete Forme!
+[1917] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se\ntransformou em sua Complete Forme!
+[1918] {VAR:0102,0000,0000} não conseguiu se proteger\ntotalmente e se feriu!
+[1919] {VAR:0102,0000,0000} selvagem não conseguiu se\nproteger totalmente e se feriu!
+[1920] {VAR:0102,0000,0000} inimigo não conseguiu se\nproteger totalmente e se feriu!
+[1921] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não conseguiu\nse proteger totalmente e se feriu!
+[1922] {VAR:0102,0000,0000} se protegeu com suas\nProtective Pads!
+[1923] {VAR:0102,0000,0000} selvagem se protegeu com\nsuas Protective Pads!
+[1924] {VAR:0102,0000,0000} inimigo se protegeu com\nsuas Protective Pads!
+[1925] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} se protegeu\ncom suas Protective Pads!
+[1926] {VAR:0102,0000,0000} roubou os atributos\naumentados do alvo!
+[1927] {VAR:0102,0000,0000} selvagem roubou os\natributos aumentados do alvo!
+[1928] {VAR:0102,0000,0000} inimigo roubou os atributos\naumentados do alvo!
+[1929] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} roubou os\natributos aumentados do alvo!
+[1930] Uma luz brilhante está prestes a\nirromper de {VAR:0102,0000,0000}!
+[1931] Uma luz brilhante está prestes a\nirromper de {VAR:0102,0000,0000} selvagem!
+[1932] Uma luz brilhante está prestes a\nirromper de {VAR:0102,0000,0000} inimigo!
+[1933] Uma luz brilhante está prestes a\nirromper de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}!
+[1934] {VAR:0102,0000,0000} assumiu uma nova forma pelo\nUltra Burst!
+[1935] {VAR:0102,0000,0000} selvagem assumiu uma nova\nforma pelo Ultra Burst!
+[1936] {VAR:0102,0000,0000} inimigo assumiu uma nova\nforma pelo Ultra Burst!
+[1937] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} assumiu uma\nnova forma pelo Ultra Burst!
+[1938] {VAR:0102,0000,0000} não pode mais fugir porque\nusou No Retreat!
+[1939] {VAR:0102,0000,0000} selvagem não pode mais\nfugir porque usou No Retreat!
+[1940] {VAR:0102,0000,0000} inimigo não pode mais fugir\nporque usou No Retreat!
+[1941] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode mais\nfugir porque usou No Retreat!
+[1942] {VAR:0102,0000,0000} ficou mais fraco contra\nfogo!
+[1943] {VAR:0102,0000,0000} selvagem ficou mais fraco\ncontra fogo!
+[1944] {VAR:0102,0000,0000} inimigo ficou mais fraco\ncontra fogo!
+[1945] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou mais\nfraco contra fogo!
+[1946] {VAR:0102,0000,0000} balançou a cabeça. Parece\nque não pode usar este golpe...
+[1947] {VAR:0102,0000,0000} selvagem balançou a cabeça.\nParece que não pode usar este golpe...
+[1948] {VAR:0102,0000,0000} inimigo balançou a cabeça.\nParece que não pode usar este golpe...
+[1949] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} balançou a\ncabeça. Parece que não pode usar este\rgolpe...
+[1950] {VAR:0102,0000,0000} trocou os efeitos de\nbatalha de cada lado do campo!
+[1951] {VAR:0102,0000,0000} selvagem trocou os efeitos\nde batalha de cada lado do campo!
+[1952] {VAR:0102,0000,0000} inimigo trocou os efeitos\nde batalha de cada lado do campo!
+[1953] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} trocou os\nefeitos de batalha de cada lado do\rcampo!
+[1954] {VAR:0102,0000,0000} ficou preso em uma\narmadilha!
+[1955] {VAR:0102,0000,0000} selvagem ficou preso em uma\narmadilha!
+[1956] {VAR:0102,0000,0000} inimigo ficou preso em uma\narmadilha!
+[1957] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} ficou preso\nem uma armadilha!
+[1958] {VAR:0102,0000,0000} não pode mais fugir por\ncausa de Octolock!
+[1959] {VAR:0102,0000,0000} selvagem não pode mais\nfugir por causa de Octolock!
+[1960] {VAR:0102,0000,0000} inimigo não pode mais fugir\npor causa de Octolock!
+[1961] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} não pode mais\nfugir por causa de Octolock!
+[1962] O aço afiado perfurou {VAR:0102,0000,0000}!
+[1963] O aço afiado perfurou {VAR:0102,0000,0000}\nselvagem!
+[1964] O aço afiado perfurou {VAR:0102,0000,0000}\ninimigo!
+[1965] O aço afiado perfurou {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000}!
+[1966] {VAR:0102,0000,0000} está queimando nas chamas\nde G-Max Wildfire!
+[1967] {VAR:0102,0000,0000} selvagem está queimando nas\nchamas de G-Max Wildfire!
+[1968] {VAR:0102,0000,0000} inimigo está queimando nas\nchamas de G-Max Wildfire!
+[1969] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\nqueimando nas chamas de G-Max\rWildfire!
+[1970] {VAR:0102,0000,0000} foi ferido pelas pedras\nlançadas por G-Max Volcalith!
+[1971] {VAR:0102,0000,0000} selvagem foi ferido pelas\npedras lançadas por G-Max Volcalith!
+[1972] {VAR:0102,0000,0000} inimigo foi ferido pelas\npedras lançadas por G-Max Volcalith!
+[1973] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido\npelas pedras lançadas por G-Max\rVolcalith!
+[1974] {VAR:0102,0000,0000} foi trocado pelo Eject\nPack!
+[1975] {VAR:0102,0000,0000} selvagem foi trocado pelo\nEject Pack!
+[1976] {VAR:0102,0000,0000} inimigo foi trocado pelo\nEject Pack!
+[1977] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi trocado\npelo Eject Pack!
+[1978] {VAR:0102,0000,0000} assumiu o tipo de seu\naliado caído!
+[1979] {VAR:0102,0000,0000} selvagem assumiu o tipo de\nseu aliado caído!
+[1980] {VAR:0102,0000,0000} inimigo assumiu o tipo de\nseu aliado caído!
+[1981] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} assumiu o\ntipo de seu aliado caído!
+[1982] {VAR:0102,0000,0000} voltou ao seu tipo\noriginal!
+[1983] {VAR:0102,0000,0000} selvagem voltou ao seu tipo\noriginal!
+[1984] {VAR:0102,0000,0000} inimigo voltou ao seu tipo\noriginal!
+[1985] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} voltou ao seu\ntipo original!
+[1986] O PP de {VAR:0102,0000,0000} foi reduzido!
+[1987] O PP de {VAR:0102,0000,0000} selvagem foi\nreduzido!
+[1988] O PP de {VAR:0102,0000,0000} inimigo foi\nreduzido!
+[1989] O PP de {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi\nreduzido!
+[1990] {VAR:0102,0000,0000} está transbordando com\npoder cósmico!
+[1991] {VAR:0102,0000,0000} selvagem está transbordando\ncom poder cósmico!
+[1992] {VAR:0102,0000,0000} inimigo está transbordando\ncom poder cósmico!
+[1993] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} está\ntransbordando com poder cósmico!
+[1994] {VAR:0102,0000,0000} foi atacado por {VAR:0109,0001,0000}!
+[1995] {VAR:0102,0000,0000} selvagem foi atacado por\n{VAR:0109,0001,0000}!
+[1996] {VAR:0102,0000,0000} inimigo foi atacado por\n{VAR:0109,0001,0000}!
+[1997] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi atacado\npor {VAR:0109,0001,0000}!
+[1998] {VAR:0102,0000,0000} derreteu {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000}!
+[1999] {VAR:0102,0000,0000} derreteu {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} selvagem!
+[2000] {VAR:0102,0000,0000} derreteu {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} inimigo!
+[2001] {VAR:0102,0000,0000} derreteu {VAR:0109,0002,0000} de\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[2002] {VAR:0102,0000,0000} selvagem derreteu\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[2003] {VAR:0102,0000,0000} selvagem derreteu\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000} selvagem!
+[2004] {VAR:0102,0000,0000} inimigo derreteu {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000}!
+[2005] {VAR:0102,0000,0000} inimigo derreteu {VAR:0109,0002,0000}\nde {VAR:0102,0001,0000} inimigo!
+[2006] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} derreteu\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000}!
+[2007] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} derreteu\n{VAR:0109,0002,0000} de {VAR:0102,0001,0000} de\r{VAR:0100,000B,0000}!
+[2008] {VAR:0102,0000,0000} curou-se!
+[2009] {VAR:0102,0000,0000} selvagem curou-se!
+[2010] {VAR:0102,0000,0000} inimigo curou-se!
+[2011] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} curou-se!
+[2012] {VAR:0102,0000,0000} foi ferido pelos golpes\nferozes de G-Max Vine Lash!
+[2013] {VAR:0102,0000,0000} selvagem foi ferido pelos\ngolpes ferozes de G-Max Vine Lash!
+[2014] {VAR:0102,0000,0000} inimigo foi ferido pelos\ngolpes ferozes de G-Max Vine Lash!
+[2015] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido\npelos golpes ferozes de G-Max Vine\rLash!
+[2016] {VAR:0102,0000,0000} foi ferido pelo vórtice de\nG-Max Cannonade!
+[2017] {VAR:0102,0000,0000} selvagem foi ferido pelo\nvórtice de G-Max Cannonade!
+[2018] {VAR:0102,0000,0000} inimigo foi ferido pelo\nvórtice de G-Max Cannonade!
+[2019] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi ferido\npelo vórtice de G-Max Cannonade!
+[2020] {VAR:0102,0000,0000} pode agir mais rápido que o\nnormal graças a {VAR:0106,0001,0000}!
+[2021] {VAR:0102,0000,0000} selvagem pode agir mais\nrápido que o normal graças a\r{VAR:0106,0001,0000}!
+[2022] {VAR:0102,0000,0000} inimigo pode agir mais\nrápido que o normal graças a\r{VAR:0106,0001,0000}!
+[2023] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} pode agir\nmais rápido que o normal graças a\r{VAR:0106,0001,0000}!
+[2024] Não teve efeito em {VAR:0102,0000,0000}!
+[2025] Não teve efeito em {VAR:0102,0000,0000}\nselvagem!
+[2026] Não teve efeito em {VAR:0102,0000,0000} inimigo!
+[2027] Não teve efeito em {VAR:0102,0000,0000} de\n{VAR:0100,000A,0000}!
+[2028] {VAR:0102,0000,0000} foi preso por {VAR:0102,0001,0000}!
+[2029] {VAR:0102,0000,0000} foi preso por {VAR:0102,0001,0000}\nselvagem!
+[2030] {VAR:0102,0000,0000} foi preso por {VAR:0102,0001,0000}\ninimigo!
+[2031] {VAR:0102,0000,0000} foi preso por {VAR:0102,0001,0000} de\n{VAR:0100,000B,0000}!
+[2032] {VAR:0102,0000,0000} selvagem foi preso por\n{VAR:0102,0001,0000}!
+[2033] {VAR:0102,0000,0000} selvagem foi preso por\n{VAR:0102,0001,0000} selvagem!
+[2034] {VAR:0102,0000,0000} inimigo foi preso por\n{VAR:0102,0001,0000}!
+[2035] {VAR:0102,0000,0000} inimigo foi preso por\n{VAR:0102,0001,0000} inimigo!
+[2036] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi preso por\n{VAR:0102,0001,0000}!
+[2037] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi preso por\n{VAR:0102,0001,0000} de {VAR:0100,000B,0000}!
+[2038] {VAR:0102,0000,0000} agora tem duas Habilidades\nao mesmo tempo!
+[2039] {VAR:0102,0000,0000} selvagem agora tem duas\nHabilidades ao mesmo tempo!
+[2040] {VAR:0102,0000,0000} inimigo agora tem duas\nHabilidades ao mesmo tempo!
+[2041] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} agora tem\nduas Habilidades ao mesmo tempo!
+[2042] {VAR:0102,0000,0000} usou Booster Energy para\nativar Protosynthesis!
+[2043] {VAR:0102,0000,0000} selvagem usou Booster\nEnergy para ativar Protosynthesis!
+[2044] {VAR:0102,0000,0000} inimigo usou Booster Energy\npara ativar Protosynthesis!
+[2045] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} usou Booster\nEnergy para ativar Protosynthesis!
+[2046] A luz solar intensa ativou\nProtosynthesis de {VAR:0102,0000,0000}!
+[2047] A luz solar intensa ativou\nProtosynthesis de {VAR:0102,0000,0000} selvagem!
+[2048] A luz solar intensa ativou\nProtosynthesis de {VAR:0102,0000,0000} inimigo!
+[2049] A luz solar intensa ativou\nProtosynthesis de {VAR:0102,0000,0000} de\r{VAR:0100,000A,0000}!
+[2050] Os efeitos de Protosynthesis de\n{VAR:0102,0000,0000} acabaram!
+[2051] Os efeitos de Protosynthesis de\n{VAR:0102,0000,0000} selvagem acabaram!
+[2052] Os efeitos de Protosynthesis de\n{VAR:0102,0000,0000} inimigo acabaram!
+[2053] Os efeitos de Protosynthesis de\n{VAR:0102,0000,0000} de {VAR:0100,000A,0000} acabaram!
+[2054] {VAR:0102,0000,0000} usou Booster Energy para\nativar Quark Drive!
+[2055] {VAR:0102,0000,0000} selvagem usou Booster\nEnergy para ativar Quark Drive!
+[2056] {VAR:0102,0000,0000} inimigo usou Booster Energy\npara ativar Quark Drive!
+[2057] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} usou Booster\nEnergy para ativar Quark Drive!
+[2058] Electric Terrain ativou Quark Drive de\n{VAR:0102,0000,0000}!
+[2059] Electric Terrain ativou Quark Drive de\n{VAR:0102,0000,0000} selvagem!
+[2060] Electric Terrain ativou Quark Drive de\n{VAR:0102,0000,0000} inimigo!
+[2061] Electric Terrain ativou Quark Drive de\n{VAR:0102,0000,0000} de {VAR:0100,0000,000A}!
+[2062] Os efeitos de Quark Drive de\n{VAR:0102,0000,0000} acabaram!
+[2063] Os efeitos de Quark Drive de\n{VAR:0102,0000,0000} selvagem acabaram!
+[2064] Os efeitos de Quark Drive de\n{VAR:0102,0000,0000} inimigo acabaram!
+[2065] Os efeitos de Quark Drive de\n{VAR:0102,0000,0000} de {VAR:0100,0000,000A} acabaram!
+[2066] Vessel of Ruin de {VAR:0102,0000,0000}\nenfraqueceu o Atq. Esp. de todos os\rPokémon ao redor!
+[2067] Vessel of Ruin de {VAR:0102,0000,0000} selvagem\nenfraqueceu o Atq. Esp. de todos os\rPokémon ao redor!
+[2068] Vessel of Ruin de {VAR:0102,0000,0000} inimigo\nenfraqueceu o Atq. Esp. de todos os\rPokémon ao redor!
+[2069] Vessel of Ruin de {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} enfraqueceu o Atq. Esp. de\rtodos os Pokémon ao redor!
+[2070] Sword of Ruin de {VAR:0102,0000,0000}\nenfraqueceu a Defesa de todos os\rPokémon ao redor!
+[2071] Sword of Ruin de {VAR:0102,0000,0000} selvagem\nenfraqueceu a Defesa de todos os\rPokémon ao redor!
+[2072] Sword of Ruin de {VAR:0102,0000,0000} inimigo\nenfraqueceu a Defesa de todos os\rPokémon ao redor!
+[2073] Sword of Ruin de {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} enfraqueceu a Defesa de\rtodos os Pokémon ao redor!
+[2074] Tablets of Ruin de {VAR:0102,0000,0000}\nenfraqueceu o Ataque de todos os\rPokémon ao redor!
+[2075] Tablets of Ruin de {VAR:0102,0000,0000} selvagem\nenfraqueceu o Ataque de todos os\rPokémon ao redor!
+[2076] Tablets of Ruin de {VAR:0102,0000,0000} inimigo\nenfraqueceu o Ataque de todos os\rPokémon ao redor!
+[2077] Tablets of Ruin de {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} enfraqueceu o Ataque de\rtodos os Pokémon ao redor!
+[2078] Beads of Ruin de {VAR:0102,0000,0000}\nenfraqueceu a Def. Esp. de todos os\rPokémon ao redor!
+[2079] Beads of Ruin de {VAR:0102,0000,0000} selvagem\nenfraqueceu a Def. Esp. de todos os\rPokémon ao redor!
+[2080] Beads of Ruin de {VAR:0102,0000,0000} inimigo\nenfraqueceu a Def. Esp. de todos os\rPokémon ao redor!
+[2081] Beads of Ruin de {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} enfraqueceu a Def. Esp. de\rtodos os Pokémon ao redor!
+[2082] {VAR:0102,0000,0000} ganhou força de seus\naliados caídos!
+[2083] {VAR:0102,0000,0000} selvagem ganhou força de\nseus aliados caídos!
+[2084] {VAR:0102,0000,0000} inimigo ganhou força de\nseus aliados caídos!
+[2085] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} ganhou força\nde seus aliados caídos!
+[2086] {VAR:0102,0000,0000} copiou as mudanças de\natributos de seu aliado!
+[2087] {VAR:0102,0000,0000} selvagem copiou as mudanças\nde atributos de seu aliado!
+[2088] {VAR:0102,0000,0000} inimigo copiou as mudanças\nde atributos de seu aliado!
+[2089] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} copiou as\nmudanças de atributos de seu aliado!
+[2090] A Habilidade de {VAR:0102,0000,0000} está\nprotegida por {VAR:0109,0000,0001}!
+[2091] A Habilidade de {VAR:0102,0000,0000} selvagem\nestá protegida por {VAR:0109,0000,0001}!
+[2092] A Habilidade de {VAR:0102,0000,0000} inimigo\nestá protegida por {VAR:0109,0000,0001}!
+[2093] A Habilidade de {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} está protegida por\r{VAR:0109,0000,0001}!
+[2094] Os efeitos de {VAR:0109,0000,0001} de {VAR:0102,0000,0000}\nimpedem que seus atributos caiam!
+[2095] Os efeitos de {VAR:0109,0000,0001} de {VAR:0102,0000,0000}\nselvagem impedem que seus atributos\rcaiam!
+[2096] Os efeitos de {VAR:0109,0000,0001} de {VAR:0102,0000,0000}\ninimigo impedem que seus atributos\rcaiam!
+[2097] Os efeitos de {VAR:0109,0000,0001} de {VAR:0102,0000,0000}\nde {VAR:0100,0000,000A} impedem que seus\ratributos caiam!
+[2098] {VAR:0102,0000,0000} usou Mirror Herb para\nespelhar os atributos do oponente!
+[2099] {VAR:0102,0000,0000} selvagem usou Mirror Herb\npara espelhar os atributos do\roponente!
+[2100] {VAR:0102,0000,0000} inimigo usou Mirror Herb\npara espelhar os atributos do\roponente!
+[2101] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} usou Mirror\nHerb para espelhar os atributos do\roponente!
+[2102] {VAR:0102,0000,0000} intensificou o sol, fazendo\nseu pulso antigo vibrar!
+[2103] {VAR:0102,0000,0000} selvagem intensificou o\nsol, fazendo seu pulso antigo vibrar!
+[2104] {VAR:0102,0000,0000} inimigo intensificou o sol,\nfazendo seu pulso antigo vibrar!
+[2105] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} intensificou\no sol, fazendo seu pulso antigo\rvibrar!
+[2106] {VAR:0102,0000,0000} absorve a luz solar,\nfazendo seu pulso antigo vibrar!
+[2107] {VAR:0102,0000,0000} selvagem absorve a luz\nsolar, fazendo seu pulso antigo\rvibrar!
+[2108] {VAR:0102,0000,0000} inimigo absorve a luz\nsolar, fazendo seu pulso antigo\rvibrar!
+[2109] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} absorve a luz\nsolar, fazendo seu pulso antigo\rvibrar!
+[2110] {VAR:0102,0000,0000} criou Electric Terrain,\nenergizando seu motor futurista!
+[2111] {VAR:0102,0000,0000} selvagem criou Electric\nTerrain, energizando seu motor\rfuturista!
+[2112] {VAR:0102,0000,0000} inimigo criou Electric\nTerrain, energizando seu motor\rfuturista!
+[2113] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} criou\nElectric Terrain, energizando seu\rmotor futurista!
+[2114] {VAR:0102,0000,0000} usou Electric Terrain para\nenergizar seu motor futurista!
+[2115] {VAR:0102,0000,0000} selvagem usou Electric\nTerrain para energizar seu motor\rfuturista!
+[2116] {VAR:0102,0000,0000} inimigo usou Electric\nTerrain para energizar seu motor\rfuturista!
+[2117] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} usou Electric\nTerrain para energizar seu motor\rfuturista!
+[2118] O Ataque de {VAR:0102,0000,0000} subiu!
+[2119] O Ataque de {VAR:0102,0000,0000} selvagem\nsubiu!
+[2120] O Ataque de {VAR:0102,0000,0000} inimigo\nsubiu!
+[2121] O Ataque de {VAR:0102,0000,0000} de {VAR:0100,0000,000A}\nsubiu!
+[2122] A Defesa de {VAR:0102,0000,0000} subiu!
+[2123] A Defesa de {VAR:0102,0000,0000} selvagem\nsubiu!
+[2124] A Defesa de {VAR:0102,0000,0000} inimigo\nsubiu!
+[2125] A Defesa de {VAR:0102,0000,0000} de {VAR:0100,0000,000A}\nsubiu!
+[2126] O Atq. Esp. de {VAR:0102,0000,0000} subiu!
+[2127] O Atq. Esp. de {VAR:0102,0000,0000} selvagem\nsubiu!
+[2128] O Atq. Esp. de {VAR:0102,0000,0000} inimigo\nsubiu!
+[2129] O Atq. Esp. de {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} subiu!
+[2130] A Def. Esp. de {VAR:0102,0000,0000} subiu!
+[2131] A Def. Esp. de {VAR:0102,0000,0000} selvagem\nsubiu!
+[2132] A Def. Esp. de {VAR:0102,0000,0000} inimigo\nsubiu!
+[2133] A Def. Esp. de {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} subiu!
+[2134] A Velocidade de {VAR:0102,0000,0000} subiu!
+[2135] A Velocidade de {VAR:0102,0000,0000} selvagem\nsubiu!
+[2136] A Velocidade de {VAR:0102,0000,0000} inimigo\nsubiu!
+[2137] A Velocidade de {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} subiu!
+[2138] {VAR:0102,0000,0001} bebeu todo o matcha que\n{VAR:0102,0000,0000} fez!
+[2139] {VAR:0102,0000,0001} bebeu todo o matcha que\n{VAR:0102,0000,0000} selvagem fez!
+[2140] {VAR:0102,0000,0001} bebeu todo o matcha que\n{VAR:0102,0000,0000} inimigo fez!
+[2141] {VAR:0102,0000,0001} bebeu todo o matcha que\n{VAR:0102,0000,0000} de {VAR:0100,0000,000A} fez!
+[2142] Os olhos de {VAR:0102,0000,0000} brilharam em\nesmeralda!
+[2143] Os olhos de {VAR:0102,0000,0000} selvagem\nbrilharam em esmeralda!
+[2144] Os olhos de {VAR:0102,0000,0000} inimigo\nbrilharam em esmeralda!
+[2145] Os olhos de {VAR:0102,0000,0000} de {VAR:0100,0000,000A}\nbrilharam em esmeralda!
+[2146] A Teal Mask usada por {VAR:0102,0000,0000}\nbrilhou, aumentando a Velocidade!
+[2147] A Teal Mask usada por {VAR:0102,0000,0000}\nselvagem brilhou, aumentando a\rVelocidade!
+[2148] A Teal Mask usada por {VAR:0102,0000,0000}\ninimigo brilhou, aumentando a\rVelocidade!
+[2149] A Teal Mask usada por {VAR:0102,0000,0000} de\n{VAR:0100,0000,000A} brilhou, aumentando a\rVelocidade!
+[2150] A Hearthflame Mask usada por\n{VAR:0102,0000,0000} brilhou, aumentando o\rAtaque!
+[2151] A Hearthflame Mask usada por\n{VAR:0102,0000,0000} selvagem brilhou,\raumentando o Ataque!
+[2152] A Hearthflame Mask usada por\n{VAR:0102,0000,0000} inimigo brilhou, aumentando\ro Ataque!
+[2153] A Hearthflame Mask usada por\n{VAR:0102,0000,0000} de {VAR:0100,0000,000A} brilhou,\raumentando o Ataque!
+[2154] A Cornerstone Mask usada por\n{VAR:0102,0000,0000} brilhou, aumentando a\rDefesa!
+[2155] A Cornerstone Mask usada por\n{VAR:0102,0000,0000} selvagem brilhou,\raumentando a Defesa!
+[2156] A Cornerstone Mask usada por\n{VAR:0102,0000,0000} inimigo brilhou, aumentando\ra Defesa!
+[2157] A Cornerstone Mask usada por\n{VAR:0102,0000,0000} de {VAR:0100,0000,000A} brilhou,\raumentando a Defesa!
+[2158] A Wellspring Mask usada por {VAR:0102,0000,0000}\nbrilhou, aumentando a Def. Esp.!
+[2159] A Wellspring Mask usada por {VAR:0102,0000,0000}\nselvagem brilhou, aumentando a Def.\rEsp.!
+[2160] A Wellspring Mask usada por {VAR:0102,0000,0000}\ninimigo brilhou, aumentando a Def.\rEsp.!
+[2161] A Wellspring Mask usada por {VAR:0102,0000,0000}\nde {VAR:0100,0000,000A} brilhou, aumentando a\rDef. Esp.!
+[2162] {VAR:0102,0000,0000} ficou coberto de xarope\ndoce e pegajoso!
+[2163] {VAR:0102,0000,0000} selvagem ficou coberto de\nxarope doce e pegajoso!
+[2164] {VAR:0102,0000,0000} inimigo ficou coberto de\nxarope doce e pegajoso!
+[2165] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} ficou coberto\nde xarope doce e pegajoso!
+[2166] Um aroma superdoce exala do xarope que\ncobre {VAR:0102,0000,0000}!
+[2167] Um aroma superdoce exala do xarope que\ncobre {VAR:0102,0000,0000} selvagem!
+[2168] Um aroma superdoce exala do xarope que\ncobre {VAR:0102,0000,0000} inimigo!
+[2169] Um aroma superdoce exala do xarope que\ncobre {VAR:0102,0000,0000} de {VAR:0100,0000,000A}!
+[2170] {VAR:0102,0000,0000} absorveu eletricidade!
+[2171] {VAR:0102,0000,0000} selvagem absorveu\neletricidade!
+[2172] {VAR:0102,0000,0000} inimigo absorveu\neletricidade!
+[2173] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} absorveu\neletricidade!
+[2174] {VAR:0102,0000,0000} está dando tudo de si!
+[2175] {VAR:0102,0000,0000} fez seu casco brilhar! Está\ndistorcendo os tipos!
+[2176] {VAR:0102,0000,0000} selvagem fez seu casco\nbrilhar! Está distorcendo os tipos!
+[2177] {VAR:0102,0000,0000} inimigo fez seu casco\nbrilhar! Está distorcendo os tipos!
+[2178] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} fez seu casco\nbrilhar! Está distorcendo os tipos!
+[2179] {VAR:0102,0000,0000} usou {VAR:0107,0001,0000}!
+[2180] {VAR:0102,0000,0000} selvagem usou {VAR:0107,0001,0000}!
+[2181] {VAR:0102,0000,0000} inimigo usou {VAR:0107,0001,0000}!
+[2182] {VAR:0102,0000,0000} de {VAR:0100,0000,000A} usou\n{VAR:0107,0001,0000}!
+[2183] Ice Face de {VAR:0102,0000,0000} se despedaçou!
+[2184] Ice Face de {VAR:0102,0000,0000} selvagem se\ndespedaçou!
+[2185] Ice Face de {VAR:0102,0000,0000} inimigo se\ndespedaçou!
+[2186] Ice Face de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nse despedaçou!
+[2187] Ice Face de {VAR:0102,0000,0000} voltou!
+[2188] Ice Face de {VAR:0102,0000,0000} selvagem foi\nrestaurado!
+[2189] Ice Face de {VAR:0102,0000,0000} inimigo foi\nrestaurado!
+[2190] Ice Face de {VAR:0102,0000,0000} de {VAR:0100,000A,0000}\nvoltou!
+[2191] {VAR:0102,0000,0000} voltou transformado!
+[2192] {VAR:0102,0000,0000} selvagem voltou\ntransformado!
+[2193] {VAR:0102,0000,0000} inimigo voltou\ntransformado!
+[2194] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} voltou\ntransformado!
+[2195] {VAR:0102,0000,0000} foi engolido por {VAR:0102,0001,0000}\ne virou seu comandante!
+[2196] {VAR:0102,0000,0000} selvagem foi engolido por\n{VAR:0102,0001,0000} e virou seu comandante!
+[2197] {VAR:0102,0000,0000} inimigo foi engolido por\n{VAR:0102,0001,0000} e virou seu comandante!
+[2198] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} foi engolido\npor {VAR:0102,0001,0000} e virou seu comandante!
+[2199] Os efeitos de {VAR:0109,0001,0000} de {VAR:0102,0000,0000}\nimpedem que seus atributos caiam!
+[2200] Os efeitos de {VAR:0109,0001,0000} de {VAR:0102,0000,0000}\nselvagem impedem que seus atributos\rcaiam!
+[2201] Os efeitos de {VAR:0109,0001,0000} de {VAR:0102,0000,0000}\ninimigo impedem que seus atributos\rcaiam!
+[2202] Os efeitos de {VAR:0109,0001,0000} de {VAR:0102,0000,0000}\nde {VAR:0100,000A,0000} impedem que seus\ratributos caiam!
+[2203] {VAR:0102,0000,0000} usou Mirror Herb para\nespelhar os atributos do oponente!
+[2204] {VAR:0102,0000,0000} selvagem usou Mirror Herb\npara espelhar os atributos da sua\requipe!
+[2205] {VAR:0102,0000,0000} inimigo usou Mirror Herb\npara espelhar os atributos da sua\requipe!
+[2206] {VAR:0102,0000,0000} de {VAR:0100,000A,0000} usou Mirror\nHerb para espelhar os atributos da sua\requipe!
