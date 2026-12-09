@@ -15,9 +15,9 @@ Tradução completa para **Português Brasileiro (PT-BR)** da ROM hack **Pokémo
 Este repositório **não** distribui ROMs `.nds`. Para jogar em português:
 
 1. Baixe o patch **`.xdelta`** mais recente na aba **Releases** deste repositório.
-2. Tenha a ROM base **`Pokemon Origin HeartGold Version (EN).nds`** (v4.0.3 EN v1.0.0-rc8).
+2. Tenha a ROM base **`Pokemon HeartGold Version (USA).nds`**.
 3. Abra o **Delta Patcher** (ou outro aplicador de patches `.xdelta`):
-   - **Original file:** selecione `Pokemon Origin HeartGold Version (EN).nds`
+   - **Original file:** selecione `Pokemon HeartGold Version (USA).nds`
    - **XDelta patch:** selecione o arquivo `.xdelta` baixado
    - Clique em **Apply patch**.
 4. Abra a ROM gerada no seu emulador (recomendado: **melonDS**) ou console.
