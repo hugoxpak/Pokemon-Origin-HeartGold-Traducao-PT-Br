@@ -1,6 +1,6 @@
 # Pokémon Origin HeartGold Version — Tradução PT-BR
 
-Tradução completa para **Português Brasileiro (PT-BR)** da ROM hack **Pokémon Origin HeartGold Version** *(base EN v4.0.3 / v1.0.0-rc8)* para Nintendo DS.
+Tradução completa para **Português Brasileiro (PT-BR)** da ROM hack **Pokémon Origin HeartGold Version** *[base EN v4.0.3 / v1.0.0-rc8](https://originheartgold.github.io/)* para Nintendo DS.
 
 ![Status](https://img.shields.io/badge/Progresso-100%25%20Traduzido-brightgreen)
 ![Revisão](https://img.shields.io/badge/Revis%C3%A3o-20%25%20(In--Game)-yellow)
