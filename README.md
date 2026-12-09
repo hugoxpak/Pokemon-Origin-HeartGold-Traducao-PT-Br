@@ -1,29 +1,61 @@
 # Pokémon Origin HeartGold Version — Tradução PT-BR
 
-Tradução completa para **Português Brasileiro (PT-BR)** da ROM hack **Pokémon Origin HeartGold Version (EN v4.0.3 / v1.0.0-rc8)** para Nintendo DS.
+Tradução completa para **Português Brasileiro (PT-BR)** da ROM hack **Pokémon Origin HeartGold Version** *(base EN v4.0.3 / v1.0.0-rc8)* para Nintendo DS.
 
-## O que está traduzido (v1.4.4)
-- **817 / 817 arquivos** de `a/0/2/7` (`textos_ptbr/`): história, diálogos de NPCs, Pokégear, menus, itens, descrições de golpes e Abilities, Battle Frontier e Pokédex.
-- **4 / 4 arquivos** de `battle/string/battle_string.narc` (`textos_batalha_ptbr/`): menus de batalha (`LUTAR`, `MOCHILA`, `POKéMON`, `FUGIR`, `INFO`), climas, terrenos, captura, eficácia e mensagens em combate.
-- **Segunda página de Configurações (`DIFICULD.`):** opções de dificuldade e descrições no `arm9.bin`.
-- **Correções de nomes e interface:**
-  - Descompressão e restauração dos nomes de Treinadores em `0719.txt` (corrigindo caracteres corrompidos).
-  - Ajuste de quebra de linha (`<= 38` caracteres nos balões de diálogo e `<= 22` caracteres no resumo do Pokémon).
-  - Correção dos glifos `Ã`, `Õ`, `õ` e acentos nas fontes de botões/interface (`a/0/1/6`).
+![Status](https://img.shields.io/badge/Progresso-100%25%20Traduzido-brightgreen)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-v1.4.7-blue)
+![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%20DS-red)
 
-## Como aplicar a tradução (jogadores)
-Este repositório **não** distribui ROMs `.nds`. Para jogar em português:
+---
 
-1. Baixe o patch **`.xdelta`** mais recente na aba **Releases** deste repositório.
-2. Tenha a ROM base **`Pokemon HeartGold Version (USA).nds`**.
-3. Abra o **Delta Patcher** (ou outro aplicador de patches `.xdelta`):
-   - **Original file:** selecione `Pokemon HeartGold Version (USA).nds`
-   - **XDelta patch:** selecione o arquivo `.xdelta` baixado
-   - Clique em **Apply patch**.
-4. Abra a ROM gerada no seu emulador (recomendado: **melonDS**) ou console.
+## 📋 O que está traduzido (`v1.4.7`)
 
-## Estrutura do repositório
-- `textos_ptbr/` — Arquivos de texto principais (`a/0/2/7`, `0000.txt` a `0816.txt`)
-- `textos_batalha_ptbr/` — Textos do sistema de batalha (`battle/string/battle_string.narc`, `0000.txt` a `0003.txt`)
-- `tools/` — Scripts PowerShell usados para extração, validação de round-trip/tags e empacotamento
-- `INDICE_TEXTOS.md` — Índice de referência dos 817 arquivos de texto
+* **Textos Principais (`817 / 817` arquivos de `a/0/2/7` — `textos_ptbr/`):**
+  História completa, diálogos de NPCs, Pokégear, menus, PC de armazenamento, opções `Sim`/`Não` (incluindo PC e telas de confirmação), itens, descrições de golpes e *Abilities*, Battle Frontier e Pokédex (`73.981` strings validadas).
+* **Sistema de Batalha (`4 / 4` arquivos de `battle/string/battle_string.narc` — `textos_batalha_ptbr/`):**
+  Menus de combate (`LUTAR`, `MOCHILA`, `POKéMON`, `FUGIR`, `INFO`), climas, terrenos, condições de batalha, captura, eficácia de tipos e mensagens em combate (`2.881` strings validadas).
+* **Configurações Avançadas (`arm9.bin`):**
+  Segunda página de opções (`DIFICULD.`) totalmente traduzida, incluindo seleção de dificuldade e suas respectivas descrições.
+* **Correções Técnicas, Bugs da ROM Hack, Fontes e Polimento:**
+  * **Nomes de Treinadores e Bosses em batalha (`0719.txt`):** aplicada compressão nativa de 9 bits (`0xF100`) aos 59 nomes com 8–10 caracteres (como *Gyarados* da Rota 3, *Articuno*, *Giovanni*, *Lt. Surge*, *Prof. Oak*, *Dragonite*, etc.), eliminando caracteres japoneses/chineses corrompidos durante as batalhas.
+  * **Molduras de diálogo em batalha (`OV9[14]` e `a/0/3/8`):** corrigido o bug da ROM hack original que carregava os *tiles* fixos da moldura padrão misturados com a paleta da moldura selecionada nas Opções (causando layout incorreto e faixas magenta/ciano em 13 das 20 janelas). Agora todas as **20 molduras (`Janela Tipo 1` a `20`)** aparecem exatamente iguais ao modelo das Opções também nas batalhas.
+  * **Quebra de linha padronizada sem cortes na tela:**
+    * `<= 38` caracteres por linha nos diálogos do mapa;
+    * `<= 30` caracteres por linha nos diálogos e condições de batalha (`INFO` e caixa de batalha com rolagem nativa);
+    * `<= 22` caracteres por linha no resumo, atributos, características e preferências de sabor do Pokémon.
+  * **Fontes e glifos completos (`a/0/1/6`):** restauração e correção de `Ã`, `Õ`, `õ`, `×`, `{PK}`, `{MN}`, `Ä`, `Ü`, `ï`, `ü`, `°` e acentuação completa nas fontes de botões, menus e interface.
+  * **Banner da ROM em Português:** título exibido no menu do console / **TWiLight Menu++** alterado do nome original em japonês para **`Pokémon Origin HeartGold (PT-BR)`**.
+  * **Integridade e compatibilidade com Cheats:** ROM verificada sem sobreposições de FAT, CRCs válidos e cabeçalho estável (`IPKJ` / CRC32 `DFEE2320` no R4CCE) para uso com `usrcheat.dat` no TWiLight Menu++.
+
+---
+
+## 🎮 Como aplicar a tradução (Jogadores)
+
+> **Aviso Legal:** Este repositório **não** hospeda nem distribui ROMs `.nds` protegidas por direitos autorais. Você deve fornecer sua própria cópia legal do jogo base.
+
+### 1. Requisitos
+* O patch **`.xdelta`** mais recente disponível na aba **[Releases](../../releases)** deste repositório.
+* A ROM base limpa: **`Pokemon HeartGold Version (USA).nds`**.
+* Um aplicador de patches `.xdelta`, como o **[Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)** (Windows/Linux/macOS) ou **[UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher)** (Android).
+
+### 2. Passo a passo
+1. Abra o **Delta Patcher**.
+2. Em **Original file**, selecione o arquivo `Pokemon HeartGold Version (USA).nds`.
+3. Em **XDelta patch**, selecione o arquivo `.xdelta` da tradução.
+4. Clique em **Apply patch** e aguarde a confirmação.
+5. Abra a ROM gerada no seu emulador ou console.
+
+### 3. Plataformas e Configurações Recomendadas
+* **PC / Android:** **melonDS** (modo DS padrão, limite de **30 FPS** para manter a velocidade original das animações).
+* **Nintendo 3DS / DSi:** **TWiLight Menu++** (use as configurações individuais da ROM no **Padrão** / clock de 67 MHz).
+
+---
+
+## 📁 Estrutura do Repositório
+
+| Pasta / Arquivo | Descrição |
+| :--- | :--- |
+| `textos_ptbr/` | Arquivos de texto principais extraídos de `a/0/2/7` (`0000.txt` a `0816.txt`). |
+| `textos_batalha_ptbr/` | Textos do sistema de batalha extraídos de `battle/string/battle_string.narc` (`0000.txt` a `0003.txt`). |
+| `tools/` | Scripts PowerShell utilizados para extração, validação de *round-trip*/tags e empacotamento. |
+| `INDICE_TEXTOS.md` | Índice de referência mapeando os 817 arquivos de texto do jogo. |
