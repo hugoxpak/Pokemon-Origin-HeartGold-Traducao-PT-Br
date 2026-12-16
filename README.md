@@ -3,21 +3,25 @@
 Tradução completa para **Português Brasileiro (PT-BR)** da ROM hack **Pokémon Origin HeartGold Version** *[base EN v4.0.3 / v1.0.0-rc8](https://originheartgold.github.io/)* para Nintendo DS.
 
 ![Status](https://img.shields.io/badge/Progresso-100%25%20Traduzido-brightgreen)
-![Revisão](https://img.shields.io/badge/Revis%C3%A3o-20%25%20(In--Game)-yellow)
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-v1.4.7-blue)
+![Revisão](https://img.shields.io/badge/Revis%C3%A3o-25%25%20(In--Game)-yellow)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-v1.4.8-blue)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%20DS-red)
 
 ---
 
-## 📋 O que está traduzido (`v1.4.7`)
+## 📋 O que está traduzido (`v1.4.8`)
 
 * **Textos Principais (`817 / 817` arquivos de `a/0/2/7` — `textos_ptbr/`):**
-  História completa, diálogos de NPCs, Pokégear, menus, PC de armazenamento, opções `Sim`/`Não` (incluindo PC e telas de confirmação), itens, descrições de golpes e *Abilities*, Battle Frontier e Pokédex (`73.981` strings validadas).
+  História completa, diálogos de NPCs, Pokégear, menus, PC de armazenamento, opções `Sim`/`Não` (incluindo PC e telas de confirmação), verificador/editor de EVs, itens, descrições de golpes e *Abilities*, Battle Frontier e Pokédex (`73.981` strings validadas).
 * **Sistema de Batalha (`4 / 4` arquivos de `battle/string/battle_string.narc` — `textos_batalha_ptbr/`):**
   Menus de combate (`LUTAR`, `MOCHILA`, `POKéMON`, `FUGIR`, `INFO`), climas, terrenos, condições de batalha, captura, eficácia de tipos e mensagens em combate (`2.881` strings validadas).
 * **Configurações Avançadas (`arm9.bin`):**
   Segunda página de opções (`DIFICULD.`) totalmente traduzida, incluindo seleção de dificuldade e suas respectivas descrições.
 * **Correções Técnicas, Bugs da ROM Hack, Fontes e Polimento:**
+  * **Ajustes de textos cortados *in-game* (`v1.4.8`):**
+    * Contador de turnos na tela `INFO` de batalha ajustado para `X tur.` (evitando corte do número);
+    * Botões do NPC das Insígnias de Kanto em Pewter City padronizados para `Gym <Cidade>` e `Outras` (evitando corte nos nomes das cidades);
+    * Rótulo inferior do verificador/editor de EVs ajustado para `EVs restantes`.
   * **Nomes de Treinadores e Bosses em batalha (`0719.txt`):** aplicada compressão nativa de 9 bits (`0xF100`) aos 59 nomes com 8–10 caracteres (como *Gyarados* da Rota 3, *Articuno*, *Giovanni*, *Lt. Surge*, *Prof. Oak*, *Dragonite*, etc.), eliminando caracteres japoneses/chineses corrompidos durante as batalhas.
   * **Molduras de diálogo em batalha (`OV9[14]` e `a/0/3/8`):** corrigido o bug da ROM hack original que carregava os *tiles* fixos da moldura padrão misturados com a paleta da moldura selecionada nas Opções (causando layout incorreto e faixas magenta/ciano em 13 das 20 janelas). Agora todas as **20 molduras (`Janela Tipo 1` a `20`)** aparecem exatamente iguais ao modelo das Opções também nas batalhas.
   * **Quebra de linha padronizada sem cortes na tela:**
