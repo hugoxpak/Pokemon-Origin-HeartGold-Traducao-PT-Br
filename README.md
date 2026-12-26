@@ -4,20 +4,25 @@ Tradução completa para **Português Brasileiro (PT-BR)** da ROM hack **Pokémo
 
 ![Status](https://img.shields.io/badge/Progresso-100%25%20Traduzido-brightgreen)
 ![Revisão](https://img.shields.io/badge/Revis%C3%A3o-30%25%20(In--Game)-yellow)
-![Versão](https://img.shields.io/badge/Vers%C3%A3o-v1.4.9-blue)
+![Versão](https://img.shields.io/badge/Vers%C3%A3o-v1.5.3-blue)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Nintendo%20DS-red)
 
 ---
 
-## 📋 O que está traduzido (`v1.4.9`)
+## 📋 O que está traduzido (`v1.5.3`)
 
 * **Textos Principais (`817 / 817` arquivos de `a/0/2/7` — `textos_ptbr/`):**
-  História completa, diálogos de NPCs, Pokégear, menus, PC de armazenamento, opções `Sim`/`Não` (incluindo PC e telas de confirmação), verificador/editor de EVs, itens, descrições de golpes e *Abilities*, Battle Frontier e Pokédex (`73.981` strings validadas).
+  História completa, diálogos de NPCs, Pokégear, menus, PC de armazenamento, opções `Sim`/`Não` (incluindo PC e telas de confirmação), verificador/editor de EVs, itens, descrições de golpes e *Abilities*, Battle Frontier e Pokédex (`73.988` strings validadas).
 * **Sistema de Batalha (`4 / 4` arquivos de `battle/string/battle_string.narc` — `textos_batalha_ptbr/`):**
   Menus de combate (`LUTAR`, `MOCHILA`, `POKéMON`, `FUGIR`, `INFO`), climas, terrenos, condições de batalha, captura, eficácia de tipos e mensagens em combate (`2.881` strings validadas).
 * **Configurações Avançadas (`arm9.bin`):**
   Segunda página de opções (`DIFICULD.`) totalmente traduzida, incluindo seleção de dificuldade, rótulo **`TUDO`** para itens em batalha e suas respectivas descrições.
 * **Correções Técnicas, Bugs da ROM Hack, Fontes e Polimento:**
+  * **Novidades e correções da `v1.5.3`:**
+    * **Revisão geral de quebras de linha e textos cortados (`15` arquivos de `a/0/2/7` + `battle_string/0003.txt`):** descrições de golpes (`0738.txt`) ajustadas por largura real de pixels (`<= 120 px` / `<= 5` linhas na `Font[0]`, eliminando cortes no Resumo do Pokémon); descrições de itens (`0218.txt`), *Abilities* (`0712.txt`), Pokédex e categorias (`0792`, `0793`, `0798`, `0803`, `0809`), decorações (`0726`), selos (`0427`), UI da *Chain Catch* (`0814`), botões de ginásios de Sinnoh (`0206`) e rótulos curtos (`0023`, `0227`, `battle/0003`);
+    * **Elevadores (`0531.txt`, `0493.txt` e `a/0/1/2[793]`):** botões da **Silph Co.** ajustados sem cortes (`1F Saguão`..`7F Saguão / do Presidente` e `s/parada`) e botões do elevador da **Celadon Department Store** atualizados com descrições de 2 linhas para cada andar (`1ºA: Terra / Recepção`, `2ºA: Mercado / do Treinador`, `3ºA: Loja / de TMs`, `4ºA: Wiseman / Presentes`, `5ºA: Perfumes / Ervas/Berries`, `6ºA: / Cobertura`);
+    * **Correção gráfica 3D da Pokémon Tower em Lavender (`a/0/6/5`):** corrigido o *z-fighting* nos tapetes e escadas dos mapas `681` e `682` (`d_mat01`, `stair_u01`, `stair_d02` elevados para `Y = 0.10`), eliminando recortes visuais ao caminhar na neblina;
+    * **Melhoria na Light Ball (`OV9[14]` + `0218.txt`):** efeito ampliado de exclusivo do Pikachu para **qualquer Pokémon do tipo Elétrico** (`2×` Ataque e Atq. Esp.), com descrição atualizada no jogo.
   * **Correções da `v1.4.9`:**
     * **Itens da Mochila em batalhas selvagens (`arm9.bin`):** corrigido o bug herdado da ROM hack original em que, mesmo com itens liberados nas Configurações (`ITENS BATALHA = TUDO`), apenas parte dos itens aparecia contra Pokémon selvagens (ocultando poções avançadas, *Revive* e curas de status, além de gerar `None / ???` em *Último item usado*). Agora todos os itens funcionam normalmente contra treinadores e Pokémon selvagens (incluindo batalhas selvagens em dupla), preservando a opção de restrição de itens nas Configurações;
     * **Classes de Treinadores (`0720.txt`):** encurtadas as 13 classes que excediam o limite de 16 caracteres do *buffer* (`máx. 16/16`), prevenindo cortes em batalha.
